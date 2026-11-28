@@ -1,0 +1,11 @@
+=== запуск v4 2026-10-13 10:34:17, dataset.npz SHA-256 29784eebb191bc23c57d3486c08e2c4eb1a0ad8ac80322e208393c0ec93bb21e, устройство cuda
+обучение: 5115 кадров роутера (R-C: 4158 + валидация 957); T1: 33136 кадров, ESP32 31413, T2: 3625 кадров, ESP32 1672
+    T1|R-A|s0c0: AUC = 1.0000, с. к. о. оценки 102.3; интервалы: C=0.5,B=1000: [1.0000; 1.0000]; C=0.5,B=2000: [1.0000; 1.0000]; C=1,B=1000: [1.0000; 1.0000]; C=1,B=2000: [1.0000; 1.0000]; C=2,B=1000: [1.0000; 1.0000]; C=2,B=2000: [1.0000; 1.0000]
+    T2|R-A|s0c0: AUC = 0.9990, с. к. о. оценки 16.3; интервалы: C=0.5,B=1000: [0.9971; 1.0000]; C=0.5,B=2000: [0.9974; 1.0000]; C=1,B=1000: [0.9974; 1.0000]; C=1,B=2000: [0.9974; 1.0000]; C=2,B=1000: [0.9975; 1.0000]; C=2,B=2000: [0.9975; 1.0000]
+--- R-B s0c0 зерно 20260504
+/media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/verification/svdd.py:85: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  tot += float(loss) * len(xb)
+    DCAE эпоха 10: потеря 0.00547995
+    DCAE эпоха 20: потеря 0.00438269
+    DCAE эпоха 30: потеря 0.00329342

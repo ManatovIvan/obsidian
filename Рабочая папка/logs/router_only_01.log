@@ -1,0 +1,30 @@
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> dataset/raw/router_only_01.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -25.2 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -25.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -25.2 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -25.6 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+ 6.3 MiB / 0.154 sec = 40.7 MiB/second, average power -24.3 dBfs
+
+Exiting...
+Total time: 903.15454 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: dataset/raw/router_only_01.meta.json
+[+] windows: 1
+Traceback (most recent call last):
+  File "/media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/collect_session.py", line 215, in <module>
+    main()
+  File "/media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/collect_session.py", line 182, in main
+    verify_windows(out_bin, windows)
+  File "/media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/collect_session.py", line 197, in verify_windows
+    raw = np.frombuffer(f.read(n * 2), dtype=np.int8)
+                        ^^^^^^^^^^^^^
+MemoryError

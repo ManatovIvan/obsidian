@@ -1,0 +1,146 @@
+[+] Устройство: cuda
+[+] Разгон завершён: 43 эталонных образцов (median=-20.69 mad=0.98 min=-22.83 max=-18.55), порог=-12.889360057250975
+[+] Начинаю выносить вердикты...
+
+  [   6.634s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   6.680s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   6.723s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   6.777s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   6.817s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   6.872s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   6.923s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   6.968s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+[stat] всплесков: 685  декодировано: 640  claim=router: 89  baseline: 43  порог: -12.889360057250975  deauth/claim=router: 10  СПУФИНГ: 0
+  [   7.023s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   7.067s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   7.125s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   7.189s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   7.238s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   7.290s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   7.350s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   7.393s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   7.448s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   7.525s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   7.584s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   7.644s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   7.703s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   7.761s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   7.832s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   7.881s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   7.939s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   7.989s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+[stat] всплесков: 1947  декодировано: 1838  claim=router: 193  baseline: 43  порог: -12.889360057250975  deauth/claim=router: 81  СПУФИНГ: 0
+  [   8.061s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   8.112s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   8.168s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   8.213s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   8.267s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   8.333s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   8.404s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   8.419s] deauth от роутера, RF-отпечаток совпадает (logit=-17.31 thr=-12.89) -- легитимный deauth самого роутера
+  [   8.420s] deauth от роутера, RF-отпечаток совпадает (logit=-17.32 thr=-12.89) -- легитимный deauth самого роутера
+  [   8.421s] deauth от роутера, RF-отпечаток совпадает (logit=-16.04 thr=-12.89) -- легитимный deauth самого роутера
+  [   8.422s] deauth от роутера, RF-отпечаток совпадает (logit=-15.09 thr=-12.89) -- легитимный deauth самого роутера
+  [   8.427s] deauth от роутера, RF-отпечаток совпадает (logit=-14.68 thr=-12.89) -- легитимный deauth самого роутера
+  [   8.433s] DEAUTH заявлен от РОУТЕРА (addr2=28:28:5d:e0:6c:c6) НО RF-отпечаток НЕ совпадает (logit=-2.98 thr=-12.89) -> СПУФИНГ ПОДТВЕРЖДЁН
+  [   8.443s] deauth/disassoc для ДРУГОЙ сети (addr2=68:0c:44:b5:40:e2) -- не наша проблема
+  [   8.458s] DEAUTH заявлен от РОУТЕРА (addr2=28:28:5d:e0:6c:c6) НО RF-отпечаток НЕ совпадает (logit=-11.83 thr=-12.89) -> СПУФИНГ ПОДТВЕРЖДЁН
+  [   8.476s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   8.533s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   8.591s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   8.647s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   8.703s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   8.748s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   8.834s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   8.880s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   8.941s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   8.999s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+[stat] всплесков: 3217  декодировано: 3055  claim=router: 361  baseline: 43  порог: -12.889360057250975  deauth/claim=router: 222  СПУФИНГ: 2
+  [   9.047s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   9.093s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   9.142s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   9.200s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   9.304s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   9.356s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   9.403s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   9.474s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   9.542s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   9.596s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   9.683s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   9.738s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   9.794s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   9.847s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   9.896s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [   9.997s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+[stat] всплесков: 4469  декодировано: 4244  claim=router: 557  baseline: 43  порог: -12.889360057250975  deauth/claim=router: 394  СПУФИНГ: 2
+  [  10.043s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  10.106s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  10.165s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  10.216s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  10.256s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  10.297s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  10.339s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  10.383s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  10.431s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  10.473s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  10.569s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  10.615s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  10.677s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+[stat] всплесков: 5478  декодировано: 5204  claim=router: 675  baseline: 43  порог: -12.889360057250975  deauth/claim=router: 495  СПУФИНГ: 2
+[stat] всплесков: 5562  декодировано: 5280  claim=router: 737  baseline: 43  порог: -12.889360057250975  deauth/claim=router: 495  СПУФИНГ: 2
+  [  15.580s] deauth от роутера, RF-отпечаток совпадает (logit=-22.29 thr=-12.89) -- легитимный deauth самого роутера
+  [  15.581s] deauth от роутера, RF-отпечаток совпадает (logit=-18.55 thr=-12.89) -- легитимный deauth самого роутера
+  [  15.582s] deauth от роутера, RF-отпечаток совпадает (logit=-20.02 thr=-12.89) -- легитимный deauth самого роутера
+  [  15.583s] deauth от роутера, RF-отпечаток совпадает (logit=-21.29 thr=-12.89) -- легитимный deauth самого роутера
+  [  15.585s] deauth от роутера, RF-отпечаток совпадает (logit=-20.34 thr=-12.89) -- легитимный deauth самого роутера
+  [  15.590s] deauth от роутера, RF-отпечаток совпадает (logit=-17.10 thr=-12.89) -- легитимный deauth самого роутера
+  [  15.594s] deauth/disassoc для ДРУГОЙ сети (addr2=50:50:ba:c0:d9:8c) -- не наша проблема
+  [  15.599s] deauth/disassoc для ДРУГОЙ сети (addr2=50:50:ba:c0:d9:8c) -- не наша проблема
+  [  15.604s] deauth от роутера, RF-отпечаток совпадает (logit=-23.72 thr=-12.89) -- легитимный deauth самого роутера
+  [  15.610s] deauth/disassoc для ДРУГОЙ сети (addr2=74:50:ba:c0:d9:8c) -- не наша проблема
+  [  15.615s] deauth/disassoc для ДРУГОЙ сети (addr2=79:50:ba:c0:d9:8c) -- не наша проблема
+  [  15.625s] deauth/disassoc для ДРУГОЙ сети (addr2=28:28:5d:e0:bd:e2) -- не наша проблема
+  [  15.634s] deauth от роутера, RF-отпечаток совпадает (logit=-17.74 thr=-12.89) -- легитимный deauth самого роутера
+  [  15.641s] deauth от роутера, RF-отпечаток совпадает (logit=-21.41 thr=-12.89) -- легитимный deauth самого роутера
+  [  15.644s] deauth от роутера, RF-отпечаток совпадает (logit=-18.26 thr=-12.89) -- легитимный deauth самого роутера
+  [  15.807s] deauth/disassoc для ДРУГОЙ сети (addr2=53:50:ba:c0:d9:8c) -- не наша проблема
+  [  15.808s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  15.848s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  15.891s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  15.926s] deauth/disassoc для ДРУГОЙ сети (addr2=68:7e:b5:4c:cd:85) -- не наша проблема
+  [  15.928s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  15.977s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  16.011s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  16.052s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  16.093s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  16.140s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  16.177s] deauth/disassoc для ДРУГОЙ сети (addr2=51:68:24:c4:d9:8c) -- не наша проблема
+  [  16.178s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  16.222s] deauth/disassoc для ДРУГОЙ сети (addr2=ef:6e:84:ed:ff:ff) -- не наша проблема
+  [  16.252s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  16.286s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  16.328s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  16.363s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  16.399s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  16.428s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  16.678s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  16.764s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  16.846s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+  [  16.887s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+[stat] всплесков: 8615  декодировано: 6916  claim=router: 813  baseline: 43  порог: -12.889360057250975  deauth/claim=router: 555  СПУФИНГ: 2
+  [  17.050s] deauth/disassoc для ДРУГОЙ сети (addr2=ff:ff:ff:ff:ff:ff) -- не наша проблема
+[stat] всплесков: 9550  декодировано: 7691  claim=router: 821  baseline: 43  порог: -12.889360057250975  deauth/claim=router: 555  СПУФИНГ: 2
+[stat] всплесков: 10452  декодировано: 8511  claim=router: 831  baseline: 43  порог: -12.889360057250975  deauth/claim=router: 555  СПУФИНГ: 2
+  [  19.286s] deauth/disassoc для ДРУГОЙ сети (addr2=None) -- не наша проблема
+  [  19.763s] deauth/disassoc для ДРУГОЙ сети (addr2=None) -- не наша проблема
+[stat] всплесков: 11191  декодировано: 9175  claim=router: 839  baseline: 43  порог: -12.889360057250975  deauth/claim=router: 555  СПУФИНГ: 2
+
+=== ИТОГО за 148с ===
+Всплесков (Stage 0): 11262
+Декодировано кадров (Stage 1): 9233
+  по типам: {'type1.12': 4910, 'rts': 3026, 'deauth': 658, 'beacon': 207, 'ack': 182, 'type2.0': 109, 'probe_resp': 51, 'type0.11': 21, 'type1.14': 10, 'type1.4': 7, 'type3.4': 7, 'type3.12': 7, 'type1.5': 6, 'type1.15': 5, 'assoc_resp': 3, 'type1.6': 3, 'type1.10': 3, 'type3.5': 2, 'type3.14': 2, 'type3.13': 2, 'disassoc': 2, 'type3.15': 1, 'type0.9': 1, 'type2.9': 1, 'type3.7': 1, 'type0.2': 1, 'type2.11': 1, 'type3.6': 1, 'type2.2': 1, 'null': 1, 'type2.13': 1}
+Deauth/disassoc для ДРУГОЙ сети (игнорируем): 105
+Кадров, заявляющих адрес НАШЕГО роутера: 877
+  из них deauth/disassoc (кандидаты на RF-проверку): 555
+  ПОДТВЕРЖДЁННЫЙ СПУФИНГ (Stage 3 не совпал): 2
+Baseline (эталонных образцов роутера): 43, финальный порог: -12.889360057250975

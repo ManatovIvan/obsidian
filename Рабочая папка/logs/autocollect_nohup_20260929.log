@@ -1,0 +1,69 @@
+[2026-09-29 06:38:25] === autocollect_day.sh started (pid 2066) ===
+[2026-09-29 06:38:29] cycle 1: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_063825
+[2026-09-29 06:39:06] cycle 1: done
+[2026-09-29 06:59:10] cycle 2: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_065906
+[2026-09-29 06:59:44] cycle 2: done
+[2026-09-29 07:19:47] cycle 3: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_071944
+[2026-09-29 07:20:21] cycle 3: done
+[2026-09-29 07:40:25] cycle 4: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_074021
+[2026-09-29 07:40:59] cycle 4: done
+[2026-09-29 08:01:03] cycle 5: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_080059
+[2026-09-29 08:01:37] cycle 5: done
+[2026-09-29 08:21:43] cycle 6: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_082137
+[2026-09-29 08:22:16] cycle 6: done
+[2026-09-29 08:42:21] cycle 7: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_084216
+[2026-09-29 08:42:55] cycle 7: done
+[2026-09-29 09:02:59] cycle 8: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_090255
+[2026-09-29 09:03:33] cycle 8: done
+[2026-09-29 09:23:37] cycle 9: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_092333
+[2026-09-29 09:24:11] cycle 9: done
+[2026-09-29 09:44:15] cycle 10: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_094411
+[2026-09-29 09:44:49] cycle 10: done
+[2026-09-29 10:04:52] cycle 11: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_100449
+[2026-09-29 10:05:26] cycle 11: done
+[2026-09-29 10:25:31] cycle 12: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_102526
+[2026-09-29 10:26:05] cycle 12: done
+[2026-09-29 10:46:09] cycle 13: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_104605
+[2026-09-29 10:46:43] cycle 13: done
+[2026-09-29 11:06:46] cycle 14: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_110643
+[2026-09-29 11:07:21] cycle 14: done
+[2026-09-29 11:27:25] cycle 15: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_112721
+[2026-09-29 11:27:59] cycle 15: done
+[2026-09-29 11:48:03] cycle 16: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_114759
+[2026-09-29 11:48:37] cycle 16: done
+[2026-09-29 12:08:41] cycle 17: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_120837
+[2026-09-29 12:09:15] cycle 17: done
+[2026-09-29 12:29:19] cycle 18: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_122915
+[2026-09-29 12:29:53] cycle 18: done
+[2026-09-29 12:49:57] cycle 19: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_124953
+[2026-09-29 12:50:31] cycle 19: done
+[2026-09-29 13:10:35] cycle 20: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_131031
+[2026-09-29 13:11:09] cycle 20: done
+[2026-09-29 13:31:13] cycle 21: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_133109
+[2026-09-29 13:31:47] cycle 21: done
+[2026-09-29 13:51:51] cycle 22: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_135147
+[2026-09-29 13:52:25] cycle 22: done
+[2026-09-29 14:12:29] cycle 23: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_141225
+[2026-09-29 14:13:03] cycle 23: done
+[2026-09-29 14:33:07] cycle 24: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_143303
+[2026-09-29 14:33:41] cycle 24: done
+[2026-09-29 14:53:45] cycle 25: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_145341
+[2026-09-29 14:54:19] cycle 25: done
+[2026-09-29 15:14:23] cycle 26: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_151419
+[2026-09-29 15:14:57] cycle 26: done
+[2026-09-29 15:35:01] cycle 27: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_153457
+[2026-09-29 15:35:35] cycle 27: done
+[2026-09-29 15:55:40] cycle 28: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_155535
+[2026-09-29 15:56:14] cycle 28: done
+[2026-09-29 16:16:20] cycle 29: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_161614
+[2026-09-29 16:16:54] cycle 29: done
+[2026-09-29 16:36:58] cycle 30: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_163654
+[2026-09-29 16:37:32] cycle 30: done
+[2026-09-29 16:57:36] cycle 31: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_165732
+[2026-09-29 16:58:10] cycle 31: done
+[2026-09-29 17:18:14] cycle 32: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_171810
+[2026-09-29 17:18:48] cycle 32: done
+[2026-09-29 17:38:52] cycle 33: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_173848
+[2026-09-29 17:39:26] cycle 33: done
+[2026-09-29 17:59:30] cycle 34: old_esp32=/dev/ttyUSB1 cyd=/dev/ttyUSB0 -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_175926
+[2026-09-29 18:00:04] cycle 34: done

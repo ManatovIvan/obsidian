@@ -1,0 +1,17 @@
+$ python -m pytest -v test_dsss_rx.py
+============================= test session starts ==============================
+platform linux -- Python 3.11.2, pytest-9.1.1, pluggy-1.6.0 -- /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/verification/../.venv/bin/python
+rootdir: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/verification
+collecting ... collected 9 items
+
+test_dsss_rx.py::test_conv1d_is_correlation PASSED                       [ 11%]
+test_dsss_rx.py::test_template_covers_each_chip PASSED                   [ 22%]
+test_dsss_rx.py::test_descrambler_inverts_scrambler_and_inversion PASSED [ 33%]
+test_dsss_rx.py::test_short_sfd_is_time_reverse_of_long PASSED           [ 44%]
+test_dsss_rx.py::test_crc16_example_from_standard PASSED                 [ 55%]
+test_dsss_rx.py::test_fcs_residue PASSED                                 [ 66%]
+test_dsss_rx.py::test_roundtrip_dbpsk_cfo_and_phase_flip PASSED          [ 77%]
+test_dsss_rx.py::test_roundtrip_dqpsk PASSED                             [ 88%]
+test_dsss_rx.py::test_stage1_finds_synthetic_frame PASSED                [100%]
+
+============================== 9 passed in 6.55s ===============================

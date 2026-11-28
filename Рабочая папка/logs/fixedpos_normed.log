@@ -1,0 +1,48 @@
+Устройство: cuda
+train: 644145 (53 сессий)  val: 132400 (11 сессий)  test: 133691 (11 сессий)
+Train: 400000, Val: 80000, Test: 80000
+[W1001 08:36:28.056269411 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 51975815168 bytes (free: 9583722496, total: 10264969216).
+[W1001 08:36:28.072630616 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 51975815168 bytes (free: 9841672192, total: 10264969216).
+  Epoch  1/20 | train_loss=0.0796 acc=0.9750 | val_loss=0.0559 acc=0.9916 | 30.1s
+  Epoch  2/20 | train_loss=0.0384 acc=0.9923 | val_loss=0.0391 acc=0.9924 | 26.3s
+  Epoch  3/20 | train_loss=0.0380 acc=0.9924 | val_loss=0.0404 acc=0.9923 | 25.9s
+  Epoch  4/20 | train_loss=0.0377 acc=0.9924 | val_loss=0.0430 acc=0.9918 | 25.0s
+  Epoch  5/20 | train_loss=0.0373 acc=0.9924 | val_loss=0.0395 acc=0.9917 | 25.7s
+  Epoch  6/20 | train_loss=0.0375 acc=0.9924 | val_loss=0.0406 acc=0.9923 | 25.0s
+  Epoch  7/20 | train_loss=0.0370 acc=0.9924 | val_loss=0.0393 acc=0.9924 | 25.5s
+  Epoch  8/20 | train_loss=0.0366 acc=0.9925 | val_loss=0.0400 acc=0.9911 | 25.1s
+  Epoch  9/20 | train_loss=0.0361 acc=0.9925 | val_loss=0.0543 acc=0.9875 | 25.0s
+  Epoch 10/20 | train_loss=0.0361 acc=0.9925 | val_loss=0.0374 acc=0.9925 | 25.6s
+  Epoch 11/20 | train_loss=0.0359 acc=0.9926 | val_loss=0.0533 acc=0.9875 | 25.9s
+  Epoch 12/20 | train_loss=0.0357 acc=0.9926 | val_loss=0.0383 acc=0.9925 | 24.9s
+  Epoch 13/20 | train_loss=0.0355 acc=0.9926 | val_loss=0.0391 acc=0.9914 | 26.3s
+  Epoch 14/20 | train_loss=0.0358 acc=0.9926 | val_loss=0.0383 acc=0.9925 | 25.0s
+  Epoch 15/20 | train_loss=0.0350 acc=0.9927 | val_loss=0.0425 acc=0.9904 | 25.0s
+  Epoch 16/20 | train_loss=0.0349 acc=0.9927 | val_loss=0.0372 acc=0.9925 | 25.1s
+  Epoch 17/20 | train_loss=0.0348 acc=0.9927 | val_loss=0.0371 acc=0.9925 | 25.0s
+  Epoch 18/20 | train_loss=0.0348 acc=0.9927 | val_loss=0.0372 acc=0.9925 | 25.8s
+  Epoch 19/20 | train_loss=0.0346 acc=0.9928 | val_loss=0.0372 acc=0.9927 | 25.1s
+  Epoch 20/20 | train_loss=0.0347 acc=0.9927 | val_loss=0.0375 acc=0.9922 | 26.3s
+
+Лучший val_acc: 0.9927
+
+======================================================================
+РЕЗУЛЬТАТ: фиксированная установка (router+HackRF неподвижны),
+honest session split, test -- сессии не виденные при обучении
+======================================================================
+              precision    recall  f1-score   support
+
+       legit       1.00      0.98      0.99     40000
+      attack       0.98      1.00      0.99     40000
+
+    accuracy                           0.99     80000
+   macro avg       0.99      0.99      0.99     80000
+weighted avg       0.99      0.99      0.99     80000
+
+Confusion matrix:
+[[39238   762]
+ [    0 40000]]
+
+TEST AUC (fixed position, honest session split) = 0.9948
+
+Сохранено: results_fixedpos_normed.json

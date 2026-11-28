@@ -1,0 +1,56 @@
+Устройство: cuda
+Загрузка held-out-position датасета...
+train: 1116329  val: 129659  test (pos7+pos8, НИКОГДА не виденные): 91940
+Train: 300000, Val: 60000, Test: 7168 (сбалансировано по 3584/класс)
+[W1001 08:08:28.086631090 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 51975815168 bytes (free: 9514516480, total: 10264969216).
+[W1001 08:08:28.112745430 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 51975815168 bytes (free: 9839575040, total: 10264969216).
+[W1001 08:08:59.967325312 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 50352619520 bytes (free: 9512419328, total: 10264969216).
+[W1001 08:08:59.048964076 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 50352619520 bytes (free: 9847963648, total: 10264969216).
+  Epoch  1/25 | train_loss=0.1089 acc=0.9702 | val_loss=0.0844 acc=0.9797 | 34.8s
+  Epoch  2/25 | train_loss=0.0736 acc=0.9833 | val_loss=0.0897 acc=0.9798 | 34.1s
+  Epoch  3/25 | train_loss=0.0734 acc=0.9832 | val_loss=0.0860 acc=0.9800 | 34.2s
+  Epoch  4/25 | train_loss=0.0724 acc=0.9833 | val_loss=0.0804 acc=0.9798 | 34.1s
+  Epoch  5/25 | train_loss=0.0719 acc=0.9834 | val_loss=0.0791 acc=0.9802 | 34.0s
+  Epoch  6/25 | train_loss=0.0720 acc=0.9834 | val_loss=0.0796 acc=0.9804 | 37.4s
+  Epoch  7/25 | train_loss=0.0713 acc=0.9835 | val_loss=0.0810 acc=0.9804 | 38.2s
+  Epoch  8/25 | train_loss=0.0717 acc=0.9834 | val_loss=0.0960 acc=0.9687 | 38.0s
+  Epoch  9/25 | train_loss=0.0710 acc=0.9835 | val_loss=0.0787 acc=0.9808 | 38.1s
+  Epoch 10/25 | train_loss=0.0709 acc=0.9835 | val_loss=0.0805 acc=0.9803 | 66.5s
+  Epoch 11/25 | train_loss=0.0711 acc=0.9834 | val_loss=0.0790 acc=0.9808 | 68.2s
+  Epoch 12/25 | train_loss=0.0711 acc=0.9835 | val_loss=0.0810 acc=0.9804 | 67.5s
+  Epoch 13/25 | train_loss=0.0705 acc=0.9835 | val_loss=0.0795 acc=0.9810 | 66.5s
+  Epoch 14/25 | train_loss=0.0701 acc=0.9836 | val_loss=0.0767 acc=0.9808 | 66.5s
+  Epoch 15/25 | train_loss=0.0699 acc=0.9836 | val_loss=0.0783 acc=0.9809 | 67.7s
+  Epoch 16/25 | train_loss=0.0698 acc=0.9837 | val_loss=0.0832 acc=0.9809 | 68.2s
+  Epoch 17/25 | train_loss=0.0698 acc=0.9837 | val_loss=0.0785 acc=0.9808 | 68.3s
+  Epoch 18/25 | train_loss=0.0694 acc=0.9837 | val_loss=0.0790 acc=0.9802 | 67.8s
+  Epoch 19/25 | train_loss=0.0690 acc=0.9837 | val_loss=0.0753 acc=0.9812 | 68.4s
+  Epoch 20/25 | train_loss=0.0691 acc=0.9837 | val_loss=0.0760 acc=0.9812 | 68.5s
+  Epoch 21/25 | train_loss=0.0690 acc=0.9837 | val_loss=0.0782 acc=0.9808 | 68.5s
+  Epoch 22/25 | train_loss=0.0689 acc=0.9838 | val_loss=0.0760 acc=0.9810 | 67.6s
+  Epoch 23/25 | train_loss=0.0688 acc=0.9837 | val_loss=0.0795 acc=0.9804 | 68.3s
+  Epoch 24/25 | train_loss=0.0680 acc=0.9838 | val_loss=0.0766 acc=0.9816 | 68.4s
+  Epoch 25/25 | train_loss=0.0680 acc=0.9837 | val_loss=0.0757 acc=0.9810 | 67.9s
+
+Лучший val_acc: 0.9816
+
+======================================================================
+РЕЗУЛЬТАТ: тест ИСКЛЮЧИТЕЛЬНО на pos7+pos8 (положения, никогда не
+виденные моделью ни на одном этапе обучения/валидации)
+======================================================================
+              precision    recall  f1-score   support
+
+       legit       1.00      0.00      0.00      3584
+      attack       0.50      1.00      0.67      3584
+
+    accuracy                           0.50      7168
+   macro avg       0.75      0.50      0.33      7168
+weighted avg       0.75      0.50      0.33      7168
+
+Confusion matrix:
+[[   3 3581]
+ [   0 3584]]
+
+TEST AUC (held-out positions) = 0.4914
+
+Сохранено: results_heldout_pos_fft.json

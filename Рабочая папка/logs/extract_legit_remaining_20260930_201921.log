@@ -1,0 +1,72 @@
+  window 0 [quiet /None      ]: 16457 raw -> 16455 after power filter
+
+[+] saved 16455 packets -> dataset/raw/legit_20260930_101027_packets.npz
+    legit (router): 16455
+    attack:         0
+      router: 16455
+  window 0 [quiet /None      ]: 16154 raw -> 16154 after power filter
+
+[+] saved 16154 packets -> dataset/raw/legit_20260930_103033_packets.npz
+    legit (router): 16154
+    attack:         0
+      router: 16154
+  window 0 [quiet /None      ]: 16245 raw -> 16240 after power filter
+
+[+] saved 16240 packets -> dataset/raw/legit_20260930_105015_packets.npz
+    legit (router): 16240
+    attack:         0
+      router: 16240
+  window 0 [quiet /None      ]: 16743 raw -> 16740 after power filter
+
+[+] saved 16740 packets -> dataset/raw/legit_20260930_110957_packets.npz
+    legit (router): 16740
+    attack:         0
+      router: 16740
+  window 0 [quiet /None      ]: 16908 raw -> 16905 after power filter
+
+[+] saved 16905 packets -> dataset/raw/legit_20260930_112938_packets.npz
+    legit (router): 16905
+    attack:         0
+      router: 16905
+  window 0 [quiet /None      ]: 16638 raw -> 16635 after power filter
+
+[+] saved 16635 packets -> dataset/raw/legit_20260930_114920_packets.npz
+    legit (router): 16635
+    attack:         0
+      router: 16635
+  window 0 [quiet /None      ]: 16161 raw -> 16158 after power filter
+
+[+] saved 16158 packets -> dataset/raw/legit_20260930_132803_packets.npz
+    legit (router): 16158
+    attack:         0
+      router: 16158
+  window 0 [quiet /None      ]: 16249 raw -> 16248 after power filter
+
+[+] saved 16248 packets -> dataset/raw/legit_20260930_122855_packets.npz
+    legit (router): 16248
+    attack:         0
+      router: 16248
+  window 0 [quiet /None      ]: 16046 raw -> 16041 after power filter
+
+[+] saved 16041 packets -> dataset/raw/legit_20260930_120901_packets.npz
+    legit (router): 16041
+    attack:         0
+      router: 16041
+  window 0 [quiet /None      ]: 16129 raw -> 16126 after power filter
+
+[+] saved 16126 packets -> dataset/raw/legit_20260930_124837_packets.npz
+    legit (router): 16126
+    attack:         0
+      router: 16126
+  window 0 [quiet /None      ]: 16133 raw -> 16127 after power filter
+
+[+] saved 16127 packets -> dataset/raw/legit_20260930_134744_packets.npz
+    legit (router): 16127
+    attack:         0
+      router: 16127
+  window 0 [quiet /None      ]: 16419 raw -> 16418 after power filter
+
+[+] saved 16418 packets -> dataset/raw/legit_20260930_130821_packets.npz
+    legit (router): 16418
+    attack:         0
+      router: 16418

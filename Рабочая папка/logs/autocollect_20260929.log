@@ -1,0 +1,1122 @@
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_063825.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=10.81s dur=5.0s
+[attack:cyd] t=15.81s dur=3.0s :: ['GPS Not Found', 'Finished settings nodes']
+[quiet] t=20.11s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -12.5 dBfs
+37.7 MiB / 1.000 sec = 37.7 MiB/second, average power -12.5 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -20.2 dBfs
+38.3 MiB / 1.000 sec = 38.3 MiB/second, average power -24.7 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.8 dBfs
+31.2 MiB / 0.836 sec = 37.3 MiB/second, average power -24.7 dBfs
+
+Exiting...
+Total time: 23.83610 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_063825.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.11
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.22
+    attack old_esp32  [6.50s .. 10.51s] mean_amp=39.41
+    quiet  -          [10.81s .. 15.81s] mean_amp=3.17
+    attack cyd        [15.81s .. 19.81s] mean_amp=18.54
+    quiet  -          [20.11s .. 25.11s] mean_amp=2.94
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_065906.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -12.5 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -12.6 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -16.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.2 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.4 dBfs
+20.7 MiB / 0.512 sec = 40.5 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.51198 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_065906.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.36
+    quiet  -          [1.50s .. 6.50s] mean_amp=2.99
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=39.29
+    quiet  -          [10.80s .. 15.80s] mean_amp=2.93
+    attack cyd        [15.80s .. 19.80s] mean_amp=18.25
+    quiet  -          [20.10s .. 25.10s] mean_amp=4.17
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_071944.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -13.0 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.0 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -21.5 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.8 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.8 dBfs
+
+Exiting...
+Total time: 23.50115 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_071944.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.10
+    quiet  -          [1.50s .. 6.50s] mean_amp=2.93
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=37.46
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.46
+    attack cyd        [15.80s .. 19.80s] mean_amp=16.33
+    quiet  -          [20.10s .. 25.10s] mean_amp=2.93
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_074021.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['GPS Not Found', 'Finished settings nodes']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -12.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.3 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -19.9 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -25.3 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.8 dBfs
+20.2 MiB / 0.500 sec = 40.4 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50009 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_074021.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.42
+    quiet  -          [1.50s .. 6.50s] mean_amp=2.93
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=37.64
+    quiet  -          [10.80s .. 15.80s] mean_amp=4.28
+    attack cyd        [15.80s .. 19.80s] mean_amp=16.62
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.06
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_080059.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -13.2 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.0 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.3 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -25.3 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.2 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50101 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_080059.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.11
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.12
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=36.62
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.12
+    attack cyd        [15.80s .. 19.80s] mean_amp=16.08
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.11
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_082137.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['GPS Not Found', 'Finished settings nodes']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -13.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.4 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -20.7 dBfs
+
+Exiting...
+Total time: 23.50084 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_082137.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.06
+    quiet  -          [1.50s .. 6.50s] mean_amp=2.93
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=36.72
+    quiet  -          [10.80s .. 15.80s] mean_amp=2.93
+    attack cyd        [15.80s .. 19.80s] mean_amp=16.16
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.31
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_084216.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['GPS Not Found', 'Finished settings nodes']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -13.3 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.3 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -20.1 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.8 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -22.3 dBfs
+
+Exiting...
+Total time: 23.50102 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_084216.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.23
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.19
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=37.03
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.26
+    attack cyd        [15.80s .. 19.80s] mean_amp=15.88
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.23
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_090255.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -12.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.3 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.4 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.8 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -25.3 dBfs
+
+Exiting...
+Total time: 23.50089 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_090255.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.06
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.04
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=37.61
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.12
+    attack cyd        [15.80s .. 19.80s] mean_amp=16.67
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.01
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_092333.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -13.0 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.1 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.0 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.8 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -20.7 dBfs
+
+Exiting...
+Total time: 23.50102 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_092333.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.22
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.06
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=37.89
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.48
+    attack cyd        [15.80s .. 19.80s] mean_amp=16.23
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.12
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_094411.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -13.2 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -12.3 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -21.1 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.2 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -25.2 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50100 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_094411.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.40
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.13
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=37.63
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.78
+    attack cyd        [15.80s .. 19.80s] mean_amp=16.42
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.31
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_100449.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -12.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.1 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.8 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50090 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_100449.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.11
+    quiet  -          [1.50s .. 6.50s] mean_amp=2.99
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=37.33
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.43
+    attack cyd        [15.80s .. 19.80s] mean_amp=16.18
+    quiet  -          [20.10s .. 25.10s] mean_amp=2.91
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_102526.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['GPS Not Found', 'Finished settings nodes']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -13.0 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.3 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -19.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.2 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -25.0 dBfs
+
+Exiting...
+Total time: 23.50096 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_102526.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.44
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.11
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=37.01
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.96
+    attack cyd        [15.80s .. 19.80s] mean_amp=15.55
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.25
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_104605.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -12.6 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -12.7 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -25.3 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.8 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -22.3 dBfs
+
+Exiting...
+Total time: 23.50100 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_104605.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.15
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.32
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=36.30
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.12
+    attack cyd        [15.80s .. 19.80s] mean_amp=17.11
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.01
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_110643.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -13.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -20.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.8 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50097 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_110643.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.36
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.06
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=37.08
+    quiet  -          [10.80s .. 15.80s] mean_amp=4.11
+    attack cyd        [15.80s .. 19.80s] mean_amp=15.79
+    quiet  -          [20.10s .. 25.10s] mean_amp=2.93
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_112721.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -13.0 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -12.9 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.6 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -25.3 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.2 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50085 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_112721.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.14
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.05
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=36.85
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.26
+    attack cyd        [15.80s .. 19.80s] mean_amp=16.54
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.11
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_114759.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -13.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.3 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.2 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.2 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -25.8 dBfs
+
+Exiting...
+Total time: 23.50092 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_114759.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.37
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.04
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=38.63
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.74
+    attack cyd        [15.80s .. 19.80s] mean_amp=16.82
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.31
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_120837.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -13.0 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.3 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -18.4 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -25.2 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50099 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_120837.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.19
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.05
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=36.38
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.27
+    attack cyd        [15.80s .. 19.80s] mean_amp=15.94
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.23
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_122915.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -12.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.3 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.3 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50097 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_122915.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.07
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.19
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=37.71
+    quiet  -          [10.80s .. 15.80s] mean_amp=2.99
+    attack cyd        [15.80s .. 19.80s] mean_amp=16.44
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.03
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_124953.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -13.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -12.7 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -19.3 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -25.3 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.8 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50120 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_124953.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.30
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.12
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=37.83
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.67
+    attack cyd        [15.80s .. 19.80s] mean_amp=16.56
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.11
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_131031.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -13.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.3 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.5 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.2 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50097 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_131031.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.10
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.06
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=38.98
+    quiet  -          [10.80s .. 15.80s] mean_amp=2.93
+    attack cyd        [15.80s .. 19.80s] mean_amp=16.34
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.31
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_133109.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['GPS Not Found', 'Finished settings nodes']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -14.2 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.9 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -25.3 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.2 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50085 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_133109.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.10
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.24
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=33.71
+    quiet  -          [10.80s .. 15.80s] mean_amp=2.96
+    attack cyd        [15.80s .. 19.80s] mean_amp=15.20
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.11
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_135147.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -13.3 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.1 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -25.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.4 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.3 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50092 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_135147.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.17
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.12
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=37.09
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.26
+    attack cyd        [15.80s .. 19.80s] mean_amp=16.24
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.12
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_141225.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -13.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.3 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50103 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_141225.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.13
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.19
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=38.87
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.19
+    attack cyd        [15.80s .. 19.80s] mean_amp=15.69
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.03
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_143303.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -12.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -12.9 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -20.6 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.3 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50089 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_143303.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.33
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.06
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=36.50
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.71
+    attack cyd        [15.80s .. 19.80s] mean_amp=17.00
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.23
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_145341.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -13.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.0 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -21.7 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.4 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -20.8 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50096 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_145341.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.17
+    quiet  -          [1.50s .. 6.50s] mean_amp=2.98
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=36.93
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.12
+    attack cyd        [15.80s .. 19.80s] mean_amp=16.33
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.41
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_151419.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -13.5 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -12.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.4 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.2 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50083 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_151419.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.13
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.12
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=38.66
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.04
+    attack cyd        [15.80s .. 19.80s] mean_amp=15.98
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.23
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_153457.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -13.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.4 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -25.2 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50098 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_153457.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.00
+    quiet  -          [1.50s .. 6.50s] mean_amp=2.93
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=37.14
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.06
+    attack cyd        [15.80s .. 19.80s] mean_amp=15.64
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.02
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_155535.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['GPS Not Found', 'Finished settings nodes']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -12.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -12.6 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -18.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.8 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50095 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_155535.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.34
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.12
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=36.50
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.50
+    attack cyd        [15.80s .. 19.80s] mean_amp=17.25
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.39
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_161614.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['GPS Not Found', 'Finished settings nodes']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -12.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -21.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.8 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50099 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_161614.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.12
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.06
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=37.00
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.36
+    attack cyd        [15.80s .. 19.80s] mean_amp=16.03
+    quiet  -          [20.10s .. 25.10s] mean_amp=2.94
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_163654.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -12.5 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -12.4 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -18.9 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.8 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50091 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_163654.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.27
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.06
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=37.37
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.51
+    attack cyd        [15.80s .. 19.80s] mean_amp=17.28
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.23
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_165732.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -11.6 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -11.6 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -18.6 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.5 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50096 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_165732.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.13
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.12
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=34.87
+    quiet  -          [10.80s .. 15.80s] mean_amp=2.91
+    attack cyd        [15.80s .. 19.80s] mean_amp=21.29
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.35
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_171810.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -12.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -12.6 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -25.2 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50094 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_171810.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 2.94
+    quiet  -          [1.50s .. 6.50s] mean_amp=2.97
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=37.02
+    quiet  -          [10.80s .. 15.80s] mean_amp=2.93
+    attack cyd        [15.80s .. 19.80s] mean_amp=19.08
+    quiet  -          [20.10s .. 25.10s] mean_amp=2.92
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_173848.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -13.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -25.3 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.8 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 23.50101 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_173848.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.06
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.19
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=38.19
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.06
+    attack cyd        [15.80s .. 19.80s] mean_amp=16.32
+    quiet  -          [20.10s .. 25.10s] mean_amp=2.92
+[+] opening Marauder devices: {'old_esp32': '/dev/ttyUSB1', 'cyd': '/dev/ttyUSB0'}
+    old_esp32 (/dev/ttyUSB1): target set to urfu ch13
+    cyd (/dev/ttyUSB0): target set to urfu ch13
+[+] starting hackrf_transfer: 23.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_175926.bin
+[quiet] t=1.50s dur=5.0s
+[attack:old_esp32] t=6.50s dur=3.0s :: ['Failed to mount SD Card', 'SD Card NOT Supported']
+[quiet] t=10.80s dur=5.0s
+[attack:cyd] t=15.80s dur=3.0s :: ['Could not detect GPS baudrate', 'GPS Not Found']
+[quiet] t=20.10s dur=5.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 40.1 MiB/second, average power -13.2 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -13.0 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -25.2 dBfs
+20.2 MiB / 0.501 sec = 40.3 MiB/second, average power -22.3 dBfs
+
+Exiting...
+Total time: 23.50094 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/auto_20260929_175926.meta.json
+[+] windows: 5
+    baseline (quiet) mean amplitude: 3.25
+    quiet  -          [1.50s .. 6.50s] mean_amp=3.05
+    attack old_esp32  [6.50s .. 10.50s] mean_amp=36.93
+    quiet  -          [10.80s .. 15.80s] mean_amp=3.67
+    attack cyd        [15.80s .. 19.80s] mean_amp=16.45
+    quiet  -          [20.10s .. 25.10s] mean_amp=3.02

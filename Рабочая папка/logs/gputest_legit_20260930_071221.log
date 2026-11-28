@@ -1,0 +1,6 @@
+  window 0 [quiet /None      ]: 15750 raw -> 15750 after power filter
+
+[+] saved 15750 packets -> dataset/raw/legit_20260930_071221_packets.npz
+    legit (router): 15750
+    attack:         0
+      router: 15750

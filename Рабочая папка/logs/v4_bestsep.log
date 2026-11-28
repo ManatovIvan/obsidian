@@ -1,0 +1,47 @@
+Устройство: cuda
+Train (legit only): 300000
+[W1001 07:45:18.682259603 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 13094617088 bytes (free: 9015394304, total: 10264969216).
+[W1001 07:45:18.696543056 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 13094617088 bytes (free: 9132834816, total: 10264969216).
+[W1001 07:45:18.759793461 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 51975815168 bytes (free: 9099280384, total: 10264969216).
+[W1001 07:45:18.773225661 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 51975815168 bytes (free: 9233498112, total: 10264969216).
+[W1001 07:45:50.862773100 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 12685672448 bytes (free: 9015394304, total: 10264969216).
+[W1001 07:45:51.932556134 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 12685672448 bytes (free: 9076211712, total: 10264969216).
+[W1001 07:45:51.934854579 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 50352619520 bytes (free: 9076211712, total: 10264969216).
+[W1001 07:45:51.952869174 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 50352619520 bytes (free: 9166389248, total: 10264969216).
+  Epoch  1/30 | train_loss=0.01833 | sep=0.524 | 36.4s
+  Epoch  2/30 | train_loss=0.00103 | sep=0.521 | 36.0s
+  Epoch  3/30 | train_loss=0.00063 | sep=0.516 | 36.4s
+  Epoch  4/30 | train_loss=0.00046 | sep=0.511 | 35.9s
+  Epoch  5/30 | train_loss=0.00037 | sep=0.505 | 36.7s
+  Epoch  6/30 | train_loss=0.00031 | sep=0.496 | 35.9s
+  Epoch  7/30 | train_loss=0.00027 | sep=0.488 | 36.9s
+  Epoch  8/30 | train_loss=0.00024 | sep=0.480 | 35.8s
+  Epoch  9/30 | train_loss=0.00021 | sep=0.469 | 36.2s
+  Epoch 10/30 | train_loss=0.00020 | sep=0.460 | 36.6s
+  Epoch 11/30 | train_loss=0.00018 | sep=0.452 | 36.0s
+  Epoch 12/30 | train_loss=0.00017 | sep=0.444 | 36.8s
+  Epoch 13/30 | train_loss=0.00016 | sep=0.435 | 35.9s
+  Epoch 14/30 | train_loss=0.00015 | sep=0.426 | 36.4s
+  Epoch 15/30 | train_loss=0.00014 | sep=0.418 | 36.4s
+  Epoch 16/30 | train_loss=0.00014 | sep=0.412 | 35.6s
+  Epoch 17/30 | train_loss=0.00013 | sep=0.406 | 36.3s
+  Epoch 18/30 | train_loss=0.00013 | sep=0.398 | 35.8s
+  Epoch 19/30 | train_loss=0.00013 | sep=0.392 | 36.5s
+  Epoch 20/30 | train_loss=0.00012 | sep=0.386 | 35.8s
+  Epoch 21/30 | train_loss=0.00012 | sep=0.382 | 36.1s
+  Epoch 22/30 | train_loss=0.00012 | sep=0.376 | 35.7s
+  Epoch 23/30 | train_loss=0.00011 | sep=0.369 | 36.1s
+  Epoch 24/30 | train_loss=0.00011 | sep=0.366 | 36.3s
+  Epoch 25/30 | train_loss=0.00011 | sep=0.360 | 35.9s
+  Epoch 26/30 | train_loss=0.00010 | sep=0.358 | 36.4s
+  Epoch 27/30 | train_loss=0.00011 | sep=0.354 | 35.8s
+  Epoch 28/30 | train_loss=0.00010 | sep=0.350 | 36.7s
+  Epoch 29/30 | train_loss=0.00010 | sep=0.346 | 35.9s
+  Epoch 30/30 | train_loss=0.00010 | sep=0.345 | 36.3s
+
+Лучший val sep: 0.524 (отбор чекпойнта ПО SEPARATION, не по loss)
+
+TEST ROC AUC (checkpoint selected by best val separation) = 0.9717
+[[36019  3981]
+ [  762 39238]]
+Сохранено: results_v4_bestsep.json

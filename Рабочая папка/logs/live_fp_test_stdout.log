@@ -1,0 +1,657 @@
+[+] Устройство: cuda
+[+] hackrf_transfer -r - -f 2472000000 -s 20000000 -l 16 -g 0
+call hackrf_set_sample_rate(20000000 Hz/20.000 MHz)
+call hackrf_set_hw_sync_mode(0)
+call hackrf_set_freq(2472000000 Hz/2472.000 MHz)
+Stop with Ctrl-C
+ 0.3 MiB / 1.000 sec =  0.3 MiB/second, average power -35.2 dBfs
+[+] Разгон 15с -- держите канал чистым (без атак) прямо сейчас, система копит эталонные образцы...
+21.5 MiB / 1.000 sec = 21.5 MiB/second, average power -23.2 dBfs
+37.5 MiB / 1.000 sec = 37.5 MiB/second, average power -23.2 dBfs
+37.7 MiB / 1.000 sec = 37.8 MiB/second, average power -19.7 dBfs
+37.5 MiB / 1.000 sec = 37.5 MiB/second, average power -23.1 dBfs
+31.2 MiB / 1.000 sec = 31.2 MiB/second, average power -20.4 dBfs
+34.6 MiB / 1.000 sec = 34.6 MiB/second, average power -23.1 dBfs
+38.0 MiB / 1.000 sec = 38.0 MiB/second, average power -19.4 dBfs
+37.5 MiB / 1.000 sec = 37.5 MiB/second, average power -21.3 dBfs
+38.0 MiB / 1.000 sec = 38.0 MiB/second, average power -23.1 dBfs
+36.2 MiB / 1.000 sec = 36.2 MiB/second, average power -23.7 dBfs
+38.5 MiB / 1.000 sec = 38.5 MiB/second, average power -23.2 dBfs
+35.4 MiB / 1.011 sec = 35.0 MiB/second, average power -23.2 dBfs
+35.9 MiB / 0.989 sec = 36.3 MiB/second, average power -21.8 dBfs
+36.4 MiB / 1.000 sec = 36.4 MiB/second, average power -21.1 dBfs
+37.2 MiB / 1.000 sec = 37.2 MiB/second, average power -23.1 dBfs
+[+] Разгон завершён: 71 эталонных образцов (median=-21.56 mad=0.69 min=-24.03 max=-18.64), порог=-18.130621678466795
+[+] Начинаю выносить вердикты...
+
+[stat] всплесков: 224  декодировано: 195  claim=router: 139  baseline: 77  порог: -18.17400813781738  deauth/claim=router: 3  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 0  пропущено(перегрузка): 0
+37.0 MiB / 1.000 sec = 37.0 MiB/second, average power -23.0 dBfs
+37.2 MiB / 1.000 sec = 37.2 MiB/second, average power -23.8 dBfs
+  [  12.154s] PROBE_RESP заявлен от РОУТЕРА (addr2=28:28:5d:e0:6c:c6) НО RF-отпечаток НЕ совпадает (logit=-18.10 thr=-18.17) -> ВОЗМОЖНА ПОДДЕЛЬНАЯ ТОЧКА ДОСТУПА
+34.1 MiB / 1.000 sec = 34.1 MiB/second, average power -19.5 dBfs
+38.5 MiB / 1.000 sec = 38.5 MiB/second, average power -22.3 dBfs
+  [  14.858s] deauth от роутера, RF-отпечаток совпадает (logit=-23.19 thr=-18.36) -- легитимный deauth самого роутера
+38.3 MiB / 1.000 sec = 38.3 MiB/second, average power -23.2 dBfs
+[stat] всплесков: 302  декодировано: 266  claim=router: 190  baseline: 106  порог: -18.16208816253662  deauth/claim=router: 4  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+35.9 MiB / 1.000 sec = 35.9 MiB/second, average power -21.4 dBfs
+38.8 MiB / 1.000 sec = 38.8 MiB/second, average power -23.3 dBfs
+37.2 MiB / 1.000 sec = 37.2 MiB/second, average power -19.5 dBfs
+34.3 MiB / 1.000 sec = 34.3 MiB/second, average power -20.6 dBfs
+36.2 MiB / 1.000 sec = 36.2 MiB/second, average power -23.8 dBfs
+37.5 MiB / 1.001 sec = 37.5 MiB/second, average power -23.5 dBfs
+  [  19.552s] deauth от роутера, RF-отпечаток совпадает (logit=-21.15 thr=-18.16) -- легитимный deauth самого роутера
+25.4 MiB / 1.024 sec = 24.8 MiB/second, average power -23.7 dBfs
+[stat] всплесков: 367  декодировано: 322  claim=router: 234  baseline: 135  порог: -18.078768498535155  deauth/claim=router: 5  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+36.2 MiB / 0.976 sec = 37.1 MiB/second, average power -19.7 dBfs
+31.7 MiB / 1.000 sec = 31.7 MiB/second, average power -21.1 dBfs
+35.1 MiB / 1.000 sec = 35.1 MiB/second, average power -22.8 dBfs
+35.9 MiB / 1.000 sec = 35.9 MiB/second, average power -22.9 dBfs
+36.2 MiB / 1.000 sec = 36.2 MiB/second, average power -25.0 dBfs
+33.0 MiB / 1.000 sec = 33.0 MiB/second, average power -20.5 dBfs
+31.2 MiB / 1.000 sec = 31.2 MiB/second, average power -22.4 dBfs
+37.0 MiB / 1.000 sec = 37.0 MiB/second, average power -21.9 dBfs
+21.5 MiB / 1.000 sec = 21.5 MiB/second, average power -23.7 dBfs
+29.6 MiB / 1.000 sec = 29.6 MiB/second, average power -23.3 dBfs
+[stat] всплесков: 430  декодировано: 379  claim=router: 272  baseline: 154  порог: -18.061198956604002  deauth/claim=router: 5  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 8 (~8с отставания от реального времени)
+28.8 MiB / 1.000 sec = 28.8 MiB/second, average power -23.8 dBfs
+32.5 MiB / 1.000 sec = 32.5 MiB/second, average power -21.5 dBfs
+33.8 MiB / 1.000 sec = 33.8 MiB/second, average power -21.1 dBfs
+33.6 MiB / 1.000 sec = 33.6 MiB/second, average power -23.4 dBfs
+23.1 MiB / 1.000 sec = 23.1 MiB/second, average power -23.2 dBfs
+26.5 MiB / 1.007 sec = 26.3 MiB/second, average power -22.5 dBfs
+  [  23.994s] deauth от роутера, RF-отпечаток совпадает (logit=-21.57 thr=-18.05) -- легитимный deauth самого роутера
+[stat] всплесков: 445  декодировано: 394  claim=router: 284  baseline: 163  порог: -18.053305394287108  deauth/claim=router: 6  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 12 (~12с отставания от реального времени)
+24.6 MiB / 0.993 sec = 24.8 MiB/second, average power -20.9 dBfs
+29.9 MiB / 1.000 sec = 29.9 MiB/second, average power -21.6 dBfs
+36.2 MiB / 1.000 sec = 36.2 MiB/second, average power -22.9 dBfs
+35.4 MiB / 1.000 sec = 35.4 MiB/second, average power -23.6 dBfs
+33.3 MiB / 1.000 sec = 33.3 MiB/second, average power -23.8 dBfs
+26.5 MiB / 1.000 sec = 26.5 MiB/second, average power -21.9 dBfs
+24.6 MiB / 1.000 sec = 24.6 MiB/second, average power -17.4 dBfs
+24.4 MiB / 1.000 sec = 24.4 MiB/second, average power -22.6 dBfs
+24.6 MiB / 1.000 sec = 24.6 MiB/second, average power -22.3 dBfs
+16.0 MiB / 1.000 sec = 16.0 MiB/second, average power -22.6 dBfs
+13.9 MiB / 1.000 sec = 13.9 MiB/second, average power -24.8 dBfs
+[stat] всплесков: 474  декодировано: 420  claim=router: 301  baseline: 171  порог: -18.006773717041014  deauth/claim=router: 6  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 17 (~17с отставания от реального времени)
+21.5 MiB / 1.000 sec = 21.5 MiB/second, average power -21.3 dBfs
+30.7 MiB / 1.000 sec = 30.7 MiB/second, average power -23.6 dBfs
+33.6 MiB / 1.000 sec = 33.6 MiB/second, average power -21.0 dBfs
+35.4 MiB / 1.000 sec = 35.4 MiB/second, average power -23.6 dBfs
+28.6 MiB / 1.000 sec = 28.6 MiB/second, average power -19.5 dBfs
+22.3 MiB / 1.000 sec = 22.3 MiB/second, average power -21.6 dBfs
+24.1 MiB / 1.000 sec = 24.1 MiB/second, average power -22.4 dBfs
+[stat] всплесков: 494  декодировано: 438  claim=router: 312  baseline: 178  порог: -17.940370328063963  deauth/claim=router: 6  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 22 (~22с отставания от реального времени)
+26.5 MiB / 1.000 sec = 26.5 MiB/second, average power -20.9 dBfs
+37.0 MiB / 1.000 sec = 37.0 MiB/second, average power -21.2 dBfs
+[!] очередь необработанных чанков растёт: 22 (~22с отставания от реального времени)
+38.8 MiB / 1.000 sec = 38.8 MiB/second, average power -19.7 dBfs
+[!] очередь необработанных чанков растёт: 23 (~23с отставания от реального времени)
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -22.9 dBfs
+  [  28.447s] deauth от роутера, RF-отпечаток совпадает (logit=-21.32 thr=-17.94) -- легитимный deauth самого роутера
+[!] очередь необработанных чанков растёт: 23 (~23с отставания от реального времени)
+39.1 MiB / 1.000 sec = 39.1 MiB/second, average power -21.0 dBfs
+34.3 MiB / 1.000 sec = 34.3 MiB/second, average power -23.1 dBfs
+[stat] всплесков: 562  декодировано: 501  claim=router: 359  baseline: 209  порог: -18.188698536987303  deauth/claim=router: 7  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 23 (~23с отставания от реального времени)
+37.5 MiB / 1.000 sec = 37.5 MiB/second, average power -24.2 dBfs
+[!] очередь необработанных чанков растёт: 23 (~23с отставания от реального времени)
+37.7 MiB / 1.000 sec = 37.8 MiB/second, average power -21.4 dBfs
+[!] очередь необработанных чанков растёт: 23 (~23с отставания от реального времени)
+36.2 MiB / 1.000 sec = 36.2 MiB/second, average power -23.4 dBfs
+[!] очередь необработанных чанков растёт: 23 (~23с отставания от реального времени)
+38.8 MiB / 1.000 sec = 38.8 MiB/second, average power -19.5 dBfs
+[!] очередь необработанных чанков растёт: 23 (~23с отставания от реального времени)
+37.5 MiB / 1.000 sec = 37.5 MiB/second, average power -23.4 dBfs
+37.0 MiB / 1.000 sec = 37.0 MiB/second, average power -23.1 dBfs
+[stat] всплесков: 646  декодировано: 580  claim=router: 417  baseline: 246  порог: -18.21583915435791  deauth/claim=router: 7  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 23 (~23с отставания от реального времени)
+37.2 MiB / 1.000 sec = 37.2 MiB/second, average power -22.1 dBfs
+[!] очередь необработанных чанков растёт: 24 (~24с отставания от реального времени)
+36.4 MiB / 1.000 sec = 36.4 MiB/second, average power -22.4 dBfs
+  [  36.229s] deauth/disassoc для ДРУГОЙ сети (addr2=28:28:5d:e0:6c:86) -- не наша проблема
+[!] очередь необработанных чанков растёт: 24 (~24с отставания от реального времени)
+33.6 MiB / 1.000 sec = 33.6 MiB/second, average power -20.4 dBfs
+  [  37.867s] deauth/disassoc для ДРУГОЙ сети (addr2=51:50:ba:c0:d9:8c) -- не наша проблема
+[!] очередь необработанных чанков растёт: 24 (~24с отставания от реального времени)
+37.5 MiB / 1.001 sec = 37.4 MiB/second, average power -21.6 dBfs
+38.8 MiB / 0.999 sec = 38.8 MiB/second, average power -20.8 dBfs
+[!] очередь необработанных чанков растёт: 24 (~24с отставания от реального времени)
+34.3 MiB / 0.999 sec = 34.4 MiB/second, average power -22.3 dBfs
+[stat] всплесков: 731  декодировано: 655  claim=router: 469  baseline: 278  порог: -18.193123585815428  deauth/claim=router: 7  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 24 (~24с отставания от реального времени)
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+  [  40.112s] deauth от роутера, RF-отпечаток совпадает (logit=-23.09 thr=-18.18) -- легитимный deauth самого роутера
+[!] очередь необработанных чанков растёт: 24 (~24с отставания от реального времени)
+35.7 MiB / 1.000 sec = 35.6 MiB/second, average power -23.6 dBfs
+36.7 MiB / 1.000 sec = 36.7 MiB/second, average power -20.5 dBfs
+[!] очередь необработанных чанков растёт: 25 (~25с отставания от реального времени)
+35.7 MiB / 1.000 sec = 35.6 MiB/second, average power -23.2 dBfs
+[!] очередь необработанных чанков растёт: 25 (~25с отставания от реального времени)
+36.7 MiB / 1.000 sec = 36.7 MiB/second, average power -22.3 dBfs
+[stat] всплесков: 812  декодировано: 726  claim=router: 524  baseline: 307  порог: -18.20297885620117  deauth/claim=router: 8  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 25 (~25с отставания от реального времени)
+36.7 MiB / 1.000 sec = 36.7 MiB/second, average power -19.0 dBfs
+37.0 MiB / 1.002 sec = 36.9 MiB/second, average power -23.0 dBfs
+[!] очередь необработанных чанков растёт: 25 (~25с отставания от реального времени)
+38.0 MiB / 0.999 sec = 38.1 MiB/second, average power -20.8 dBfs
+[!] очередь необработанных чанков растёт: 25 (~25с отставания от реального времени)
+33.8 MiB / 1.000 sec = 33.8 MiB/second, average power -23.1 dBfs
+  [  46.669s] deauth от роутера, RF-отпечаток совпадает (logit=-21.67 thr=-18.16) -- легитимный deauth самого роутера
+[!] очередь необработанных чанков растёт: 26 (~26с отставания от реального времени)
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.3 dBfs
+37.2 MiB / 1.000 sec = 37.2 MiB/second, average power -21.1 dBfs
+[stat] всплесков: 890  декодировано: 791  claim=router: 575  baseline: 335  порог: -18.146607167358397  deauth/claim=router: 9  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 26 (~26с отставания от реального времени)
+33.3 MiB / 1.000 sec = 33.3 MiB/second, average power -22.9 dBfs
+  [  48.138s] deauth/disassoc для ДРУГОЙ сети (addr2=51:50:ba:c0:d9:8c) -- не наша проблема
+[!] очередь необработанных чанков растёт: 26 (~26с отставания от реального времени)
+33.0 MiB / 1.000 sec = 33.0 MiB/second, average power -19.7 dBfs
+35.1 MiB / 1.000 sec = 35.1 MiB/second, average power -22.8 dBfs
+[!] очередь необработанных чанков растёт: 27 (~27с отставания от реального времени)
+34.6 MiB / 1.000 sec = 34.6 MiB/second, average power -23.2 dBfs
+  [  50.187s] deauth/disassoc для ДРУГОЙ сети (addr2=50:50:ba:c0:d9:8c) -- не наша проблема
+[!] очередь необработанных чанков растёт: 27 (~27с отставания от реального времени)
+37.7 MiB / 1.000 sec = 37.7 MiB/second, average power -21.7 dBfs
+35.7 MiB / 1.000 sec = 35.7 MiB/second, average power -23.2 dBfs
+[stat] всплесков: 977  декодировано: 873  claim=router: 636  baseline: 364  порог: -18.123897320861815  deauth/claim=router: 9  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 27 (~27с отставания от реального времени)
+37.7 MiB / 1.000 sec = 37.7 MiB/second, average power -22.8 dBfs
+[!] очередь необработанных чанков растёт: 27 (~27с отставания от реального времени)
+38.0 MiB / 1.000 sec = 38.0 MiB/second, average power -20.7 dBfs
+[!] очередь необработанных чанков растёт: 27 (~27с отставания от реального времени)
+33.6 MiB / 1.000 sec = 33.6 MiB/second, average power -22.0 dBfs
+[!] очередь необработанных чанков растёт: 27 (~27с отставания от реального времени)
+38.5 MiB / 1.000 sec = 38.5 MiB/second, average power -21.5 dBfs
+[!] очередь необработанных чанков растёт: 28 (~28с отставания от реального времени)
+36.2 MiB / 1.000 sec = 36.2 MiB/second, average power -23.6 dBfs
+[stat] всплесков: 1062  декодировано: 949  claim=router: 692  baseline: 401  порог: -18.064324147338866  deauth/claim=router: 9  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 28 (~28с отставания от реального времени)
+36.7 MiB / 1.000 sec = 36.7 MiB/second, average power -22.2 dBfs
+[!] очередь необработанных чанков растёт: 27 (~27с отставания от реального времени)
+38.5 MiB / 1.000 sec = 38.5 MiB/second, average power -20.7 dBfs
+[!] очередь необработанных чанков растёт: 27 (~27с отставания от реального времени)
+37.2 MiB / 1.000 sec = 37.2 MiB/second, average power -23.7 dBfs
+  [  59.798s] deauth от роутера, RF-отпечаток совпадает (logit=-22.32 thr=-18.22) -- легитимный deauth самого роутера
+[!] очередь необработанных чанков растёт: 27 (~27с отставания от реального времени)
+38.8 MiB / 1.000 sec = 38.8 MiB/second, average power -21.5 dBfs
+36.7 MiB / 1.000 sec = 36.7 MiB/second, average power -19.1 dBfs
+[!] очередь необработанных чанков растёт: 28 (~28с отставания от реального времени)
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.0 dBfs
+[stat] всплесков: 1157  декодировано: 1034  claim=router: 755  baseline: 438  порог: -18.200647122497557  deauth/claim=router: 10  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 28 (~28с отставания от реального времени)
+38.3 MiB / 1.000 sec = 38.3 MiB/second, average power -20.7 dBfs
+[!] очередь необработанных чанков растёт: 28 (~28с отставания от реального времени)
+36.7 MiB / 1.000 sec = 36.7 MiB/second, average power -23.8 dBfs
+[!] очередь необработанных чанков растёт: 28 (~28с отставания от реального времени)
+36.7 MiB / 1.000 sec = 36.7 MiB/second, average power -21.0 dBfs
+  [  64.490s] deauth/disassoc для ДРУГОЙ сети (addr2=28:28:5d:e0:ec:ce) -- не наша проблема
+[!] очередь необработанных чанков растёт: 28 (~28с отставания от реального времени)
+38.0 MiB / 1.000 sec = 38.0 MiB/second, average power -21.8 dBfs
+[!] очередь необработанных чанков растёт: 27 (~27с отставания от реального времени)
+[!] очередь необработанных чанков растёт: 27 (~27с отставания от реального времени)
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.0 dBfs
+[stat] всплесков: 1274  декодировано: 1140  claim=router: 830  baseline: 482  порог: -18.081467396850584  deauth/claim=router: 10  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 27 (~27с отставания от реального времени)
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.3 dBfs
+[!] очередь необработанных чанков растёт: 27 (~27с отставания от реального времени)
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.1 dBfs
+  [  69.143s] deauth/disassoc для ДРУГОЙ сети (addr2=52:50:ba:c0:d9:8c) -- не наша проблема
+[!] очередь необработанных чанков растёт: 27 (~27с отставания от реального времени)
+38.8 MiB / 1.000 sec = 38.8 MiB/second, average power -21.4 dBfs
+[!] очередь необработанных чанков растёт: 27 (~27с отставания от реального времени)
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -22.5 dBfs
+[!] очередь необработанных чанков растёт: 27 (~27с отставания от реального времени)
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -21.8 dBfs
+[!] очередь необработанных чанков растёт: 26 (~26с отставания от реального времени)
+38.8 MiB / 1.000 sec = 38.8 MiB/second, average power -21.9 dBfs
+  [  73.854s] deauth от роутера, RF-отпечаток совпадает (logit=-21.07 thr=-18.05) -- легитимный deauth самого роутера
+[stat] всплесков: 1389  декодировано: 1246  claim=router: 906  baseline: 526  порог: -18.045870549316405  deauth/claim=router: 11  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 26 (~26с отставания от реального времени)
+[!] очередь необработанных чанков растёт: 26 (~26с отставания от реального времени)
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -21.0 dBfs
+[!] очередь необработанных чанков растёт: 26 (~26с отставания от реального времени)
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -20.4 dBfs
+[!] очередь необработанных чанков растёт: 25 (~25с отставания от реального времени)
+[!] очередь необработанных чанков растёт: 25 (~25с отставания от реального времени)
+37.2 MiB / 1.000 sec = 37.2 MiB/second, average power -24.2 dBfs
+  [  78.283s] deauth от роутера, RF-отпечаток совпадает (logit=-21.36 thr=-18.07) -- легитимный deauth самого роутера
+[!] очередь необработанных чанков растёт: 25 (~25с отставания от реального времени)
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.1 dBfs
+[!] очередь необработанных чанков растёт: 24 (~24с отставания от реального времени)
+[!] очередь необработанных чанков растёт: 24 (~24с отставания от реального времени)
+38.8 MiB / 1.000 sec = 38.8 MiB/second, average power -19.7 dBfs
+[stat] всплесков: 1542  декодировано: 1380  claim=router: 1005  baseline: 586  порог: -18.06840968811035  deauth/claim=router: 12  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 24 (~24с отставания от реального времени)
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -20.8 dBfs
+[!] очередь необработанных чанков растёт: 23 (~23с отставания от реального времени)
+[!] очередь необработанных чанков растёт: 23 (~23с отставания от реального времени)
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.3 dBfs
+[!] очередь необработанных чанков растёт: 23 (~23с отставания от реального времени)
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.5 dBfs
+[!] очередь необработанных чанков растёт: 22 (~22с отставания от реального времени)
+39.1 MiB / 1.000 sec = 39.1 MiB/second, average power -21.7 dBfs
+[!] очередь необработанных чанков растёт: 22 (~22с отставания от реального времени)
+  [  87.827s] deauth от роутера, RF-отпечаток совпадает (logit=-19.61 thr=-18.15) -- легитимный deauth самого роутера
+[!] очередь необработанных чанков растёт: 22 (~22с отставания от реального времени)
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.0 dBfs
+[!] очередь необработанных чанков растёт: 21 (~21с отставания от реального времени)
+39.3 MiB / 1.007 sec = 39.0 MiB/second, average power -21.9 dBfs
+[stat] всплесков: 1701  декодировано: 1518  claim=router: 1108  baseline: 640  порог: -18.130402333374022  deauth/claim=router: 13  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 21 (~21с отставания от реального времени)
+[!] очередь необработанных чанков растёт: 21 (~21с отставания от реального времени)
+39.6 MiB / 0.993 sec = 39.9 MiB/second, average power -22.1 dBfs
+[!] очередь необработанных чанков растёт: 20 (~20с отставания от реального времени)
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -21.3 dBfs
+  [  92.662s] deauth/disassoc для ДРУГОЙ сети (addr2=52:50:ba:c0:d9:8c) -- не наша проблема
+[!] очередь необработанных чанков растёт: 20 (~20с отставания от реального времени)
+[!] очередь необработанных чанков растёт: 20 (~20с отставания от реального времени)
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -22.9 dBfs
+[!] очередь необработанных чанков растёт: 19 (~19с отставания от реального времени)
+39.1 MiB / 1.000 sec = 39.1 MiB/second, average power -21.9 dBfs
+[!] очередь необработанных чанков растёт: 19 (~19с отставания от реального времени)
+[!] очередь необработанных чанков растёт: 19 (~19с отставания от реального времени)
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.8 dBfs
+[stat] всплесков: 1844  декодировано: 1641  claim=router: 1199  baseline: 695  порог: -18.021851307983397  deauth/claim=router: 13  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 18 (~18с отставания от реального времени)
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -21.2 dBfs
+[!] очередь необработанных чанков растёт: 18 (~18с отставания от реального времени)
+[!] очередь необработанных чанков растёт: 18 (~18с отставания от реального времени)
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -21.4 dBfs
+[!] очередь необработанных чанков растёт: 17 (~17с отставания от реального времени)
+39.1 MiB / 1.000 sec = 39.1 MiB/second, average power -21.7 dBfs
+  [ 101.855s] deauth/disassoc для ДРУГОЙ сети (addr2=51:50:ba:c0:d9:8c) -- не наша проблема
+[!] очередь необработанных чанков растёт: 17 (~17с отставания от реального времени)
+  [ 102.682s] deauth от роутера, RF-отпечаток совпадает (logit=-20.96 thr=-18.04) -- легитимный deauth самого роутера
+[!] очередь необработанных чанков растёт: 17 (~17с отставания от реального времени)
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.0 dBfs
+[!] очередь необработанных чанков растёт: 16 (~16с отставания от реального времени)
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.3 dBfs
+[!] очередь необработанных чанков растёт: 16 (~16с отставания от реального времени)
+[stat] всплесков: 2004  декодировано: 1786  claim=router: 1306  baseline: 752  порог: -18.030739552612303  deauth/claim=router: 14  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 16 (~16с отставания от реального времени)
+39.1 MiB / 1.000 sec = 39.1 MiB/second, average power -21.4 dBfs
+[!] очередь необработанных чанков растёт: 15 (~15с отставания от реального времени)
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -21.3 dBfs
+  [ 107.365s] deauth/disassoc для ДРУГОЙ сети (addr2=51:50:ba:c0:d9:8c) -- не наша проблема
+  [ 107.696s] deauth/disassoc для ДРУГОЙ сети (addr2=50:50:ba:c0:d9:8c) -- не наша проблема
+[!] очередь необработанных чанков растёт: 15 (~15с отставания от реального времени)
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -20.9 dBfs
+[!] очередь необработанных чанков растёт: 15 (~15с отставания от реального времени)
+[!] очередь необработанных чанков растёт: 14 (~14с отставания от реального времени)
+38.0 MiB / 1.000 sec = 38.0 MiB/second, average power -23.2 dBfs
+[!] очередь необработанных чанков растёт: 14 (~14с отставания от реального времени)
+38.5 MiB / 1.000 sec = 38.5 MiB/second, average power -22.9 dBfs
+[!] очередь необработанных чанков растёт: 14 (~14с отставания от реального времени)
+  [ 112.723s] deauth/disassoc для ДРУГОЙ сети (addr2=66:50:ba:c0:d9:8c) -- не наша проблема
+[stat] всплесков: 2132  декодировано: 1897  claim=router: 1393  baseline: 802  порог: -17.973617322082518  deauth/claim=router: 14  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 14 (~14с отставания от реального времени)
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -20.2 dBfs
+[!] очередь необработанных чанков растёт: 13 (~13с отставания от реального времени)
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -21.4 dBfs
+[!] очередь необработанных чанков растёт: 13 (~13с отставания от реального времени)
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.3 dBfs
+[!] очередь необработанных чанков растёт: 13 (~13с отставания от реального времени)
+[!] очередь необработанных чанков растёт: 12 (~12с отставания от реального времени)
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.3 dBfs
+  [ 117.774s] deauth от роутера, RF-отпечаток совпадает (logit=-22.54 thr=-18.00) -- легитимный deauth самого роутера
+[!] очередь необработанных чанков растёт: 12 (~12с отставания от реального времени)
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -20.9 dBfs
+[!] очередь необработанных чанков растёт: 12 (~12с отставания от реального времени)
+[!] очередь необработанных чанков растёт: 11 (~11с отставания от реального времени)
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.4 dBfs
+[stat] всплесков: 2286  декодировано: 2033  claim=router: 1497  baseline: 864  порог: -17.997368580932616  deauth/claim=router: 15  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 11 (~11с отставания от реального времени)
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -19.8 dBfs
+[!] очередь необработанных чанков растёт: 11 (~11с отставания от реального времени)
+  [ 122.824s] deauth от роутера, RF-отпечаток совпадает (logit=-22.25 thr=-18.00) -- легитимный deauth самого роутера
+[!] очередь необработанных чанков растёт: 10 (~10с отставания от реального времени)
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.3 dBfs
+[!] очередь необработанных чанков растёт: 10 (~10с отставания от реального времени)
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -20.6 dBfs
+[!] очередь необработанных чанков растёт: 10 (~10с отставания от реального времени)
+[!] очередь необработанных чанков растёт: 9 (~9с отставания от реального времени)
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.3 dBfs
+[!] очередь необработанных чанков растёт: 9 (~9с отставания от реального времени)
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -22.1 dBfs
+  [ 127.788s] deauth от роутера, RF-отпечаток совпадает (logit=-20.18 thr=-17.97) -- легитимный deauth самого роутера
+[!] очередь необработанных чанков растёт: 9 (~9с отставания от реального времени)
+[stat] всплесков: 2444  декодировано: 2181  claim=router: 1604  baseline: 922  порог: -17.973617322082518  deauth/claim=router: 17  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 8 (~8с отставания от реального времени)
+38.3 MiB / 1.000 sec = 38.3 MiB/second, average power -20.5 dBfs
+[!] очередь необработанных чанков растёт: 8 (~8с отставания от реального времени)
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.3 dBfs
+[!] очередь необработанных чанков растёт: 8 (~8с отставания от реального времени)
+[!] очередь необработанных чанков растёт: 7 (~7с отставания от реального времени)
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.0 dBfs
+  [ 132.830s] deauth/disassoc для ДРУГОЙ сети (addr2=50:50:ba:c0:d9:8c) -- не наша проблема
+[!] очередь необработанных чанков растёт: 7 (~7с отставания от реального времени)
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.0 dBfs
+[!] очередь необработанных чанков растёт: 7 (~7с отставания от реального времени)
+[!] очередь необработанных чанков растёт: 6 (~6с отставания от реального времени)
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.7 dBfs
+[!] очередь необработанных чанков растёт: 6 (~6с отставания от реального времени)
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -21.2 dBfs
+[stat] всплесков: 2590  декодировано: 2317  claim=router: 1695  baseline: 977  порог: -18.01967693054199  deauth/claim=router: 17  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+[!] очередь необработанных чанков растёт: 6 (~6с отставания от реального времени)
+  [ 137.914s] deauth/disassoc для ДРУГОЙ сети (addr2=28:28:5d:e0:ec:c7) -- не наша проблема
+38.5 MiB / 1.000 sec = 38.5 MiB/second, average power -22.1 dBfs
+39.1 MiB / 1.000 sec = 39.1 MiB/second, average power -21.1 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.1 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.3 dBfs
+  [ 142.262s] deauth/disassoc для ДРУГОЙ сети (addr2=51:50:ba:c0:d9:8c) -- не наша проблема
+  [ 142.955s] deauth от роутера, RF-отпечаток совпадает (logit=-19.63 thr=-18.04) -- легитимный deauth самого роутера
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -22.6 dBfs
+[stat] всплесков: 2734  декодировано: 2448  claim=router: 1786  baseline: 1033  порог: -18.039406544799803  deauth/claim=router: 18  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -21.3 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.7 dBfs
+  [ 147.993s] deauth от роутера, RF-отпечаток совпадает (logit=-22.25 thr=-18.05) -- легитимный deauth самого роутера
+39.1 MiB / 1.000 sec = 39.1 MiB/second, average power -23.6 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -20.1 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -22.1 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -20.5 dBfs
+[stat] всплесков: 2872  декодировано: 2566  claim=router: 1873  baseline: 1088  порог: -18.10432506286621  deauth/claim=router: 19  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.3 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.0 dBfs
+39.1 MiB / 1.000 sec = 39.1 MiB/second, average power -23.0 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.4 dBfs
+  [ 158.069s] deauth от роутера, RF-отпечаток совпадает (logit=-23.42 thr=-18.11) -- легитимный deauth самого роутера
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -19.3 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -22.9 dBfs
+[stat] всплесков: 3009  декодировано: 2687  claim=router: 1959  baseline: 1136  порог: -18.112156636352537  deauth/claim=router: 20  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.3 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.0 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.1 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -19.9 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -20.8 dBfs
+[stat] всплесков: 3100  декодировано: 2765  claim=router: 2016  baseline: 1169  порог: -18.111969716186522  deauth/claim=router: 20  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -20.9 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.0 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.7 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -21.3 dBfs
+  [ 168.230s] deauth от роутера, RF-отпечаток совпадает (logit=-22.18 thr=-18.11) -- легитимный deauth самого роутера
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -19.4 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -22.8 dBfs
+[stat] всплесков: 3224  декодировано: 2875  claim=router: 2095  baseline: 1210  порог: -18.093340642089842  deauth/claim=router: 21  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -22.1 dBfs
+39.1 MiB / 1.000 sec = 39.1 MiB/second, average power -22.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.3 dBfs
+  [ 173.290s] deauth от роутера, RF-отпечаток совпадает (logit=-19.17 thr=-18.07) -- легитимный deauth самого роутера
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -20.8 dBfs
+  [ 174.698s] deauth/disassoc для ДРУГОЙ сети (addr2=51:50:ba:c0:d9:8c) -- не наша проблема
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.3 dBfs
+[stat] всплесков: 3320  декодировано: 2958  claim=router: 2153  baseline: 1243  порог: -18.0823924609375  deauth/claim=router: 22  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.6 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.4 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -21.3 dBfs
+  [ 178.355s] deauth от роутера, RF-отпечаток совпадает (logit=-21.34 thr=-18.07) -- легитимный deauth самого роутера
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -20.8 dBfs
+39.1 MiB / 1.000 sec = 39.1 MiB/second, average power -23.3 dBfs
+[stat] всплесков: 3408  декодировано: 3035  claim=router: 2209  baseline: 1276  порог: -18.0577285357666  deauth/claim=router: 23  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.4 dBfs
+38.8 MiB / 1.000 sec = 38.8 MiB/second, average power -22.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.5 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.3 dBfs
+[stat] всплесков: 3491  декодировано: 3112  claim=router: 2261  baseline: 1310  порог: -18.11103606903076  deauth/claim=router: 23  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.8 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -20.9 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -22.8 dBfs
+  [ 188.481s] deauth от роутера, RF-отпечаток совпадает (logit=-19.61 thr=-18.11) -- легитимный deauth самого роутера
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -21.3 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.3 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.3 dBfs
+[stat] всплесков: 3596  декодировано: 3203  claim=router: 2329  baseline: 1350  порог: -18.11117435180664  deauth/claim=router: 24  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -22.4 dBfs
+  [ 193.536s] deauth от роутера, RF-отпечаток совпадает (logit=-19.24 thr=-18.11) -- легитимный deauth самого роутера
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -21.1 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.1 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+[stat] всплесков: 3685  декодировано: 3281  claim=router: 2384  baseline: 1385  порог: -18.14129329406738  deauth/claim=router: 25  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -22.0 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -21.1 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.3 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -21.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.4 dBfs
+[stat] всплесков: 3780  декодировано: 3366  claim=router: 2444  baseline: 1420  порог: -18.16934562408447  deauth/claim=router: 25  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -21.8 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -21.1 dBfs
+  [ 203.677s] deauth от роутера, RF-отпечаток совпадает (logit=-22.59 thr=-18.16) -- легитимный deauth самого роутера
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -19.8 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.3 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+[stat] всплесков: 3879  декодировано: 3452  claim=router: 2506  baseline: 1457  порог: -18.225003010864256  deauth/claim=router: 26  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -20.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.4 dBfs
+  [ 208.746s] deauth от роутера, RF-отпечаток совпадает (logit=-21.51 thr=-18.22) -- легитимный deauth самого роутера
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -19.8 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.5 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.0 dBfs
+[stat] всплесков: 3973  декодировано: 3536  claim=router: 2563  baseline: 1489  порог: -18.225565678710936  deauth/claim=router: 27  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.2 dBfs
+  [ 213.812s] deauth от роутера, RF-отпечаток совпадает (logit=-21.54 thr=-18.21) -- легитимный deauth самого роутера
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -18.7 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -21.8 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.0 dBfs
+[stat] всплесков: 4073  декодировано: 3630  claim=router: 2627  baseline: 1524  порог: -18.221720463867186  deauth/claim=router: 28  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+39.1 MiB / 1.000 sec = 39.1 MiB/second, average power -23.3 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.4 dBfs
+  [ 218.876s] deauth от роутера, RF-отпечаток совпадает (logit=-21.26 thr=-18.22) -- легитимный deauth самого роутера
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -20.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.2 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.1 dBfs
+[stat] всплесков: 4183  декодировано: 3727  claim=router: 2696  baseline: 1566  порог: -18.221720463867186  deauth/claim=router: 29  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -22.8 dBfs
+  [ 223.947s] deauth/disassoc для ДРУГОЙ сети (addr2=50:50:ba:c0:d9:8c) -- не наша проблема
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.3 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.2 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.7 dBfs
+[stat] всплесков: 4270  декодировано: 3801  claim=router: 2752  baseline: 1599  порог: -18.224152333374022  deauth/claim=router: 29  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 1  пропущено(перегрузка): 0
+39.1 MiB / 1.000 sec = 39.1 MiB/second, average power -23.4 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -22.6 dBfs
+  [ 229.023s] PROBE_RESP заявлен от РОУТЕРА (addr2=28:28:5d:e0:6c:c6) НО RF-отпечаток НЕ совпадает (logit=-15.14 thr=-18.21) -> ВОЗМОЖНА ПОДДЕЛЬНАЯ ТОЧКА ДОСТУПА
+  [ 229.009s] deauth/disassoc для ДРУГОЙ сети (addr2=28:28:5d:e0:2c:84) -- не наша проблема
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -19.8 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.2 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.0 dBfs
+[stat] всплесков: 4372  декодировано: 3892  claim=router: 2816  baseline: 1640  порог: -18.21483016693115  deauth/claim=router: 29  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.3 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -19.9 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -22.9 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+[stat] всплесков: 4462  декодировано: 3972  claim=router: 2876  baseline: 1679  порог: -18.235739476318358  deauth/claim=router: 29  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.2 dBfs
+39.1 MiB / 1.000 sec = 39.1 MiB/second, average power -19.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -21.8 dBfs
+39.1 MiB / 1.000 sec = 39.1 MiB/second, average power -24.0 dBfs
+[stat] всплесков: 4560  декодировано: 4061  claim=router: 2940  baseline: 1716  порог: -18.232589490051268  deauth/claim=router: 29  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.4 dBfs
+  [ 244.199s] deauth от роутера, RF-отпечаток совпадает (logit=-20.27 thr=-18.23) -- легитимный deauth самого роутера
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -20.8 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -21.1 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.3 dBfs
+[stat] всплесков: 4655  декодировано: 4142  claim=router: 3000  baseline: 1751  порог: -18.226670033569334  deauth/claim=router: 30  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -20.5 dBfs
+  [ 249.265s] deauth от роутера, RF-отпечаток совпадает (logit=-21.91 thr=-18.22) -- легитимный deauth самого роутера
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -20.9 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.7 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -22.5 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.4 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.4 dBfs
+  [ 254.340s] deauth от роутера, RF-отпечаток совпадает (logit=-20.40 thr=-18.21) -- легитимный deauth самого роутера
+[stat] всплесков: 4761  декодировано: 4240  claim=router: 3069  baseline: 1793  порог: -18.207110173339842  deauth/claim=router: 32  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.6 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.0 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.7 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -21.4 dBfs
+  [ 259.399s] deauth от роутера, RF-отпечаток совпадает (logit=-19.89 thr=-18.23) -- легитимный deauth самого роутера
+[stat] всплесков: 4853  декодировано: 4319  claim=router: 3124  baseline: 1825  порог: -18.224074132080077  deauth/claim=router: 33  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.2 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -21.8 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.6 dBfs
+[stat] всплесков: 4945  декодировано: 4400  claim=router: 3182  baseline: 1861  порог: -18.241127736206053  deauth/claim=router: 33  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -22.2 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -20.9 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.3 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -24.0 dBfs
+  [ 269.553s] deauth от роутера, RF-отпечаток совпадает (logit=-21.38 thr=-18.25) -- легитимный deauth самого роутера
+[stat] всплесков: 5035  декодировано: 4478  claim=router: 3238  baseline: 1896  порог: -18.252724415893553  deauth/claim=router: 34  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -20.5 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.8 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.0 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -21.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.7 dBfs
+  [ 274.629s] deauth от роутера, RF-отпечаток совпадает (logit=-20.18 thr=-18.24) -- легитимный deauth самого роутера
+[stat] всплесков: 5128  декодировано: 4559  claim=router: 3298  baseline: 1929  порог: -18.241127736206053  deauth/claim=router: 35  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.3 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -21.8 dBfs
+  [ 276.538s] deauth/disassoc для ДРУГОЙ сети (addr2=51:50:ba:c0:d9:8c) -- не наша проблема
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.4 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.4 dBfs
+  [ 279.271s] deauth/disassoc для ДРУГОЙ сети (addr2=51:50:ba:c0:d9:8c) -- не наша проблема
+  [ 279.706s] deauth от роутера, RF-отпечаток совпадает (logit=-23.45 thr=-18.23) -- легитимный deauth самого роутера
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -21.3 dBfs
+[stat] всплесков: 5245  декодировано: 4667  claim=router: 3367  baseline: 1972  порог: -18.228930241699217  deauth/claim=router: 36  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.4 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -19.3 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -22.1 dBfs
+  [ 284.781s] deauth от роутера, RF-отпечаток совпадает (logit=-20.84 thr=-18.22) -- легитимный deauth самого роутера
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.6 dBfs
+[stat] всплесков: 5343  декодировано: 4750  claim=router: 3428  baseline: 2000  порог: -18.21950889312744  deauth/claim=router: 37  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -22.9 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -19.4 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.3 dBfs
+  [ 289.844s] deauth от роутера, RF-отпечаток совпадает (logit=-20.94 thr=-18.22) -- легитимный deauth самого роутера
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.8 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.8 dBfs
+[stat] всплесков: 5457  декодировано: 4850  claim=router: 3497  baseline: 2000  порог: -18.22348190032959  deauth/claim=router: 38  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -20.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -20.9 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.7 dBfs
+  [ 294.911s] deauth от роутера, RF-отпечаток совпадает (logit=-19.89 thr=-18.22) -- легитимный deauth самого роутера
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -21.4 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -22.9 dBfs
+[stat] всплесков: 5553  декодировано: 4939  claim=router: 3562  baseline: 2000  порог: -18.223209149475096  deauth/claim=router: 39  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -22.9 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.0 dBfs
+39.1 MiB / 1.000 sec = 39.1 MiB/second, average power -23.7 dBfs
+  [ 299.955s] deauth от роутера, RF-отпечаток совпадает (logit=-21.61 thr=-18.23) -- легитимный deauth самого роутера
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -20.5 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -22.9 dBfs
+[stat] всплесков: 5646  декодировано: 5023  claim=router: 3625  baseline: 2000  порог: -18.221688992614745  deauth/claim=router: 40  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.7 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.4 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -20.5 dBfs
+  [ 305.015s] deauth от роутера, RF-отпечаток совпадает (logit=-21.69 thr=-18.23) -- легитимный deauth самого роутера
+39.1 MiB / 1.000 sec = 39.1 MiB/second, average power -22.4 dBfs
+[stat] всплесков: 5734  декодировано: 5099  claim=router: 3679  baseline: 2000  порог: -18.218745  deauth/claim=router: 41  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -21.0 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -21.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -20.9 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -22.4 dBfs
+  [ 310.074s] deauth от роутера, RF-отпечаток совпадает (logit=-21.68 thr=-18.22) -- легитимный deauth самого роутера
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -22.8 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -19.9 dBfs
+[stat] всплесков: 5859  декодировано: 5216  claim=router: 3766  baseline: 2000  порог: -18.214956051940916  deauth/claim=router: 42  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.8 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.7 dBfs
+  [ 315.139s] deauth от роутера, RF-отпечаток совпадает (logit=-21.20 thr=-18.21) -- легитимный deauth самого роутера
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -21.5 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.8 dBfs
+[stat] всплесков: 5945  декодировано: 5293  claim=router: 3820  baseline: 2000  порог: -18.21228004180908  deauth/claim=router: 43  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.2 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.1 dBfs
+  [ 320.230s] deauth от роутера, RF-отпечаток совпадает (logit=-20.04 thr=-18.22) -- легитимный deauth самого роутера
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.3 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.1 dBfs
+[stat] всплесков: 6049  декодировано: 5386  claim=router: 3889  baseline: 2000  порог: -18.204124219055174  deauth/claim=router: 44  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.3 dBfs
+39.1 MiB / 1.000 sec = 39.1 MiB/second, average power -23.3 dBfs
+  [ 325.306s] deauth от роутера, RF-отпечаток совпадает (logit=-20.82 thr=-18.20) -- легитимный deauth самого роутера
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -20.5 dBfs
+39.1 MiB / 1.000 sec = 39.1 MiB/second, average power -20.8 dBfs
+  [ 327.373s] deauth/disassoc для ДРУГОЙ сети (addr2=51:50:ba:c0:d9:8c) -- не наша проблема
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.1 dBfs
+[stat] всплесков: 6144  декодировано: 5469  claim=router: 3949  baseline: 2000  порог: -18.197343594665526  deauth/claim=router: 45  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.4 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -21.4 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -20.4 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+39.1 MiB / 1.000 sec = 39.1 MiB/second, average power -23.0 dBfs
+[stat] всплесков: 6236  декодировано: 5547  claim=router: 4002  baseline: 2000  порог: -18.199779278869627  deauth/claim=router: 45  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.4 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.4 dBfs
+  [ 335.416s] deauth от роутера, RF-отпечаток совпадает (logit=-20.96 thr=-18.20) -- легитимный deauth самого роутера
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.3 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -20.9 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+[stat] всплесков: 6325  декодировано: 5625  claim=router: 4057  baseline: 2000  порог: -18.193129307861327  deauth/claim=router: 46  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.7 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -19.9 dBfs
+  [ 340.471s] deauth от роутера, RF-отпечаток совпадает (logit=-22.57 thr=-18.19) -- легитимный deauth самого роутера
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -22.4 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -20.9 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.3 dBfs
+[stat] всплесков: 6420  декодировано: 5708  claim=router: 4119  baseline: 2000  порог: -18.1951739855957  deauth/claim=router: 47  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.7 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -22.3 dBfs
+  [ 345.523s] deauth от роутера, RF-отпечаток совпадает (logit=-22.99 thr=-18.19) -- легитимный deauth самого роутера
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -22.2 dBfs
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -21.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.6 dBfs
+[stat] всплесков: 6509  декодировано: 5788  claim=router: 4178  baseline: 2000  порог: -18.201504475708006  deauth/claim=router: 48  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -22.2 dBfs
+  [ 350.585s] deauth от роутера, RF-отпечаток совпадает (logit=-21.41 thr=-18.21) -- легитимный deauth самого роутера
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -22.7 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.0 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -23.3 dBfs
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -20.9 dBfs
+[stat] всплесков: 6609  декодировано: 5882  claim=router: 4246  baseline: 2000  порог: -18.21087909423828  deauth/claim=router: 49  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+39.3 MiB / 1.000 sec = 39.3 MiB/second, average power -23.7 dBfs
+  [ 355.666s] deauth от роутера, RF-отпечаток совпадает (logit=-20.88 thr=-18.21) -- легитимный deauth самого роутера
+39.6 MiB / 1.000 sec = 39.6 MiB/second, average power -21.3 dBfs
+36.4 MiB / 1.000 sec = 36.4 MiB/second, average power -24.5 dBfs
+37.0 MiB / 1.000 sec = 37.0 MiB/second, average power -23.1 dBfs
+35.9 MiB / 1.000 sec = 35.9 MiB/second, average power -22.9 dBfs
+37.5 MiB / 1.000 sec = 37.5 MiB/second, average power -23.3 dBfs
+[stat] всплесков: 6690  декодировано: 5952  claim=router: 4298  baseline: 2000  порог: -18.23287273132324  deauth/claim=router: 50  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+37.5 MiB / 1.000 sec = 37.5 MiB/second, average power -19.7 dBfs
+  [ 360.500s] deauth от роутера, RF-отпечаток совпадает (logit=-21.69 thr=-18.24) -- легитимный deauth самого роутера
+35.9 MiB / 1.000 sec = 35.9 MiB/second, average power -22.6 dBfs
+36.4 MiB / 1.000 sec = 36.4 MiB/second, average power -23.3 dBfs
+36.4 MiB / 1.000 sec = 36.4 MiB/second, average power -21.5 dBfs
+38.0 MiB / 1.000 sec = 38.0 MiB/second, average power -23.6 dBfs
+[stat] всплесков: 6766  декодировано: 6018  claim=router: 4343  baseline: 2000  порог: -18.22693896972656  deauth/claim=router: 51  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+37.7 MiB / 1.000 sec = 37.7 MiB/second, average power -22.5 dBfs
+38.3 MiB / 1.000 sec = 38.3 MiB/second, average power -22.9 dBfs
+34.1 MiB / 1.000 sec = 34.1 MiB/second, average power -21.7 dBfs
+37.0 MiB / 1.000 sec = 37.0 MiB/second, average power -21.1 dBfs
+  [ 366.183s] deauth/disassoc для ДРУГОЙ сети (addr2=51:50:ba:c0:d9:8c) -- не наша проблема
+29.9 MiB / 1.000 sec = 29.9 MiB/second, average power -20.1 dBfs
+[stat] всплесков: 6835  декодировано: 6077  claim=router: 4387  baseline: 2000  порог: -18.237583882446287  deauth/claim=router: 51  СПУФИНГ: 0  broadcast-CTS: 0  fake-AP: 2  пропущено(перегрузка): 0
+34.3 MiB / 1.000 sec = 34.3 MiB/second, average power -20.8 dBfs

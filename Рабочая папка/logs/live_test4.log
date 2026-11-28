@@ -1,0 +1,30 @@
+[+] hackrf_transfer -r - -f 2472000000 -s 20000000 -l 16 -g 0
+[+] Разгон 10с -- держите канал чистым (без атак) прямо сейчас, система копит эталонные образцы...
+[+] Разгон завершён: 2 эталонных образцов (median=-5.61 mad=1.72 min=-7.33 max=-3.88), порог=ещё не набран
+[+] Начинаю выносить вердикты...
+
+[stat] всплесков: 98  декодировано: 15  claim=router: 6  baseline: 2  порог: ?  deauth/claim=router: 0  СПУФИНГ: 0
+[stat] всплесков: 146  декодировано: 25  claim=router: 13  baseline: 4  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+[stat] всплесков: 188  декодировано: 29  claim=router: 14  baseline: 5  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+[stat] всплесков: 230  декодировано: 31  claim=router: 15  baseline: 6  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+[stat] всплесков: 266  декодировано: 36  claim=router: 18  baseline: 7  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+  [   8.194s] deauth/disassoc для ДРУГОЙ сети (addr2=28:6c:8f:c4:d9:8c) -- не наша проблема
+[stat] всплесков: 303  декодировано: 41  claim=router: 19  baseline: 8  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+[stat] всплесков: 346  декодировано: 45  claim=router: 21  baseline: 9  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+[stat] всплесков: 396  декодировано: 48  claim=router: 24  baseline: 11  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+[stat] всплесков: 441  декодировано: 55  claim=router: 28  baseline: 12  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+[stat] всплесков: 488  декодировано: 61  claim=router: 31  baseline: 13  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+[stat] всплесков: 543  декодировано: 68  claim=router: 34  baseline: 15  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+[stat] всплесков: 590  декодировано: 72  claim=router: 37  baseline: 17  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+[stat] всплесков: 621  декодировано: 80  claim=router: 42  baseline: 21  порог: 0.5347483090209959  deauth/claim=router: 1  СПУФИНГ: 0
+[stat] всплесков: 663  декодировано: 87  claim=router: 46  baseline: 24  порог: 0.47327541625976544  deauth/claim=router: 1  СПУФИНГ: 0
+[stat] всплесков: 807  декодировано: 169  claim=router: 48  baseline: 26  порог: -0.31349921905517597  deauth/claim=router: 1  СПУФИНГ: 0
+[stat] всплесков: 869  декодировано: 179  claim=router: 53  baseline: 29  порог: 1.0482647351074217  deauth/claim=router: 1  СПУФИНГ: 0
+[stat] всплесков: 903  декодировано: 184  claim=router: 56  baseline: 31  порог: -0.18918729507446308  deauth/claim=router: 1  СПУФИНГ: 0
+[stat] всплесков: 952  декодировано: 190  claim=router: 61  baseline: 34  порог: 0.7006564072418211  deauth/claim=router: 1  СПУФИНГ: 0
+[stat] всплесков: 993  декодировано: 193  claim=router: 64  baseline: 35  порог: 0.5347483090209959  deauth/claim=router: 1  СПУФИНГ: 0
+[stat] всплесков: 1039  декодировано: 198  claim=router: 66  baseline: 37  порог: 0.5155947140502928  deauth/claim=router: 1  СПУФИНГ: 0
+[stat] всплесков: 1082  декодировано: 204  claim=router: 69  baseline: 38  порог: 0.8009455136108397  deauth/claim=router: 1  СПУФИНГ: 0
+[stat] всплесков: 1119  декодировано: 210  claim=router: 72  baseline: 40  порог: 1.2980880669403074  deauth/claim=router: 1  СПУФИНГ: 0
+  [  28.623s] deauth от роутера, RF-отпечаток совпадает (logit=-17.27 thr=1.07) -- легитимный deauth самого роутера
+[stat] всплесков: 1164  декодировано: 215  claim=router: 76  baseline: 43  порог: 0.522670500640869  deauth/claim=router: 2  СПУФИНГ: 0

@@ -1,0 +1,1062 @@
+{
+ "EQKQ2C4M|3|2 bytes per IQ sample": {
+  "annotation": "4FWSBAG3",
+  "attachment": "EZ4RCPV8",
+  "comment": "Цитата из кода: verification/iq_io.py:52"
+ },
+ "EQKQ2C4M|3|binary IQ file of int8 samples (2 bytes per IQ sample)": {
+  "annotation": "26U3RVWQ",
+  "attachment": "EZ4RCPV8",
+  "comment": "Цитата из кода: verification/iq_io.py:13"
+ },
+ "EQKQ2C4M|3|dtype=np.int8": {
+  "annotation": "FFNAQMJD",
+  "attachment": "EZ4RCPV8",
+  "comment": "Цитата из кода: verification/iq_io.py:66"
+ },
+ "EQKQ2C4M|3|samples = np.fromfile('out.iq', dtype=np.int8)": {
+  "annotation": "CGAKR5B9",
+  "attachment": "EZ4RCPV8",
+  "comment": "Цитата из кода: verification/iq_io.py:39"
+ },
+ "EQKQ2C4M|3|samples = samples[::2] + 1j * samples[1::2]": {
+  "annotation": "TABX4XIU",
+  "attachment": "EZ4RCPV8",
+  "comment": "Цитата из кода: verification/iq_io.py:45"
+ },
+ "343EFDIU|8|This is equivalent to the Wilcoxon test of ranks": {
+  "annotation": "7CSKAXIQ",
+  "attachment": "7SDFQTKR",
+  "comment": "Цитата из кода: verification/metrics.py:15"
+ },
+ "343EFDIU|8|the AUC of a classifier is equivalent to the probability that the classifier will rank a randomly chosen positive instance higher than a randomly chosen negative instance": {
+  "annotation": "EM2J99S8",
+  "attachment": "7SDFQTKR",
+  "comment": "Цитата из кода: verification/metrics.py:14"
+ },
+ "4WI4S249|5|Because rogue devices do not appear in the training stage": {
+  "annotation": "X7AIUCM3",
+  "attachment": "8GW9NDIN",
+  "comment": "Цитата из кода: verification/models.py:80"
+ },
+ "4WI4S249|6|The mean square error (MSE) between u and u": {
+  "annotation": "2ZDP597X",
+  "attachment": "8GW9NDIN",
+  "comment": "Цитата из кода: verification/models.py:191"
+ },
+ "5AG9M5DK|7|there is no sharp increase past 800 samples": {
+  "annotation": "WNWNXZPG",
+  "attachment": "QDRQPB3N",
+  "comment": "Цитата из кода: verification/dataset_build.py:25"
+ },
+ "5FRQD424|30|Определяет меру сходства между двумя различными сигналами": {
+  "annotation": "9RNK83V3",
+  "attachment": "GSE4BV6A",
+  "comment": "Цитата из кода: verification/dsss_rx.py:180"
+ },
+ "5FRQD424|97|Критерием оптимальности таких фильтров является получение на выходе максимально возможного отношения амплитудного значения сигнала к действующему значению помехи": {
+  "annotation": "5Q5PR8RC",
+  "attachment": "GSE4BV6A",
+  "comment": "Цитата из кода: verification/dsss_rx.py:211"
+ },
+ "5FRQD424|97|Реакция согласованного фильтра эквивалентна действию корреляционного приемника": {
+  "annotation": "CAFV2UTP",
+  "attachment": "GSE4BV6A",
+  "comment": "Цитата из кода: verification/dsss_rx.py:46"
+ },
+ "5FRQD424|97|Согласованные фильтры предназначены для выделения сигналов известной формы на фоне шумов": {
+  "annotation": "CHVMZEQE",
+  "attachment": "GSE4BV6A",
+  "comment": "Цитата из кода: verification/dsss_rx.py:45"
+ },
+ "8B73M9ND|4|helperNormalizeFramePower(txWaveform)": {
+  "annotation": "E5SRK9QU",
+  "attachment": "P5855MQE",
+  "comment": "Цитата из кода: verification/models.py:34"
+ },
+ "8M6KI8HE|2|is always between 0 and 1": {
+  "annotation": "CUP66E65",
+  "attachment": "EFPBWX22",
+  "comment": "Цитата из кода: verification/models.py:99"
+ },
+ "8M6KI8HE|2|values in each dimension of the preprocessed vector": {
+  "annotation": "ASF56XTQ",
+  "attachment": "EFPBWX22",
+  "comment": "Цитата из кода: verification/models.py:98"
+ },
+ "8M6KI8HE|4|1 × (3 × 1)": {
+  "annotation": "ZHFT5NQX",
+  "attachment": "EFPBWX22",
+  "comment": "Цитата из кода: verification/models.py:79"
+ },
+ "8M6KI8HE|4|128 × (10 × 1)": {
+  "annotation": "4FDDXMZU",
+  "attachment": "EFPBWX22",
+  "comment": "Цитата из кода: verification/models.py:78"
+ },
+ "8M6KI8HE|4|128 × (3 × 2)": {
+  "annotation": "KK4WMIJ3",
+  "attachment": "EFPBWX22",
+  "comment": "Цитата из кода: verification/models.py:78"
+ },
+ "8M6KI8HE|4|1280 (or 480) × 2": {
+  "annotation": "R2RSKXHM",
+  "attachment": "EFPBWX22",
+  "comment": "Цитата из кода: verification/models.py:77"
+ },
+ "8M6KI8HE|4|Sigmoid": {
+  "annotation": "ERPIH9VI",
+  "attachment": "EFPBWX22",
+  "comment": "Цитата из кода: verification/models.py:79"
+ },
+ "8M6KI8HE|4|The initial learning rate was set to 0.001": {
+  "annotation": "R6MQJU5G",
+  "attachment": "EFPBWX22",
+  "comment": "Цитата из кода: verification/models.py:111"
+ },
+ "8M6KI8HE|4|The training was repeated until the validation accuracy didn't improve within ten epochs.": {
+  "annotation": "TTGGMSGA",
+  "attachment": "EFPBWX22",
+  "comment": "Цитата из кода: verification/models.py:112"
+ },
+ "8M6KI8HE|4|Then the best validation parameters were stored for performance evaluation.": {
+  "annotation": "MRNW7IF3",
+  "attachment": "EFPBWX22",
+  "comment": "Цитата из кода: verification/models.py:113"
+ },
+ "8M6KI8HE|4|UpSampling": {
+  "annotation": "8UIC8A9P",
+  "attachment": "EFPBWX22",
+  "comment": "Цитата из кода: verification/models.py:79"
+ },
+ "8M6KI8HE|4|using an Adam solver with a batch size of 64": {
+  "annotation": "IXQHA2NE",
+  "attachment": "EFPBWX22",
+  "comment": "Цитата из кода: verification/models.py:111"
+ },
+ "DDSA936W|6|we shall create a collection of block lengths": {
+  "annotation": "FRDK5TEN",
+  "attachment": "CDHJ349I",
+  "comment": "Цитата из кода: verification/metrics.py:28"
+ },
+ "JHCW99MH|159|1) the station (STA) is not transmitting a frame, and 2) the station (STA) is not receiving a frame": {
+  "annotation": "ZTF6HT9V",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dataset_build.py:84"
+ },
+ "JHCW99MH|2050|counting in increments of microseconds": {
+  "annotation": "HK6ZVA2U",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dataset_build.py:43"
+ },
+ "JHCW99MH|2754|All transmitted bits shall be scrambled using the feedthrough scrambler": {
+  "annotation": "NBTRXDQT",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:235"
+ },
+ "JHCW99MH|2754|The LSB shall be transmitted first in time.": {
+  "annotation": "JCUV8G7P",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:87"
+ },
+ "JHCW99MH|2754|The SFD shall be X'F3A0' (MSB to LSB). The LSB shall be transmitted first in time.": {
+  "annotation": "QJB4E5NM",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:49"
+ },
+ "JHCW99MH|2754|The entire PHY preamble and header shall be transmitted using the 1 Mb/s DBPSK modulation": {
+  "annotation": "Z9Z2QHCE",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:25"
+ },
+ "JHCW99MH|2754|X'0A' (MSB to LSB) for 1 Mb/s DBPSK": {
+  "annotation": "VVEITADP",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:58"
+ },
+ "JHCW99MH|2754|X'14' (MSB to LSB) for 2 Mb/s DQPSK": {
+  "annotation": "UBI9G2X5",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:58"
+ },
+ "JHCW99MH|2754|indicates the number of microseconds required to transmit the MPDU": {
+  "annotation": "SBUU78GZ",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:249"
+ },
+ "JHCW99MH|2755|0101 0000 0000 0000 0000 0011 0000 0000 (leftmost bit transmitted first in time)": {
+  "annotation": "QV8B3JC7",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/test_dsss_rx.py:52"
+ },
+ "JHCW99MH|2755|0101 1011 0101 0111 (leftmost bit transmitted first in time)": {
+  "annotation": "UR6V43DN",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/test_dsss_rx.py:53"
+ },
+ "JHCW99MH|2755|The CRC-16 FCS shall be the 1s complement of the remainder": {
+  "annotation": "A2SWPBHI",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:98"
+ },
+ "JHCW99MH|2755|The protected bits shall be processed in transmit order.": {
+  "annotation": "V8GWQC6F",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:99"
+ },
+ "JHCW99MH|2756|The polynomial G(z) = z –7 + z –4 + 1 shall be used to scramble all bits transmitted by the DSSS PHY.": {
+  "annotation": "2MAUMI5G",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:75"
+ },
+ "JHCW99MH|2756|which requires no prior knowledge of the transmitter initialization of the scrambler for receive processing": {
+  "annotation": "IG7ZCSJ6",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:76"
+ },
+ "JHCW99MH|2757|by multiplying by 8 for 1 Mb/s and by 4 for 2 Mb/s": {
+  "annotation": "ISFPZ4BJ",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:60"
+ },
+ "JHCW99MH|2757|starting with the first symbol (1 bit for DBPSK or 2 bits for DQPSK) of the MPDU": {
+  "annotation": "VXFXUE4X",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:256"
+ },
+ "JHCW99MH|2765|+1, –1, +1, +1, –1, +1, +1, +1, –1, –1, –1": {
+  "annotation": "NSHCWN8J",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:31"
+ },
+ "JHCW99MH|2765|The first chip shall be aligned at the start of a transmitted symbol.": {
+  "annotation": "WP8JE8FB",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:37"
+ },
+ "JHCW99MH|2765|The leftmost chip shall be output first in time.": {
+  "annotation": "A63D3EJ6",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:32"
+ },
+ "JHCW99MH|2765|The symbol duration shall be exactly 11 chips long.": {
+  "annotation": "7RNVVTJ7",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:29"
+ },
+ "JHCW99MH|2765|d0 is first in time": {
+  "annotation": "DBW8P5KZ",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:191"
+ },
+ "JHCW99MH|2765|shall be defined as counterclockwise rotation.": {
+  "annotation": "9UFUCZKB",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:190"
+ },
+ "JHCW99MH|2767|The PN code chip clock frequency tolerance shall be ± 25 ppm.": {
+  "annotation": "HJ8EJ2HT",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:69"
+ },
+ "JHCW99MH|2767|The transmitted spectral products shall be less than –30 dBr": {
+  "annotation": "S9K5B7F7",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:39"
+ },
+ "JHCW99MH|2775|48 bits at 2 Mb/s": {
+  "annotation": "A6XMJEIR",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:62"
+ },
+ "JHCW99MH|2775|The short PHY header uses the 2 Mb/s Barker code spreading with DQPSK modulation": {
+  "annotation": "8ZWMJ3EJ",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:234"
+ },
+ "JHCW99MH|2780|The field is the bit pattern 0000 0101 1100 1111. The right end bit shall be transmitted first in time.": {
+  "annotation": "3R7ZSIQP",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:50"
+ },
+ "JHCW99MH|2781|The CRC in the short header shall be the same as the CRC field defined in 16.2.3.7.": {
+  "annotation": "FBAZSQKJ",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:240"
+ },
+ "JHCW99MH|2781|X'37' (MSB to LSB) for 5.5 Mb/s": {
+  "annotation": "HJ8QTN6T",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:59"
+ },
+ "JHCW99MH|2781|X'6E' (MSB to LSB) for 11 Mb/s": {
+  "annotation": "RHGZ5D2C",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:59"
+ },
+ "JHCW99MH|755|The Individual/Group bit is always transferred first and is bit 0 of the MAC address.": {
+  "annotation": "DBFSW9H6",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:88"
+ },
+ "JHCW99MH|755|The octets in fields longer than a single octet are sent to the PHY in order from the octet containing the lowest numbered bits": {
+  "annotation": "WIXUI67W",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:49"
+ },
+ "JHCW99MH|757|the first three fields (Frame Control, Duration/ID, and Address 1) and the last field (FCS)": {
+  "annotation": "CMKMPVIJ",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:35"
+ },
+ "JHCW99MH|759|00 Management 0101 Probe Response": {
+  "annotation": "3RG4CQCI",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:12"
+ },
+ "JHCW99MH|759|the value of the protocol version is 0 for MAC frames as described in 9.2": {
+  "annotation": "FVF3QGS4",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:50"
+ },
+ "JHCW99MH|760|00 Management 1000 Beacon": {
+  "annotation": "MN85IHE4",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:13"
+ },
+ "JHCW99MH|760|00 Management 1010 Disassociation": {
+  "annotation": "GCQSG7R6",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:15"
+ },
+ "JHCW99MH|760|00 Management 1100 Deauthentication": {
+  "annotation": "U47KT73S",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:17"
+ },
+ "JHCW99MH|760|01 Control 1101 Ack": {
+  "annotation": "UIQGH6N3",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:21"
+ },
+ "JHCW99MH|760|10 Data 0000 Data": {
+  "annotation": "HT9AI99M",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:23"
+ },
+ "JHCW99MH|760|10 Data 1000 QoS Data": {
+  "annotation": "KAKAQRH4",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:25"
+ },
+ "JHCW99MH|770|The TA field contains an IEEE MAC address that identifies the STA that has transmitted, onto the WM, the": {
+  "annotation": "PWPQ93ZI",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:44"
+ },
+ "JHCW99MH|790|As a typical implementation, at the transmitter, the initial remainder of the division is preset to all 1s": {
+  "annotation": "XN6DV3DQ",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/test_dsss_rx.py:60"
+ },
+ "JHCW99MH|790|The 1s complement of this remainder is transmitted, with the highest-order bit first, as the FCS field.": {
+  "annotation": "VF5GBZ3V",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/test_dsss_rx.py:61"
+ },
+ "JHCW99MH|791|At the receiver, the initial remainder is preset to all 1s and the serial incoming bits of the calculation fields and FCS, when divided by G(x), results (in the absence of transmission errors) in a unique nonzero remainder value.": {
+  "annotation": "98BMEW6D",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:119"
+ },
+ "JHCW99MH|797|Frame Control Duration RA TA FCS": {
+  "annotation": "DJPD4AQT",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:32"
+ },
+ "JHCW99MH|799|Frame Control Duration RA BSSID(TA) FCS": {
+  "annotation": "3EF2PBNS",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:33"
+ },
+ "JHCW99MH|799|Frame Control Duration/ID BSSID(RA) TA FCS": {
+  "annotation": "P9XAZBVC",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:31"
+ },
+ "JHCW99MH|800|Frame Control Duration RA TA BAR Control BAR Information FCS": {
+  "annotation": "VQX2NAGT",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:29"
+ },
+ "JHCW99MH|803|Frame Control Duration RA TA BA Control BA Information FCS": {
+  "annotation": "XN3NNQZT",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:30"
+ },
+ "JHCW99MH|815|The Frame Control, Duration, Address 1, Address 2, Address 3, and Sequence Control fields are present in all data frame subtypes.": {
+  "annotation": "9GB7PRNZ",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:67"
+ },
+ "JHCW99MH|822|2 2 6 6 6 2 0 or 4 variable 4": {
+  "annotation": "C7WG4TW2",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:59"
+ },
+ "JHCW99MH|823|The Address 2 field of the Management frame is the TA (=SA)": {
+  "annotation": "Q22PBCN2",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:66"
+ },
+ "JHCW99MH|825|1 Timestamp See 9.4.1.10 for Timestamp field format.": {
+  "annotation": "99GCDHZS",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:73"
+ },
+ "JHCW99MH|868|The length of the Beacon Interval field is 2 octets.": {
+  "annotation": "K8KI3P2S",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:75"
+ },
+ "JHCW99MH|868|The length of the Capability Information field is 2 octets.": {
+  "annotation": "6R6DQ9BX",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:76"
+ },
+ "JHCW99MH|871|The length of the Reason Code field is 2 octets.": {
+  "annotation": "HPTQGZWK",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:85"
+ },
+ "JHCW99MH|880|The length of the Timestamp field is 8 octets.": {
+  "annotation": "KXG73QVA",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dataset_build.py:41, verification/mac80211.py:74"
+ },
+ "JHCW99MH|880|This field represents the timing synchronization function (TSF) timer": {
+  "annotation": "TFTUIR4K",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/analyze_labels.py:57"
+ },
+ "JHCW99MH|940|SSID (see 9.4.2.2) 0": {
+  "annotation": "7JK274NE",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:79"
+ },
+ "M6RCP432|10|A heuristic introduced in the Deep Learning Tutorials": {
+  "annotation": "QMI9KW9W",
+  "attachment": "6FZG832B",
+  "comment": "Цитата из кода: verification/models.py:118"
+ },
+ "M6RCP432|10|Ideally, we should use a statistical test of significance and accept a new minimum (over a longer training period) only if the improvement is statistically significant": {
+  "annotation": "KUK4RUQS",
+  "attachment": "6FZG832B",
+  "comment": "Цитата из кода: verification/models.py:116"
+ },
+ "M8AF4MW7|3|A dropout of rate 0.5 is also used to reduce overfitting.": {
+  "annotation": "T7PJDBSJ",
+  "attachment": "FHVB2WDX",
+  "comment": "Цитата из кода: verification/models.py:53"
+ },
+ "M8AF4MW7|3|By using the categorical cross-entropy as loss function": {
+  "annotation": "RMCJGPDD",
+  "attachment": "FHVB2WDX",
+  "comment": "Цитата из кода: verification/models.py:149"
+ },
+ "M8AF4MW7|3|It is a very simple architecture composed by two one-dimensional (1D) convolutional layers (ConvLayers), each operating with 50 filters": {
+  "annotation": "D7UA9P5G",
+  "attachment": "FHVB2WDX",
+  "comment": "Цитата из кода: verification/models.py:49"
+ },
+ "M8AF4MW7|3|The output of the ConvLayers is then fed to two dense layers of 256, and 80 neurons, respectively.": {
+  "annotation": "5SD89KF8",
+  "attachment": "FHVB2WDX",
+  "comment": "Цитата из кода: verification/models.py:51"
+ },
+ "M8AF4MW7|3|a softmax layer is used to get the classification probability": {
+  "annotation": "XFUN3CRC",
+  "attachment": "FHVB2WDX",
+  "comment": "Цитата из кода: verification/models.py:52"
+ },
+ "M8AF4MW7|3|and rectified linear units (ReLU) as activation function": {
+  "annotation": "W9EXZXST",
+  "attachment": "FHVB2WDX",
+  "comment": "Цитата из кода: verification/models.py:64"
+ },
+ "M8AF4MW7|3|of size 1x7 and 2x7 for the first and second ConvLayer, respectively": {
+  "annotation": "WATM7KBZ",
+  "attachment": "FHVB2WDX",
+  "comment": "Цитата из кода: verification/models.py:50"
+ },
+ "M8AF4MW7|3|we force each kernel to jointly learn a pattern across the I and Q components": {
+  "annotation": "QFBXFMH9",
+  "attachment": "FHVB2WDX",
+  "comment": "Цитата из кода: verification/models.py:40"
+ },
+ "T5MH3E88|1|Bootstrap replicates are constructed by selecting blocks of length": {
+  "annotation": "8NA4XIG7",
+  "attachment": "MPJNS67T",
+  "comment": "Цитата из кода: verification/metrics.py:36"
+ },
+ "T5MH3E88|1|randomly with replacement among the blocks of observations": {
+  "annotation": "D9UP7PP7",
+  "attachment": "MPJNS67T",
+  "comment": "Цитата из кода: verification/metrics.py:37"
+ },
+ "UP4AH8PI|5|or after at most 3000 epochs": {
+  "annotation": "4CB8KRM9",
+  "attachment": "4MAKQ579",
+  "comment": "Цитата из кода: verification/models.py:124"
+ },
+ "ZVD6ASEA|17|added white Gaussian noise to the training samples to simulate the received signals with different SNRs": {
+  "annotation": "4M8XMCHV",
+  "attachment": "8Q7IDQ3H",
+  "comment": "Цитата из кода: verification/models.py:22"
+ },
+ "JHCW99MH|2050|Each STA shall maintain a TSF timer with modulus 264 counting in increments of microseconds.": {
+  "annotation": "R8ZI8MQN",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/analyze_labels.py:58"
+ },
+ "JHCW99MH|2753|128 bits 16 bits 8 bits 8 bits 16 bits 16 bits": {
+  "annotation": "HSEIQBKD",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:63"
+ },
+ "JHCW99MH|2753|144 bits 48 bits": {
+  "annotation": "ZI4CBS7A",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:62"
+ },
+ "JHCW99MH|2755|x16 + x12 + x5 + 1": {
+  "annotation": "VGQES27R",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:99"
+ },
+ "JHCW99MH|2756|1111111111111111 ; initialize preset to 1s": {
+  "annotation": "RFPQ56CC",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:100"
+ },
+ "JHCW99MH|2764|aPSDUMaxLength 212 – 1 octets": {
+  "annotation": "QSII4CD5",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:61"
+ },
+ "JHCW99MH|2775|56 bits 16 bits": {
+  "annotation": "9TVX3IEJ",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:63"
+ },
+ "JHCW99MH|790|G(x) = x32 + x26 + x23 + x22 + x16 + x12 + x11 + x10 + x8 + x7 + x5 + x4 + x2 + x + 1": {
+  "annotation": "TVP5HC7R",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:114"
+ },
+ "JHCW99MH|791|x31 + x30 + x26 + x25 + x24 + x18 + x15 + x14 + x12 + x11 + x10 + x8 + x6 + x5 + x4 + x3 + x + 1": {
+  "annotation": "XHACTGJA",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/dsss_rx.py:115"
+ },
+ "JHCW99MH|856|1 Reason code": {
+  "annotation": "ICAX6BIW",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:84"
+ },
+ "JHCW99MH|940|Octets: 1 1 0 or 1 variable": {
+  "annotation": "BMMMZIMV",
+  "attachment": "VI9FAQRH",
+  "comment": "Цитата из кода: verification/mac80211.py:78"
+ },
+ "5AG9M5DK|6|When the model is trained with high quality data (high SNR) but tested on lower quality data (low SNR), as seen in Subtask 4B, the accuracy is low": {
+  "annotation": "IDEM7VPA",
+  "attachment": "QDRQPB3N",
+  "comment": ""
+ },
+ "JHCW99MH|159|the average noise plus interference power measured on a channel that meets the two simultaneous": {
+  "annotation": "KHM5Z85P",
+  "attachment": "VI9FAQRH",
+  "comment": ""
+ },
+ "KA7QUMSE|3|long training symbol (LTS) in Wi-Fi, we choose these sequences as target symbols for RFF extraction": {
+  "annotation": "44RQSBPX",
+  "attachment": "E3H9VTFC",
+  "comment": ""
+ },
+ "JHCW99MH|2756|The scrambler should be initialized to any state except all 1s when transmitting.": {
+  "annotation": "QC5HJNT6",
+  "attachment": "VI9FAQRH",
+  "comment": ""
+ },
+ "UXHXNMQG|6|SYNC correlation: the correlation of I/Q values from an observed and the ideal SYNC": {
+  "annotation": "MSEBF9IX",
+  "attachment": "379NZ664",
+  "comment": ""
+ },
+ "UXHXNMQG|5|Modulation errors are typically measured by comparing phasors": {
+  "annotation": "6HSCIH2A",
+  "attachment": "379NZ664",
+  "comment": ""
+ },
+ "UXHXNMQG|6|Ordered from most to least effective: (i) frequency error": {
+  "annotation": "R2XBX5ZP",
+  "attachment": "379NZ664",
+  "comment": ""
+ },
+ "4WI4S249|6|The output frequency is not stable but is subject to temperature and ageing": {
+  "annotation": "PISH2WXG",
+  "attachment": "8GW9NDIN",
+  "comment": ""
+ },
+ "ZVD6ASEA|6|it is unstable in many IoT devices": {
+  "annotation": "XFN88PT8",
+  "attachment": "8Q7IDQ3H",
+  "comment": ""
+ },
+ "4WI4S249|6|Autoencoder (AE) is a popular unsupervised deep learning architecture for anomaly detection": {
+  "annotation": "P3G5KXV5",
+  "attachment": "8GW9NDIN",
+  "comment": ""
+ },
+ "M8AF4MW7|6|70% for training, 20% for validation, and 10% for testing": {
+  "annotation": "9MC327QF",
+  "attachment": "FHVB2WDX",
+  "comment": ""
+ },
+ "4WI4S249|6|it is not practical to assume attackers are cooperative": {
+  "annotation": "Z5NHWBH2",
+  "attachment": "8GW9NDIN",
+  "comment": ""
+ },
+ "5AG9M5DK|4|In Subtask 3A, the training and the test set are collected in two different days. This aims to capture variability in channel conditions.": {
+  "annotation": "Z6QA6U2A",
+  "attachment": "QDRQPB3N",
+  "comment": ""
+ },
+ "8B73M9ND|1|The class \"Unknown\" represents any transmitting device": {
+  "annotation": "G4IUUNXV",
+  "attachment": "P5855MQE",
+  "comment": ""
+ },
+ "343EFDIU|8|which has an area of 0.5, no realistic classifier should have an AUC less than 0.5": {
+  "annotation": "EMGDRV8E",
+  "attachment": "7SDFQTKR",
+  "comment": ""
+ },
+ "343EFDIU|9|Without a measure of variance we cannot compare the classifiers": {
+  "annotation": "NWFUJPVW",
+  "attachment": "7SDFQTKR",
+  "comment": ""
+ },
+ "8B73M9ND|1|A wireless transmitter-receiver pair creates a unique RF signature at the receiver that is a combination of the channel and RF impairments": {
+  "annotation": "XAGAKTD5",
+  "attachment": "P5855MQE",
+  "comment": ""
+ },
+ "UXHXNMQG|7|To guard against impostors injecting frames with forged MAC address": {
+  "annotation": "RPD8EC28",
+  "attachment": "379NZ664",
+  "comment": ""
+ },
+ "UXHXNMQG|7|the MAC address in the frame did not match the established identity": {
+  "annotation": "S29NVJPA",
+  "attachment": "379NZ664",
+  "comment": ""
+ },
+ "4WI4S249|6|Because it is not practical to assume attackers are cooperative, hence, they are not available in the training stage": {
+  "annotation": "DZF28R5A",
+  "attachment": "8GW9NDIN",
+  "comment": ""
+ },
+ "4WI4S249|6|In the training stage, similar to the binary classification approach, the K DUTs are treated as a single class. But differently, there is no other device required": {
+  "annotation": "7UXSNZ3C",
+  "attachment": "8GW9NDIN",
+  "comment": ""
+ },
+ "4WI4S249|6|The attacker is not registered beforehand, hence their features are largely different, which can be detected via a large feature distance": {
+  "annotation": "GU629VUD",
+  "attachment": "8GW9NDIN",
+  "comment": ""
+ },
+ "4WI4S249|6|when the signal is from a rogue device, the MSE will be higher than a threshold": {
+  "annotation": "CR7NC3UQ",
+  "attachment": "8GW9NDIN",
+  "comment": ""
+ },
+ "UXHXNMQG|6|Ordered from most to least effective: (i) frequency error, (ii) SYNC correlation, (iii) I/Q offset, (iv) magnitude error, and (v), phase error": {
+  "annotation": "EMPDFXS2",
+  "attachment": "379NZ664",
+  "comment": ""
+ },
+ "UXHXNMQG|6|Best results were achieved when all the metrics were combined together": {
+  "annotation": "T5QFQB2X",
+  "attachment": "379NZ664",
+  "comment": ""
+ },
+ "UXHXNMQG|5|Phase error: the angle between the ideal and measured phasor": {
+  "annotation": "AVT2R8I5",
+  "attachment": "379NZ664",
+  "comment": ""
+ },
+ "UXHXNMQG|5|Magnitude error: the difference in magnitudes of the ideal and measured phasor": {
+  "annotation": "JX4775IS",
+  "attachment": "379NZ664",
+  "comment": ""
+ },
+ "UXHXNMQG|6|I/Q origin offset: the distance between the origin of the ideal I/Q plane and the origin of the observed symbols": {
+  "annotation": "XH72GVR2",
+  "attachment": "379NZ664",
+  "comment": ""
+ },
+ "UXHXNMQG|6|Frequency error: the difference between the ideal and observed carrier frequency": {
+  "annotation": "T5DDTMCM",
+  "attachment": "379NZ664",
+  "comment": ""
+ },
+ "UXHXNMQG|6|PARADIS-kNN discards half of the signatures as outliers": {
+  "annotation": "SHX9I5W6",
+  "attachment": "379NZ664",
+  "comment": ""
+ },
+ "UXHXNMQG|6|memorizes the per-component average of the rest": {
+  "annotation": "SFHWDE7C",
+  "attachment": "379NZ664",
+  "comment": ""
+ },
+ "UXHXNMQG|6|measured as the sum of absolute values of component-wise differences between signatures": {
+  "annotation": "SA2BIW6E",
+  "attachment": "379NZ664",
+  "comment": ""
+ },
+ "P5CB3PIF|4|One-Class Deep SVDD simply employs a quadratic loss for penalizing the distance of every network representation": {
+  "annotation": "WFCC8525",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "P5CB3PIF|4|consistent with the assumption that the majority of training data is from one class": {
+  "annotation": "CVCMFQQM",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "P5CB3PIF|4|we can naturally define an anomaly score s for both variants of Deep SVDD by the distance of the point to the center of the hypersphere": {
+  "annotation": "FI3BATZX",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "P5CB3PIF|6|For Deep SVDD, we remove the bias terms in all network units to prevent a hypersphere collapse": {
+  "annotation": "S2N3WVEA",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "P5CB3PIF|7|Leaky ReLU activations are used with leakiness α = 0.1": {
+  "annotation": "NHKX7JG2",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "P5CB3PIF|7|we set the hypersphere center c to the mean of the mapped data after performing an initial forward pass": {
+  "annotation": "392FRH9K",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "P5CB3PIF|7|we use the Adam optimizer (Kingma & Ba, 2014) with parameters as recommended in the original work and apply Batch Normalization": {
+  "annotation": "NQ639BR3",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "P5CB3PIF|7|with initial learning rate η = 10−4 , and subsequently η = 10−5": {
+  "annotation": "FEWQENTH",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "P5CB3PIF|7|for Deep SVDD 150 + 100": {
+  "annotation": "55NA95MG",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "P5CB3PIF|7|We use a batch size of 200 and set the weight decay hyperparameter to λ = 10−6": {
+  "annotation": "RMPBSXC4",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "P5CB3PIF|7|for Deep SVDD use the weights from the trained DCAE encoder for initialization": {
+  "annotation": "6I5WQDA2",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "P5CB3PIF|6|For the DCAE encoder, we employ the same network architectures as we use for Deep SVDD": {
+  "annotation": "PVSBEKRS",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "P5CB3PIF|6|The decoder is then created symmetrically, where we substitute max-pooling with upsampling": {
+  "annotation": "ZGZ9TZ97",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "P5CB3PIF|6|We train the DCAE using the MSE loss": {
+  "annotation": "4HSP4AZC",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "P5CB3PIF|7|For DCAE we train 250 + 100 epochs": {
+  "annotation": "5ATZMSUH",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "P5CB3PIF|7|For the competing deep AD methods we initialize network weights by uniform Glorot weights": {
+  "annotation": "J256BT9F",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "P5CB3PIF|7|Average AUCs in % with StdDevs (over 10 seeds) per method": {
+  "annotation": "76I8V7TC",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "P5CB3PIF|5|autoencoders with bias terms are vulnerable to converge to a constant mapping onto the mean": {
+  "annotation": "AF5B6EEB",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "P5CB3PIF|6|evaluate the results quantitatively via AUC measure by using the ground truth labels in testing": {
+  "annotation": "CU58WF6V",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "UXHXNMQG|5|the instant in time when a symbol was detected": {
+  "annotation": "3JTGII5G",
+  "attachment": "379NZ664",
+  "comment": ""
+ },
+ "UXHXNMQG|6|This is the amount by which the receiver's frequency had to be adjusted from channel center to achieve carrier lock": {
+  "annotation": "8TVB7FIP",
+  "attachment": "379NZ664",
+  "comment": ""
+ },
+ "UXHXNMQG|6|average errors across all symbols in a frame": {
+  "annotation": "K8IGA64I",
+  "attachment": "379NZ664",
+  "comment": ""
+ },
+ "AEPHRIQM|1|we recommend maintaining a single-precision copy of weights that accumulates": {
+  "annotation": "CR32AFI3",
+  "attachment": "ZTUCFXQB",
+  "comment": ""
+ },
+ "AEPHRIQM|1|we propose loss-scaling to preserve gradient values with small magnitudes": {
+  "annotation": "9ZDRRR86",
+  "attachment": "ZTUCFXQB",
+  "comment": ""
+ },
+ "AEPHRIQM|5|One option is to skip the weight update when an overflow is detected and simply move on to the next iteration": {
+  "annotation": "639P5U9T",
+  "attachment": "ZTUCFXQB",
+  "comment": ""
+ },
+ "AEPHRIQM|5|Large reductions (sums across elements of a vector) should be carried out in FP32": {
+  "annotation": "BST4SIZJ",
+  "attachment": "ZTUCFXQB",
+  "comment": ""
+ },
+ "AEPHRIQM|5|mostly come up in batch-normalization layers when accumulating statistics and softmax layers": {
+  "annotation": "8UKJ2T95",
+  "attachment": "ZTUCFXQB",
+  "comment": ""
+ },
+ "AEPHRIQM|4|ensuring that no hyper-parameters (such as gradient clipping threshold, weight decay, etc.) have to be adjusted": {
+  "annotation": "22M9FG48",
+  "attachment": "ZTUCFXQB",
+  "comment": ""
+ },
+ "75SGK27R|3|Although preregistration allows readers and reviewers to distinguish between what was planned and unplanned, this benefit can only be realized if deviations are transparently reported.": {
+  "annotation": "8T527WW3",
+  "attachment": "BRH79E92",
+  "comment": ""
+ },
+ "75SGK27R|16|we also included a place in the table to report unregistered steps (or unspecified decision points) that may result from a vague or underspecified preregistration.": {
+  "annotation": "RTX9HABG",
+  "attachment": "BRH79E92",
+  "comment": ""
+ },
+ "75SGK27R|18|It is important to transparently report the timing of when the deviation was recognized or occurred, as data-dependent deviations increase risk of bias": {
+  "annotation": "VE6KJAUE",
+  "attachment": "BRH79E92",
+  "comment": ""
+ },
+ "75SGK27R|19|although lack of specificity resulting in an unregistered analytic decision may not be a deviation per se, it should still be transparently reported.": {
+  "annotation": "BC2287SP",
+  "attachment": "BRH79E92",
+  "comment": ""
+ },
+ "F9A25CE5|4|The method consists of testing each parameter individually and deciding that the product is acceptable only if each parameter passes its test.": {
+  "annotation": "Q8AA9M4A",
+  "attachment": "78PUDRQV",
+  "comment": ""
+ },
+ "F9A25CE5|5|the null hypotheses states that one or more of the parameters do not meet their standards and the alternative hypothesis states that all of the parameters do meet their standards.": {
+  "annotation": "X9P9K5Z2",
+  "attachment": "78PUDRQV",
+  "comment": ""
+ },
+ "F9A25CE5|6|Usually when doing simultaneous inference about many parameters (see, e.g., Miller (1966)) inferences about individual parameters must be done with an error rate of less than": {
+  "annotation": "RRWFUX77",
+  "attachment": "78PUDRQV",
+  "comment": ""
+ },
+ "F9A25CE5|6|So the test is not being too conservative by requiring each of the individual tests to decide that the individual parameter meets its standard.": {
+  "annotation": "BP6I2WU7",
+  "attachment": "78PUDRQV",
+  "comment": ""
+ },
+ "PCB9HK6C|1|The default data rate is 1 Mbps.": {
+  "annotation": "6J9BMREC",
+  "attachment": "674TS722",
+  "comment": ""
+ },
+ "GW2HISPR|1|ESP_ERROR_CHECK(esp_wifi_80211_tx(WIFI_IF_AP, frame_buffer, size, false));": {
+  "annotation": "7UZWJBB5",
+  "attachment": "RTIRT9K5",
+  "comment": ""
+ },
+ "GW2HISPR|1|void wsl_bypasser_send_deauth_frame(const wifi_ap_record_t *ap_record){": {
+  "annotation": "EAAEUMX2",
+  "attachment": "RTIRT9K5",
+  "comment": ""
+ },
+ "RQH7XPI5|184|void WiFiScan::sendDeauthFrame(uint8_t bssid[6], int channel, uint8_t mac[6]) {": {
+  "annotation": "X5UA279F",
+  "attachment": "AFJWVX6C",
+  "comment": ""
+ },
+ "RQH7XPI5|184|esp_wifi_80211_tx(WIFI_IF_AP, deauth_frame_default, sizeof(deauth_frame_default), false);": {
+  "annotation": "2N26V9GJ",
+  "attachment": "AFJWVX6C",
+  "comment": ""
+ },
+ "JHCW99MH|2754|The DSSS PHY currently supports two mandatory modulation services": {
+  "annotation": "G8TV5EVH",
+  "attachment": "VI9FAQRH",
+  "comment": ""
+ },
+ "JHCW99MH|2802|The OFDM system provides a WLAN with data payload communication capabilities of 6, 9, 12, 18, 24, 36, 48, and 54 Mb/s.": {
+  "annotation": "ESKR3MR8",
+  "attachment": "VI9FAQRH",
+  "comment": ""
+ },
+ "4WI4S249|3|the received signal, y(t), involves both the hardware impairments and channel features": {
+  "annotation": "F9MGCPQ7",
+  "attachment": "8GW9NDIN",
+  "comment": ""
+ },
+ "4WI4S249|2|signals transmitted by devices at different locations travel through different channels": {
+  "annotation": "H32XTHUH",
+  "attachment": "8GW9NDIN",
+  "comment": ""
+ },
+ "4WI4S249|6|the decoder will then try to reconstruct the input signal from the latent feature": {
+  "annotation": "RCAHK5E6",
+  "attachment": "8GW9NDIN",
+  "comment": ""
+ },
+ "M8AF4MW7|1|Radio fingerprinting uniquely identifies wireless devices by leveraging tiny hardware-level imperfections inevitably present in off-the-shelf radio circuitry.": {
+  "annotation": "MHKJVMMF",
+  "attachment": "FHVB2WDX",
+  "comment": ""
+ },
+ "P5CB3PIF|2|Mappings of normal examples fall within, whereas mappings of anomalies fall outside the hypersphere.": {
+  "annotation": "EWN4B75M",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "P5CB3PIF|2|attempts to map most of the data network representations into a hypersphere characterized by center c and radius R of minimum volume": {
+  "annotation": "PRNX8CZA",
+  "attachment": "AV2IMUSR",
+  "comment": ""
+ },
+ "4WI4S249|1|This article will focus on device authentication, which is the first important step for network security": {
+  "annotation": "DFC3B5EH",
+  "attachment": "8GW9NDIN",
+  "comment": ""
+ },
+ "4WI4S249|1|Conventional authentication approaches are cryptography-based, which, however, are usually computationally expensive and not adequate in the Internet of Things (IoT), where devices tend to be low-cost and with limited resources": {
+  "annotation": "GEIGU3JF",
+  "attachment": "8GW9NDIN",
+  "comment": ""
+ },
+ "4WI4S249|1|They are passive techniques that are readily applicable to legacy IoT devices": {
+  "annotation": "E66CFVXN",
+  "attachment": "8GW9NDIN",
+  "comment": ""
+ },
+ "UXHXNMQG|1|Since the source MAC address in a frame is easy to forge, administrators need other mechanisms to identity the source of frames within their networks": {
+  "annotation": "EA2UXCNJ",
+  "attachment": "379NZ664",
+  "comment": ""
+ },
+ "UXHXNMQG|2|PARADIS should be used a secondary security perimeter that detects breaches in the primary security perimeter, established using the usual cryptographic mechanisms": {
+  "annotation": "BERUK4A9",
+  "attachment": "379NZ664",
+  "comment": ""
+ },
+ "27JVUGF3|11|\"технологический суверенитет\" - наличие в стране (под национальным контролем) критических и сквозных технологий собственных линий разработки": {
+  "annotation": "D3QQ4VTN",
+  "attachment": "THRRHMUI",
+  "comment": ""
+ },
+ "27JVUGF3|17|нарушение безопасности инфраструктуры, продукции и производственных процессов, включая информационную безопасность": {
+  "annotation": "56I6JANB",
+  "attachment": "THRRHMUI",
+  "comment": ""
+ },
+ "27JVUGF3|16|критическая инфраструктура Российской Федерации, а также производство и потребление ряда жизненно необходимых товаров обеспечиваются в значительной степени импортируемой техникой и программным обеспечением": {
+  "annotation": "4MB7M86X",
+  "attachment": "THRRHMUI",
+  "comment": ""
+ },
+ "27JVUGF3|58|Искусственный интеллект, включая технологии машинного обучения": {
+  "annotation": "CRG7JMDP",
+  "attachment": "THRRHMUI",
+  "comment": ""
+ },
+ "343EFDIU|2|ROC graphs are two-dimensional graphs in which tp rate is plotted on the Y axis and fp rate is plotted on the X axis": {
+  "annotation": "QQFMXTHB",
+  "attachment": "7SDFQTKR",
+  "comment": ""
+ },
+ "343EFDIU|6|can simply sort the test instances decreasing by f scores and move down the list, processing one instance at a time and updating TP and FP as we go": {
+  "annotation": "25WK3PBD",
+  "attachment": "7SDFQTKR",
+  "comment": ""
+ },
+ "343EFDIU|6|These are necessary in order to correctly handle sequences of equally scored instances": {
+  "annotation": "637Q8WCT",
+  "attachment": "7SDFQTKR",
+  "comment": ""
+ },
+ "343EFDIU|2|The false positive rate (also called false alarm rate)": {
+  "annotation": "7W6EPJWX",
+  "attachment": "7SDFQTKR",
+  "comment": ""
+ },
+ "343EFDIU|2|also called hit rate and recall": {
+  "annotation": "6TGJDC8A",
+  "attachment": "7SDFQTKR",
+  "comment": ""
+ },
+ "343EFDIU|2|one point in ROC space is better than another if it is to the northwest (tp rate is higher, fp rate is lower, or both) of the first": {
+  "annotation": "BSMHHHG8",
+  "attachment": "7SDFQTKR",
+  "comment": ""
+ },
+ "343EFDIU|3|The diagonal line y = x represents the strategy of randomly guessing a class": {
+  "annotation": "J8P67JG4",
+  "attachment": "7SDFQTKR",
+  "comment": ""
+ },
+ "343EFDIU|3|if the classifier output is above the threshold, the classifier produces a Y, else a N. Each threshold value produces a different point in ROC space": {
+  "annotation": "JPD37SAJ",
+  "attachment": "7SDFQTKR",
+  "comment": ""
+ }
+}

@@ -1,0 +1,20 @@
+# Тяжёлое и производное — остаётся на старом сервере (см. README.md)
+dataset/
+.venv/
+recon/
+test4.bin
+Istochniki/
+obsidian/
+verification/out/dataset.npz
+verification/sources_cache/
+verification/out/zotero_backup_*.json
+!verification/out/zotero_backup_2026-10-22_1835.json
+!verification/out/zotero_backup_2026-10-12_before_restructure.json
+tools/gr-ieee802-11/
+tools/gr-foo/
+tools/marauder_fw/
+__pycache__/
+*.pyc
+.DS_Store
+._*
+~lock*

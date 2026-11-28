@@ -1,0 +1,159 @@
+[+] Устройство: cuda
+[+] hackrf_transfer -r - -f 2472000000 -s 20000000 -l 16 -g 0
+call hackrf_set_sample_rate(20000000 Hz/20.000 MHz)
+call hackrf_set_hw_sync_mode(0)
+call hackrf_set_freq(2472000000 Hz/2472.000 MHz)
+Stop with Ctrl-C
+ 0.3 MiB / 1.000 sec =  0.3 MiB/second, average power -35.2 dBfs
+[+] Разгон 10с -- держите канал чистым (без атак) прямо сейчас, система копит эталонные образцы...
+ 3.4 MiB / 1.000 sec =  3.4 MiB/second, average power -19.2 dBfs
+ 9.7 MiB / 1.000 sec =  9.7 MiB/second, average power -20.9 dBfs
+13.4 MiB / 1.000 sec = 13.4 MiB/second, average power -23.5 dBfs
+ 5.0 MiB / 1.003 sec =  5.0 MiB/second, average power -16.2 dBfs
+11.5 MiB / 0.997 sec = 11.6 MiB/second, average power -24.9 dBfs
+10.0 MiB / 1.000 sec = 10.0 MiB/second, average power -22.9 dBfs
+10.5 MiB / 1.000 sec = 10.5 MiB/second, average power -22.7 dBfs
+12.3 MiB / 1.001 sec = 12.3 MiB/second, average power -23.7 dBfs
+ 8.7 MiB / 0.999 sec =  8.7 MiB/second, average power -24.3 dBfs
+ 9.2 MiB / 1.000 sec =  9.2 MiB/second, average power -19.5 dBfs
+[+] Разгон завершён: 2 эталонных образцов (median=-5.61 mad=1.72 min=-7.33 max=-3.88), порог=ещё не набран
+[+] Начинаю выносить вердикты...
+
+[stat] всплесков: 98  декодировано: 15  claim=router: 6  baseline: 2  порог: ?  deauth/claim=router: 0  СПУФИНГ: 0
+ 7.1 MiB / 1.000 sec =  7.1 MiB/second, average power -21.5 dBfs
+11.8 MiB / 1.000 sec = 11.8 MiB/second, average power -23.0 dBfs
+12.1 MiB / 1.011 sec = 11.9 MiB/second, average power -27.4 dBfs
+16.0 MiB / 0.989 sec = 16.2 MiB/second, average power -22.5 dBfs
+10.7 MiB / 1.002 sec = 10.7 MiB/second, average power -22.2 dBfs
+[stat] всплесков: 146  декодировано: 25  claim=router: 13  baseline: 4  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+11.5 MiB / 0.998 sec = 11.6 MiB/second, average power -21.7 dBfs
+ 8.9 MiB / 1.000 sec =  8.9 MiB/second, average power -19.0 dBfs
+ 9.4 MiB / 1.000 sec =  9.4 MiB/second, average power -24.4 dBfs
+ 9.4 MiB / 1.002 sec =  9.4 MiB/second, average power -22.7 dBfs
+11.3 MiB / 0.998 sec = 11.3 MiB/second, average power -25.1 dBfs
+ 7.1 MiB / 1.000 sec =  7.1 MiB/second, average power -21.0 dBfs
+[stat] всплесков: 188  декодировано: 29  claim=router: 14  baseline: 5  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+ 9.4 MiB / 1.013 sec =  9.3 MiB/second, average power -23.5 dBfs
+ 7.1 MiB / 0.987 sec =  7.2 MiB/second, average power -19.9 dBfs
+ 8.4 MiB / 1.000 sec =  8.4 MiB/second, average power -22.2 dBfs
+ 8.1 MiB / 1.000 sec =  8.1 MiB/second, average power -18.7 dBfs
+ 8.4 MiB / 1.000 sec =  8.4 MiB/second, average power -23.3 dBfs
+[stat] всплесков: 230  декодировано: 31  claim=router: 15  baseline: 6  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+10.5 MiB / 1.000 sec = 10.5 MiB/second, average power -25.3 dBfs
+ 9.2 MiB / 1.000 sec =  9.2 MiB/second, average power -22.5 dBfs
+11.0 MiB / 1.000 sec = 11.0 MiB/second, average power -24.3 dBfs
+10.2 MiB / 1.000 sec = 10.2 MiB/second, average power -22.8 dBfs
+13.4 MiB / 1.000 sec = 13.4 MiB/second, average power -23.9 dBfs
+[stat] всплесков: 266  декодировано: 36  claim=router: 18  baseline: 7  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+10.2 MiB / 1.000 sec = 10.2 MiB/second, average power -22.8 dBfs
+ 9.4 MiB / 1.000 sec =  9.4 MiB/second, average power -23.4 dBfs
+  [   8.194s] deauth/disassoc для ДРУГОЙ сети (addr2=28:6c:8f:c4:d9:8c) -- не наша проблема
+12.3 MiB / 1.000 sec = 12.3 MiB/second, average power -27.0 dBfs
+ 7.6 MiB / 1.000 sec =  7.6 MiB/second, average power -20.7 dBfs
+ 8.9 MiB / 1.000 sec =  8.9 MiB/second, average power -21.9 dBfs
+[stat] всплесков: 303  декодировано: 41  claim=router: 19  baseline: 8  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+10.5 MiB / 1.000 sec = 10.5 MiB/second, average power -24.6 dBfs
+ 9.7 MiB / 1.000 sec =  9.7 MiB/second, average power -22.2 dBfs
+10.7 MiB / 1.000 sec = 10.7 MiB/second, average power -22.5 dBfs
+ 7.9 MiB / 1.000 sec =  7.9 MiB/second, average power -20.0 dBfs
+ 8.9 MiB / 1.000 sec =  8.9 MiB/second, average power -20.9 dBfs
+[stat] всплесков: 346  декодировано: 45  claim=router: 21  baseline: 9  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+ 7.1 MiB / 1.000 sec =  7.1 MiB/second, average power -20.9 dBfs
+ 8.9 MiB / 1.000 sec =  8.9 MiB/second, average power -20.8 dBfs
+ 9.7 MiB / 1.000 sec =  9.7 MiB/second, average power -22.2 dBfs
+ 7.9 MiB / 1.000 sec =  7.9 MiB/second, average power -20.2 dBfs
+10.2 MiB / 1.000 sec = 10.2 MiB/second, average power -21.6 dBfs
+[stat] всплесков: 396  декодировано: 48  claim=router: 24  baseline: 11  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+ 8.7 MiB / 1.000 sec =  8.7 MiB/second, average power -23.2 dBfs
+ 9.2 MiB / 1.000 sec =  9.2 MiB/second, average power -21.7 dBfs
+11.3 MiB / 1.000 sec = 11.3 MiB/second, average power -27.2 dBfs
+ 8.7 MiB / 1.000 sec =  8.7 MiB/second, average power -18.3 dBfs
+ 9.4 MiB / 1.000 sec =  9.4 MiB/second, average power -22.7 dBfs
+[stat] всплесков: 441  декодировано: 55  claim=router: 28  baseline: 12  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+11.3 MiB / 1.000 sec = 11.3 MiB/second, average power -21.8 dBfs
+ 8.1 MiB / 1.000 sec =  8.1 MiB/second, average power -24.2 dBfs
+11.8 MiB / 1.000 sec = 11.8 MiB/second, average power -24.3 dBfs
+ 7.1 MiB / 1.002 sec =  7.1 MiB/second, average power -19.1 dBfs
+ 9.2 MiB / 0.998 sec =  9.2 MiB/second, average power -21.5 dBfs
+[stat] всплесков: 488  декодировано: 61  claim=router: 31  baseline: 13  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+10.2 MiB / 1.000 sec = 10.2 MiB/second, average power -25.8 dBfs
+ 9.4 MiB / 1.000 sec =  9.4 MiB/second, average power -21.1 dBfs
+ 9.7 MiB / 1.000 sec =  9.7 MiB/second, average power -23.4 dBfs
+ 7.9 MiB / 1.000 sec =  7.9 MiB/second, average power -17.8 dBfs
+ 7.3 MiB / 1.000 sec =  7.3 MiB/second, average power -20.5 dBfs
+[stat] всплесков: 543  декодировано: 68  claim=router: 34  baseline: 15  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+ 8.9 MiB / 1.000 sec =  8.9 MiB/second, average power -22.9 dBfs
+12.3 MiB / 1.000 sec = 12.3 MiB/second, average power -24.3 dBfs
+ 9.2 MiB / 1.000 sec =  9.2 MiB/second, average power -22.0 dBfs
+10.0 MiB / 1.000 sec = 10.0 MiB/second, average power -21.6 dBfs
+ 4.5 MiB / 1.000 sec =  4.5 MiB/second, average power -16.4 dBfs
+[stat] всплесков: 590  декодировано: 72  claim=router: 37  baseline: 17  порог: ?  deauth/claim=router: 1  СПУФИНГ: 0
+ 8.7 MiB / 1.000 sec =  8.7 MiB/second, average power -20.3 dBfs
+11.0 MiB / 1.000 sec = 11.0 MiB/second, average power -23.8 dBfs
+11.5 MiB / 1.000 sec = 11.5 MiB/second, average power -26.1 dBfs
+12.1 MiB / 1.000 sec = 12.1 MiB/second, average power -24.1 dBfs
+ 8.7 MiB / 1.000 sec =  8.7 MiB/second, average power -23.5 dBfs
+[stat] всплесков: 621  декодировано: 80  claim=router: 42  baseline: 21  порог: 0.5347483090209959  deauth/claim=router: 1  СПУФИНГ: 0
+13.9 MiB / 1.000 sec = 13.9 MiB/second, average power -24.9 dBfs
+ 9.7 MiB / 1.000 sec =  9.7 MiB/second, average power -24.1 dBfs
+ 8.7 MiB / 1.000 sec =  8.7 MiB/second, average power -20.2 dBfs
+10.5 MiB / 1.000 sec = 10.5 MiB/second, average power -24.4 dBfs
+ 6.3 MiB / 1.000 sec =  6.3 MiB/second, average power -19.9 dBfs
+ 5.5 MiB / 1.000 sec =  5.5 MiB/second, average power -18.4 dBfs
+[stat] всплесков: 663  декодировано: 87  claim=router: 46  baseline: 24  порог: 0.47327541625976544  deauth/claim=router: 1  СПУФИНГ: 0
+ 8.1 MiB / 1.000 sec =  8.1 MiB/second, average power -19.4 dBfs
+ 1.8 MiB / 1.000 sec =  1.8 MiB/second, average power -12.8 dBfs
+ 1.6 MiB / 1.000 sec =  1.6 MiB/second, average power -11.2 dBfs
+ 1.6 MiB / 1.000 sec =  1.6 MiB/second, average power -11.2 dBfs
+ 1.8 MiB / 1.000 sec =  1.8 MiB/second, average power -12.7 dBfs
+[stat] всплесков: 807  декодировано: 169  claim=router: 48  baseline: 26  порог: -0.31349921905517597  deauth/claim=router: 1  СПУФИНГ: 0
+ 2.4 MiB / 1.000 sec =  2.4 MiB/second, average power -13.0 dBfs
+11.3 MiB / 1.000 sec = 11.3 MiB/second, average power -19.9 dBfs
+ 9.7 MiB / 1.001 sec =  9.7 MiB/second, average power -21.8 dBfs
+11.8 MiB / 0.999 sec = 11.8 MiB/second, average power -21.6 dBfs
+10.5 MiB / 1.000 sec = 10.5 MiB/second, average power -21.8 dBfs
+[stat] всплесков: 869  декодировано: 179  claim=router: 53  baseline: 29  порог: 1.0482647351074217  deauth/claim=router: 1  СПУФИНГ: 0
+ 8.7 MiB / 1.000 sec =  8.7 MiB/second, average power -20.8 dBfs
+12.3 MiB / 1.000 sec = 12.3 MiB/second, average power -28.4 dBfs
+11.5 MiB / 1.000 sec = 11.5 MiB/second, average power -24.1 dBfs
+ 8.7 MiB / 1.000 sec =  8.7 MiB/second, average power -20.9 dBfs
+ 8.7 MiB / 1.000 sec =  8.7 MiB/second, average power -22.8 dBfs
+[stat] всплесков: 903  декодировано: 184  claim=router: 56  baseline: 31  порог: -0.18918729507446308  deauth/claim=router: 1  СПУФИНГ: 0
+12.8 MiB / 1.000 sec = 12.8 MiB/second, average power -24.5 dBfs
+10.5 MiB / 1.000 sec = 10.5 MiB/second, average power -23.7 dBfs
+ 6.3 MiB / 1.000 sec =  6.3 MiB/second, average power -17.9 dBfs
+12.3 MiB / 1.000 sec = 12.3 MiB/second, average power -22.3 dBfs
+11.8 MiB / 1.000 sec = 11.8 MiB/second, average power -21.3 dBfs
+[stat] всплесков: 952  декодировано: 190  claim=router: 61  baseline: 34  порог: 0.7006564072418211  deauth/claim=router: 1  СПУФИНГ: 0
+ 8.4 MiB / 1.001 sec =  8.4 MiB/second, average power -20.8 dBfs
+10.7 MiB / 0.999 sec = 10.8 MiB/second, average power -24.5 dBfs
+12.3 MiB / 1.000 sec = 12.3 MiB/second, average power -24.0 dBfs
+11.3 MiB / 1.000 sec = 11.3 MiB/second, average power -23.3 dBfs
+ 8.1 MiB / 1.000 sec =  8.1 MiB/second, average power -22.3 dBfs
+[stat] всплесков: 993  декодировано: 193  claim=router: 64  baseline: 35  порог: 0.5347483090209959  deauth/claim=router: 1  СПУФИНГ: 0
+11.5 MiB / 1.000 sec = 11.5 MiB/second, average power -22.5 dBfs
+ 8.9 MiB / 1.001 sec =  8.9 MiB/second, average power -21.8 dBfs
+10.7 MiB / 0.999 sec = 10.8 MiB/second, average power -22.6 dBfs
+14.9 MiB / 1.000 sec = 14.9 MiB/second, average power -25.1 dBfs
+11.3 MiB / 1.000 sec = 11.3 MiB/second, average power -20.2 dBfs
+[stat] всплесков: 1039  декодировано: 198  claim=router: 66  baseline: 37  порог: 0.5155947140502928  deauth/claim=router: 1  СПУФИНГ: 0
+ 5.0 MiB / 1.000 sec =  5.0 MiB/second, average power -18.6 dBfs
+ 8.7 MiB / 1.000 sec =  8.7 MiB/second, average power -20.9 dBfs
+10.5 MiB / 1.000 sec = 10.5 MiB/second, average power -24.4 dBfs
+10.5 MiB / 1.000 sec = 10.5 MiB/second, average power -24.2 dBfs
+ 9.4 MiB / 1.000 sec =  9.4 MiB/second, average power -23.2 dBfs
+[stat] всплесков: 1082  декодировано: 204  claim=router: 69  baseline: 38  порог: 0.8009455136108397  deauth/claim=router: 1  СПУФИНГ: 0
+ 8.7 MiB / 1.000 sec =  8.7 MiB/second, average power -23.0 dBfs
+10.0 MiB / 1.000 sec = 10.0 MiB/second, average power -22.6 dBfs
+11.5 MiB / 1.000 sec = 11.5 MiB/second, average power -24.4 dBfs
+10.0 MiB / 1.000 sec = 10.0 MiB/second, average power -22.9 dBfs
+10.0 MiB / 1.000 sec = 10.0 MiB/second, average power -22.6 dBfs
+10.5 MiB / 1.000 sec = 10.5 MiB/second, average power -22.0 dBfs
+[stat] всплесков: 1119  декодировано: 210  claim=router: 72  baseline: 40  порог: 1.2980880669403074  deauth/claim=router: 1  СПУФИНГ: 0
+ 7.6 MiB / 1.000 sec =  7.6 MiB/second, average power -18.7 dBfs
+10.0 MiB / 1.000 sec = 10.0 MiB/second, average power -20.0 dBfs
+13.4 MiB / 1.000 sec = 13.4 MiB/second, average power -25.2 dBfs
+  [  28.623s] deauth от роутера, RF-отпечаток совпадает (logit=-17.27 thr=1.07) -- легитимный deauth самого роутера
+11.3 MiB / 1.000 sec = 11.3 MiB/second, average power -23.6 dBfs
+10.7 MiB / 1.000 sec = 10.7 MiB/second, average power -26.1 dBfs
+[stat] всплесков: 1164  декодировано: 215  claim=router: 76  baseline: 43  порог: 0.522670500640869  deauth/claim=router: 2  СПУФИНГ: 0

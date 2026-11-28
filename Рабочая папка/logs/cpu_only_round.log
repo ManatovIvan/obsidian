@@ -1,0 +1,38 @@
+20:54:04 старт CPU-only 6-way
+  window 0 [quiet /None      ]: 16168 raw -> 16163 after power filter
+
+[+] saved 16163 packets -> dataset/raw/legit_20260930_170554_packets.npz
+    legit (router): 16163
+    attack:         0
+      router: 16163
+  window 0 [quiet /None      ]: 16165 raw -> 16165 after power filter
+
+[+] saved 16165 packets -> dataset/raw/legit_20260930_160630_packets.npz
+    legit (router): 16165
+    attack:         0
+      router: 16165
+  window 0 [quiet /None      ]: 16299 raw -> 16298 after power filter
+
+[+] saved 16298 packets -> dataset/raw/legit_20260930_162612_packets.npz
+    legit (router): 16298
+    attack:         0
+      router: 16298
+  window 0 [quiet /None      ]: 16184 raw -> 16181 after power filter
+
+[+] saved 16181 packets -> dataset/raw/legit_20260930_164610_packets.npz
+    legit (router): 16181
+    attack:         0
+      router: 16181
+  window 0 [quiet /None      ]: 16078 raw -> 16078 after power filter
+
+[+] saved 16078 packets -> dataset/raw/legit_20260930_174544_packets.npz
+    legit (router): 16078
+    attack:         0
+      router: 16078
+  window 0 [quiet /None      ]: 16096 raw -> 16095 after power filter
+
+[+] saved 16095 packets -> dataset/raw/legit_20260930_172550_packets.npz
+    legit (router): 16095
+    attack:         0
+      router: 16095
+21:50:59 конец CPU-only 6-way

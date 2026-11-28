@@ -1,0 +1,3 @@
+total bursts: 6613
+frame names: [('type1.12', 2266), ('ack', 79), ('type2.0', 59), ('beacon', 36), ('assoc_resp', 29), ('probe_resp', 28), ('type1.14', 7), ('type3.12', 5), ('type3.13', 3), ('type1.4', 2), ('type0.11', 2), ('disassoc', 2), ('type3.5', 2), ('type1.6', 1), ('type1.15', 1)]
+deauth+claims_router total: 0

@@ -1,0 +1,28 @@
+{
+ "session": "R3",
+ "samples_processed": 2400000000,
+ "sha256": "3444ef5359ecd51e3b35df5d88f8b0d7d9833f981c94b25a390556428afcb143",
+ "sha256_expected": "3444ef5359ecd51e3b35df5d88f8b0d7d9833f981c94b25a390556428afcb143",
+ "sfd_candidates": 36086,
+ "clusters": 2261,
+ "stages": {
+  "no_sfd": 292,
+  "fcs_ok": 1942,
+  "crc16_fail": 23,
+  "header_only": 4
+ },
+ "frames_crc16_ok": 1946,
+ "frames_fcs_ok": 1942,
+ "names_fcs_ok": {
+  "beacon": 1172,
+  "data": 512,
+  "probe_resp": 258
+ },
+ "seconds_wall": 141.6,
+ "versions": {
+  "python": "3.11.2",
+  "numpy": "2.4.6",
+  "torch": "2.14.1+cu126",
+  "device": "NVIDIA CMP 50HX"
+ }
+}

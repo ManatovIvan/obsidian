@@ -1,0 +1,83 @@
+[2026-09-30 06:51:54] === autocollect_legit_day.sh started (pid 3321) ===
+[2026-09-30 06:51:55] cycle 1: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_065155
+[2026-09-30 07:10:54] cycle 1: done
+[2026-09-30 07:11:25] microPC not associated (link: Not connected.) -- reconnecting
+[2026-09-30 07:11:37] cycle 2: could not get microPC associated to urfu -- skipping, retry in 30s
+[2026-09-30 07:12:08] microPC not associated (link: Not connected.) -- reconnecting
+[2026-09-30 07:12:21] cycle 3: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_071221
+[2026-09-30 07:31:28] cycle 3: done
+[2026-09-30 07:31:59] cycle 4: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_073159
+[2026-09-30 07:51:08] cycle 4: done
+[2026-09-30 07:51:39] microPC not associated (link: Not connected.) -- reconnecting
+[2026-09-30 07:51:51] cycle 5: could not get microPC associated to urfu -- skipping, retry in 30s
+[2026-09-30 07:52:22] cycle 6: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_075222
+[2026-09-30 08:11:31] cycle 6: done
+[2026-09-30 08:12:03] cycle 7: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_081202
+[2026-09-30 08:31:10] cycle 7: done
+[2026-09-30 08:31:42] cycle 8: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_083142
+[2026-09-30 08:50:52] cycle 8: done
+[2026-09-30 08:51:24] cycle 9: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_085124
+[2026-09-30 09:10:35] cycle 9: done
+[2026-09-30 09:11:06] cycle 10: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_091106
+[2026-09-30 09:30:26] cycle 10: done
+[2026-09-30 09:30:57] cycle 11: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_093057
+[2026-09-30 09:50:10] cycle 11: done
+[2026-09-30 09:50:41] cycle 12: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_095041
+[2026-09-30 10:09:56] cycle 12: done
+[2026-09-30 10:10:27] cycle 13: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_101027
+[2026-09-30 10:29:49] cycle 13: done
+[2026-09-30 10:30:20] microPC not associated (link: Not connected.) -- reconnecting
+[2026-09-30 10:30:33] cycle 14: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_103033
+[2026-09-30 10:49:44] cycle 14: done
+[2026-09-30 10:50:15] cycle 15: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_105015
+[2026-09-30 11:09:26] cycle 15: done
+[2026-09-30 11:09:57] cycle 16: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_110957
+[2026-09-30 11:29:07] cycle 16: done
+[2026-09-30 11:29:38] cycle 17: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_112938
+[2026-09-30 11:48:49] cycle 17: done
+[2026-09-30 11:49:20] cycle 18: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_114920
+[2026-09-30 12:08:30] cycle 18: done
+[2026-09-30 12:09:01] cycle 19: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_120901
+[2026-09-30 12:28:11] cycle 19: done
+[2026-09-30 12:28:42] microPC not associated (link: Not connected.) -- reconnecting
+[2026-09-30 12:28:55] cycle 20: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_122855
+[2026-09-30 12:48:06] cycle 20: done
+[2026-09-30 12:48:37] cycle 21: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_124837
+[2026-09-30 13:07:49] cycle 21: done
+[2026-09-30 13:08:21] cycle 22: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_130821
+[2026-09-30 13:27:31] cycle 22: done
+[2026-09-30 13:28:03] cycle 23: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_132803
+[2026-09-30 13:47:13] cycle 23: done
+[2026-09-30 13:47:44] cycle 24: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_134744
+[2026-09-30 14:06:59] cycle 24: done
+[2026-09-30 14:07:30] cycle 25: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_140730
+[2026-09-30 14:26:40] cycle 25: done
+[2026-09-30 14:27:11] cycle 26: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_142711
+[2026-09-30 14:46:26] cycle 26: done
+[2026-09-30 14:46:58] microPC not associated (link: Not connected.) -- reconnecting
+[2026-09-30 14:47:10] cycle 27: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_144710
+[2026-09-30 15:06:21] cycle 27: done
+[2026-09-30 15:06:52] cycle 28: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_150652
+[2026-09-30 15:26:06] cycle 28: done
+[2026-09-30 15:26:37] microPC not associated (link: Not connected.) -- reconnecting
+[2026-09-30 15:26:50] cycle 29: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_152650
+[2026-09-30 15:46:01] cycle 29: done
+[2026-09-30 15:46:32] cycle 30: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_154632
+[2026-09-30 16:05:46] cycle 30: done
+[2026-09-30 16:06:17] microPC not associated (link: Not connected.) -- reconnecting
+[2026-09-30 16:06:30] cycle 31: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_160630
+[2026-09-30 16:25:41] cycle 31: done
+[2026-09-30 16:26:12] cycle 32: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_162612
+[2026-09-30 16:45:26] cycle 32: done
+[2026-09-30 16:45:57] microPC not associated (link: Not connected.) -- reconnecting
+[2026-09-30 16:46:10] cycle 33: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_164610
+[2026-09-30 17:05:22] cycle 33: done
+[2026-09-30 17:05:54] cycle 34: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_170554
+[2026-09-30 17:25:06] cycle 34: done
+[2026-09-30 17:25:37] microPC not associated (link: Not connected.) -- reconnecting
+[2026-09-30 17:25:50] cycle 35: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_172550
+[2026-09-30 17:45:13] cycle 35: done
+[2026-09-30 17:45:44] cycle 36: microPC associated, recording 900s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_174544
+[2026-09-30 18:04:59] cycle 36: done
+[2026-09-30 18:05:29] reached stop hour (18) -- exiting cleanly
+[2026-09-30 18:05:29] === autocollect_legit_day.sh finished ===

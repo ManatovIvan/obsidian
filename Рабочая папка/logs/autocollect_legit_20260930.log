@@ -1,0 +1,805 @@
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 32.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_065034.bin
+[quiet] t=1.50s dur=30.0s
+[+] hackrf_transfer finished:
+MiB / 1.000 sec = 39.8 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -21.9 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.3 dBfs
+26.5 MiB / 0.661 sec = 40.0 MiB/second, average power -23.4 dBfs
+
+Exiting...
+Total time: 32.66157 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_065034.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.33
+    quiet  -          [1.50s .. 31.50s] mean_amp=3.33
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_065155.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 39.8 MiB/second, average power -23.1 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.6 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -21.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.9 dBfs
+22.3 MiB / 0.556 sec = 40.1 MiB/second, average power -25.2 dBfs
+
+Exiting...
+Total time: 903.55627 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_065155.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.31
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.31
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_071221.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -24.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -20.3 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.2 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.2 dBfs
+ 9.7 MiB / 0.238 sec = 40.8 MiB/second, average power -25.3 dBfs
+
+Exiting...
+Total time: 903.23767 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_071221.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.33
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.33
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_073159.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 39.8 MiB/second, average power -20.6 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.2 dBfs
+10.5 MiB / 0.261 sec = 40.2 MiB/second, average power -20.0 dBfs
+
+Exiting...
+Total time: 903.26068 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_073159.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.34
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.34
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_075222.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.5 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.2 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.7 dBfs
+ 8.9 MiB / 0.219 sec = 40.7 MiB/second, average power -25.4 dBfs
+
+Exiting...
+Total time: 903.21906 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_075222.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.37
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.37
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_081202.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.1 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.0 dBfs
+14.7 MiB / 0.363 sec = 40.5 MiB/second, average power -23.4 dBfs
+
+Exiting...
+Total time: 903.36267 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_081202.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.33
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.33
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_083142.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -21.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.4 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.1 dBfs
+14.7 MiB / 0.362 sec = 40.6 MiB/second, average power -23.1 dBfs
+
+Exiting...
+Total time: 903.36200 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_083142.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.40
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.40
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_085124.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -21.3 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.2 dBfs
+ 2.9 MiB / 0.066 sec = 43.5 MiB/second, average power -23.7 dBfs
+
+Exiting...
+Total time: 903.06641 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_085124.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.37
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.37
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_091106.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.8 dBfs
+ 3.4 MiB / 0.080 sec = 42.6 MiB/second, average power -35.2 dBfs
+
+Exiting...
+Total time: 903.08008 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_091106.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.40
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.40
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_093057.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 39.8 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.5 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.6 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+ 7.9 MiB / 0.195 sec = 40.3 MiB/second, average power -24.3 dBfs
+
+Exiting...
+Total time: 903.19501 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_093057.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.45
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.45
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_095041.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -20.6 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.1 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.6 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.6 dBfs
+ 5.8 MiB / 0.139 sec = 41.4 MiB/second, average power -26.4 dBfs
+
+Exiting...
+Total time: 903.13934 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_095041.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.40
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.40
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_101027.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -21.7 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -21.7 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.5 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.6 dBfs
+11.0 MiB / 0.269 sec = 40.9 MiB/second, average power -24.1 dBfs
+
+Exiting...
+Total time: 903.26935 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_101027.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.40
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.40
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_103033.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 39.8 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.6 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+11.8 MiB / 0.295 sec = 40.0 MiB/second, average power -23.3 dBfs
+
+Exiting...
+Total time: 903.29529 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_103033.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.38
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.38
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_105015.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 39.8 MiB/second, average power -22.3 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.6 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.2 dBfs
+10.7 MiB / 0.269 sec = 40.0 MiB/second, average power -21.0 dBfs
+
+Exiting...
+Total time: 903.26874 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_105015.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.38
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.38
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_110957.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.9 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -20.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.7 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+ 9.2 MiB / 0.226 sec = 40.6 MiB/second, average power -20.7 dBfs
+
+Exiting...
+Total time: 903.22607 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_110957.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.44
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.44
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_112938.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 39.8 MiB/second, average power -20.4 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.6 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+ 7.1 MiB / 0.175 sec = 40.4 MiB/second, average power -24.5 dBfs
+
+Exiting...
+Total time: 903.17523 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_112938.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.45
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.45
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_114920.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.7 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.1 dBfs
+13.9 MiB / 0.342 sec = 40.6 MiB/second, average power -24.4 dBfs
+
+Exiting...
+Total time: 903.34253 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_114920.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.43
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.43
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_120901.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 39.8 MiB/second, average power -22.7 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -21.7 dBfs
+19.9 MiB / 0.498 sec = 40.0 MiB/second, average power -24.0 dBfs
+
+Exiting...
+Total time: 903.49805 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_120901.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.36
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.36
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_122855.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.5 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.5 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.5 dBfs
+16.5 MiB / 0.408 sec = 40.5 MiB/second, average power -22.7 dBfs
+
+Exiting...
+Total time: 903.40802 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_122855.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.37
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.37
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_124837.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 39.8 MiB/second, average power -22.7 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.7 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.1 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.7 dBfs
+14.2 MiB / 0.353 sec = 40.1 MiB/second, average power -24.2 dBfs
+
+Exiting...
+Total time: 903.35284 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_124837.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.37
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.37
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_130821.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -25.2 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -21.4 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.2 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.2 dBfs
+ 8.9 MiB / 0.220 sec = 40.5 MiB/second, average power -23.8 dBfs
+
+Exiting...
+Total time: 903.22015 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_130821.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.40
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.40
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_132803.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 39.8 MiB/second, average power -20.9 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -21.0 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.4 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+ 7.9 MiB / 0.196 sec = 40.0 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 903.19659 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_132803.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.37
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.37
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_134744.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -22.7 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.4 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.3 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.1 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.7 dBfs
+24.6 MiB / 0.613 sec = 40.2 MiB/second, average power -24.9 dBfs
+
+Exiting...
+Total time: 903.61267 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_134744.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.38
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.38
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_140730.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.5 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -21.4 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.8 dBfs
+ 9.2 MiB / 0.224 sec = 41.0 MiB/second, average power -25.5 dBfs
+
+Exiting...
+Total time: 903.22394 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_140730.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.39
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.39
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_142711.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -24.2 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.5 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -21.9 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.4 dBfs
+17.8 MiB / 0.442 sec = 40.3 MiB/second, average power -23.9 dBfs
+
+Exiting...
+Total time: 903.44257 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_142711.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.39
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.39
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_144710.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -22.7 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.2 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -20.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.3 dBfs
+ 8.7 MiB / 0.214 sec = 40.5 MiB/second, average power -22.6 dBfs
+
+Exiting...
+Total time: 903.21368 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_144710.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.39
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.39
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_150652.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 39.8 MiB/second, average power -21.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.1 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -21.7 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.2 dBfs
+10.5 MiB / 0.261 sec = 40.2 MiB/second, average power -18.6 dBfs
+
+Exiting...
+Total time: 903.26068 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_150652.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.43
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.43
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_152650.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -24.2 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.1 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.5 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.9 dBfs
+ 6.6 MiB / 0.161 sec = 40.7 MiB/second, average power -23.0 dBfs
+
+Exiting...
+Total time: 903.16107 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_152650.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.37
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.37
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_154632.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 39.8 MiB/second, average power -23.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.3 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.3 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.1 dBfs
+10.2 MiB / 0.256 sec = 40.0 MiB/second, average power -21.5 dBfs
+
+Exiting...
+Total time: 903.25568 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_154632.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.37
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.37
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_160630.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -23.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -21.9 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.4 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.1 dBfs
+17.6 MiB / 0.435 sec = 40.4 MiB/second, average power -23.2 dBfs
+
+Exiting...
+Total time: 903.43536 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_160630.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.37
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.37
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_162612.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 39.8 MiB/second, average power -24.4 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -22.3 dBfs
+29.1 MiB / 0.727 sec = 40.0 MiB/second, average power -23.2 dBfs
+
+Exiting...
+Total time: 903.72754 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_162612.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.38
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.38
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_164610.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.1 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -19.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+14.2 MiB / 0.351 sec = 40.3 MiB/second, average power -22.7 dBfs
+
+Exiting...
+Total time: 903.35126 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_164610.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.38
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.38
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_170554.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -21.0 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.8 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.2 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.3 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+ 9.4 MiB / 0.233 sec = 40.5 MiB/second, average power -25.6 dBfs
+
+Exiting...
+Total time: 903.23328 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_170554.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.37
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.37
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_172550.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -23.9 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.2 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -24.1 dBfs
+13.4 MiB / 0.328 sec = 40.7 MiB/second, average power -22.7 dBfs
+
+Exiting...
+Total time: 903.32831 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_172550.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.37
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.37
+[+] opening Marauder devices: {}
+[+] starting hackrf_transfer: 902.5s -> /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_174544.bin
+[quiet] t=1.50s dur=900.0s
+[+] hackrf_transfer finished:
+iB / 1.000 sec = 40.1 MiB/second, average power -21.7 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -23.6 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -24.9 dBfs
+39.8 MiB / 1.000 sec = 39.8 MiB/second, average power -22.2 dBfs
+40.1 MiB / 1.000 sec = 40.1 MiB/second, average power -23.8 dBfs
+20.7 MiB / 0.515 sec = 40.2 MiB/second, average power -24.1 dBfs
+
+Exiting...
+Total time: 903.51483 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+fclose() done
+exit
+
+[+] wrote metadata: /media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/dataset/raw/legit_20260930_174544.meta.json
+[+] windows: 1
+    baseline (quiet) mean amplitude: 3.36
+    quiet  -          [1.50s .. 901.50s] mean_amp=3.36

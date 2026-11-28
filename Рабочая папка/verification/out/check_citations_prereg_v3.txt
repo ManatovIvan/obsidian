@@ -1,0 +1,46 @@
+OK   PREREG_v3_approved.md:33 MTFI5CTD: поля записи, строка 2
+OK   PREREG_v3_approved.md:34 JV2GWUWN: поля записи, строка 5
+OK   PREREG_v3_approved.md:36 GZJDPPNF: поля записи, строка 15
+OK   PREREG_v3_approved.md:37 GZJDPPNF: поля записи, строка 33
+OK   PREREG_v3_approved.md:39 JHCW99MH с.2050: PDF VI9FAQRH md5 7cb12015, стр. 2050, строка 50 (layout)
+OK   PREREG_v3_approved.md:49 8B73M9ND с.4: PDF P5855MQE md5 5cc18c2b, стр. 4, строка 45 (layout)
+OK   PREREG_v3_approved.md:51 5AG9M5DK с.6: PDF QDRQPB3N md5 3828a81f, стр. 6, строка 123 (порядок чтения)
+OK   PREREG_v3_approved.md:53 JHCW99MH с.159: PDF VI9FAQRH md5 7cb12015, стр. 159, строка 36 (layout)
+OK   PREREG_v3_approved.md:54 JHCW99MH с.159: PDF VI9FAQRH md5 7cb12015, стр. 159, строка 37 (layout)
+OK   PREREG_v3_approved.md:56 AFRD8SPW: поля записи, строка 6
+OK   PREREG_v3_approved.md:57 ZVD6ASEA с.17: PDF 8Q7IDQ3H md5 fc037f43, стр. 17, строка 9 (layout)
+OK   PREREG_v3_approved.md:60 KA7QUMSE с.3: PDF E3H9VTFC md5 69623a51, стр. 3, строка 122 (порядок чтения)
+OK   PREREG_v3_approved.md:61 5AG9M5DK с.7: PDF QDRQPB3N md5 3828a81f, стр. 7, строка 47 (layout)
+OK   PREREG_v3_approved.md:63 JHCW99MH с.2756: PDF VI9FAQRH md5 7cb12015, стр. 2756, строка 55 (layout)
+OK   PREREG_v3_approved.md:66 UXHXNMQG с.6: PDF 379NZ664 md5 f71a51f1, стр. 6, строка 11 (порядок чтения)
+OK   PREREG_v3_approved.md:67 UXHXNMQG с.5: PDF 379NZ664 md5 f71a51f1, стр. 5, строка 163 (порядок чтения)
+OK   PREREG_v3_approved.md:69 UXHXNMQG с.6: PDF 379NZ664 md5 f71a51f1, стр. 6, строка 25 (порядок чтения)
+OK   PREREG_v3_approved.md:70 4WI4S249 с.6: PDF 8GW9NDIN md5 2079311e, стр. 6, строка 86 (порядок чтения)
+OK   PREREG_v3_approved.md:71 ZVD6ASEA с.6: PDF 8Q7IDQ3H md5 fc037f43, стр. 6, строка 40 (layout)
+OK   PREREG_v3_approved.md:76 M8AF4MW7 с.3: PDF FHVB2WDX md5 e8fc2a96, стр. 3, строка 103 (порядок чтения)
+OK   PREREG_v3_approved.md:77 M8AF4MW7 с.3: PDF FHVB2WDX md5 e8fc2a96, стр. 3, строка 110 (порядок чтения)
+OK   PREREG_v3_approved.md:80 4WI4S249 с.5: PDF 8GW9NDIN md5 2079311e, стр. 5, строка 75 (layout)
+OK   PREREG_v3_approved.md:81 4WI4S249 с.6: PDF 8GW9NDIN md5 2079311e, стр. 6, строка 27 (порядок чтения)
+OK   PREREG_v3_approved.md:82 4WI4S249 с.6: PDF 8GW9NDIN md5 2079311e, стр. 6, строка 35 (порядок чтения)
+OK   PREREG_v3_approved.md:84 8M6KI8HE с.4: PDF EFPBWX22 md5 a0b6f9b8, стр. 4, строка 15 (layout)
+OK   PREREG_v3_approved.md:84 8M6KI8HE с.4: PDF EFPBWX22 md5 a0b6f9b8, стр. 4, строка 24 (layout)
+OK   PREREG_v3_approved.md:85 8M6KI8HE с.4: PDF EFPBWX22 md5 a0b6f9b8, стр. 4, строка 36 (layout)
+OK   PREREG_v3_approved.md:85 8M6KI8HE с.4: PDF EFPBWX22 md5 a0b6f9b8, стр. 4, строка 41 (layout)
+OK   PREREG_v3_approved.md:87 8M6KI8HE с.4: PDF EFPBWX22 md5 a0b6f9b8, стр. 4, строка 207 (порядок чтения)
+OK   PREREG_v3_approved.md:87 8M6KI8HE с.4: PDF EFPBWX22 md5 a0b6f9b8, стр. 4, строка 209 (порядок чтения)
+OK   PREREG_v3_approved.md:92 M8AF4MW7 с.6: PDF FHVB2WDX md5 e8fc2a96, стр. 6, строка 60 (layout)
+OK   PREREG_v3_approved.md:96 4WI4S249 с.6: PDF 8GW9NDIN md5 2079311e, стр. 6, строка 17 (порядок чтения)
+OK   PREREG_v3_approved.md:98 5AG9M5DK с.4: PDF QDRQPB3N md5 3828a81f, стр. 4, строка 90 (порядок чтения)
+OK   PREREG_v3_approved.md:101 8B73M9ND с.1: PDF P5855MQE md5 5cc18c2b, стр. 1, строка 36 (layout)
+OK   PREREG_v3_approved.md:104 AFRD8SPW: поля записи, строка 6
+OK   PREREG_v3_approved.md:104 H8JPUJ7G: поля записи, строка 2
+OK   PREREG_v3_approved.md:111 343EFDIU с.8: PDF 7SDFQTKR md5 e3a7ae83, стр. 8, строка 85 (порядок чтения)
+OK   PREREG_v3_approved.md:112 343EFDIU с.8: PDF 7SDFQTKR md5 e3a7ae83, стр. 8, строка 83 (порядок чтения)
+OK   PREREG_v3_approved.md:116 343EFDIU с.9: PDF 7SDFQTKR md5 e3a7ae83, стр. 9, строка 80 (порядок чтения)
+OK   PREREG_v3_approved.md:118 T5MH3E88 с.1: PDF MPJNS67T md5 88fb0f3a, стр. 1, строка 20 (OCR: текстового слоя нет, сверить по скану)
+OK   PREREG_v3_approved.md:119 T5MH3E88 с.1: PDF MPJNS67T md5 88fb0f3a, стр. 1, строка 21 (OCR: текстового слоя нет, сверить по скану)
+OK   PREREG_v3_approved.md:124 DDSA936W с.6: PDF CDHJ349I md5 742d01f5, стр. 6, строка 35 (layout)
+OK   PREREG_v3_approved.md:148 R24CPGW6: поля записи, строка 6
+OK   PREREG_v3_approved.md:150 8B73M9ND с.1: PDF P5855MQE md5 5cc18c2b, стр. 1, строка 24 (layout)
+
+Итого: 44 OK, 0 FAIL

@@ -1,0 +1,90 @@
+[+] Устройство: cuda
+[+] hackrf_transfer -r - -f 2472000000 -s 20000000 -l 16 -g 0
+[+] Калибровка 10с -- держите канал чистым (без атак) прямо сейчас...
+[+] Калибровка завершена: 186 пакетов за 10с, max_prob=0.1632, mean_prob=0.0114
+[+] Порог установлен: 0.1832
+[+] Начинаю детекцию...
+
+[stat] пакетов: 1  legit: 1  подозрительных: 0 (0.0%)
+  [   6.611s] prob=0.5159 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [   8.336s] prob=0.5612 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [   8.662s] prob=0.4018 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+[stat] пакетов: 108  legit: 105  подозрительных: 3 (2.8%)
+  [   9.519s] prob=0.3864 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  11.143s] prob=0.3331 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+[stat] пакетов: 189  legit: 184  подозрительных: 5 (2.6%)
+  [  12.118s] prob=0.4911 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  12.922s] prob=0.1845 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  13.476s] prob=0.2015 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  13.490s] prob=0.3306 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+[stat] пакетов: 261  legit: 252  подозрительных: 9 (3.4%)
+[stat] пакетов: 335  legit: 326  подозрительных: 9 (2.7%)
+  [  18.040s] prob=0.3066 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  18.301s] prob=0.9205 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  18.319s] prob=0.3594 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+[stat] пакетов: 686  legit: 674  подозрительных: 12 (1.7%)
+  [  18.722s] prob=0.9951 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  18.843s] prob=0.2930 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  19.172s] prob=0.7168 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  19.888s] prob=0.2639 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  19.910s] prob=0.6541 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+[stat] пакетов: 1235  legit: 1218  подозрительных: 17 (1.4%)
+  [  21.342s] prob=0.2939 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  21.660s] prob=0.6528 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+[stat] пакетов: 1280  legit: 1261  подозрительных: 19 (1.5%)
+  [  22.711s] prob=0.9218 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  23.067s] prob=0.3128 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  23.073s] prob=0.2401 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  23.227s] prob=0.2962 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+[stat] пакетов: 1360  legit: 1337  подозрительных: 23 (1.7%)
+  [  26.054s] prob=0.6496 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  26.411s] prob=0.2750 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  26.586s] prob=0.2312 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  26.652s] prob=0.2494 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+[stat] пакетов: 1445  legit: 1418  подозрительных: 27 (1.9%)
+  [  27.863s] prob=0.4518 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  28.215s] prob=0.2440 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  28.592s] prob=0.2504 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  28.923s] prob=0.2848 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  29.729s] prob=0.4171 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+[stat] пакетов: 1549  legit: 1517  подозрительных: 32 (2.1%)
+  [  30.102s] prob=0.8973 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+  [  30.317s] prob=0.4562 thr=0.1832  -> ПОДОЗРИТЕЛЬНО
+[stat] пакетов: 1631  legit: 1597  подозрительных: 34 (2.1%)
+
+[+] Остановка...
+
+=== ИТОГО за 69с ===
+Пакетов: 1663  legit: 1629  подозрительных: 34
+
+=== ИТОГО за 69с ===
+Traceback (most recent call last):
+  File "/media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/live_monitor.py", line 220, in run
+    self.process_chunk(offset, iq)
+  File "/media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/live_monitor.py", line 122, in process_chunk
+    starts = find_burst_starts(iq, SAMPLE_RATE)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/extract_session.py", line 127, in find_burst_starts
+    mag = _corr_mag_gpu(iq, ref_real, ref_energy, symbol_len)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/extract_session.py", line 111, in _corr_mag_gpu
+    return mag.view(-1).cpu().numpy()
+           ^^^^^^^^^^^^^^^^^^
+  File "/media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/live_monitor.py", line 204, in handle_sigint
+    sys.exit(0)
+SystemExit: 0
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/live_monitor.py", line 256, in <module>
+    main()
+  File "/media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/live_monitor.py", line 252, in main
+    mon.run()
+  File "/media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/live_monitor.py", line 226, in run
+    self.summary()
+  File "/media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/live_monitor.py", line 230, in summary
+    self.log(f"\n=== ИТОГО за {elapsed:.0f}с ===")
+  File "/media/igr/55e8da22-e7e0-4889-9047-3caeebed42ab/hackrf_poc/live_monitor.py", line 106, in log
+    self.log_f.write(msg + "\n")
+ValueError: I/O operation on closed file.

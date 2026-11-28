@@ -1,0 +1,172 @@
+Устройство: cuda
+
+Загрузка honest session-split датасета...
+train: 943729  val: 218210  test: 175989
+train sessions: 109  val sessions: 27  test sessions: 19
+
+======================================================================
+v1: CNN, random split (baseline, ожидаемо завышенный результат)
+======================================================================
+Train: 420000, Val: 90000, Test: 90000
+[W1001 06:54:22.329768475 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 51975815168 bytes (free: 9583722496, total: 10264969216).
+[W1001 06:54:22.341180481 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 51975815168 bytes (free: 9841672192, total: 10264969216).
+  Epoch  1/20 | train_loss=0.1307 acc=0.9609 | val_loss=0.0841 acc=0.9798 | 40.4s
+  Epoch  2/20 | train_loss=0.0837 acc=0.9803 | val_loss=1.6498 acc=0.5347 | 34.4s
+  Epoch  3/20 | train_loss=0.0827 acc=0.9803 | val_loss=0.0825 acc=0.9798 | 31.4s
+  Epoch  4/20 | train_loss=0.0826 acc=0.9803 | val_loss=0.0869 acc=0.9797 | 27.6s
+  Epoch  5/20 | train_loss=0.0820 acc=0.9803 | val_loss=0.0870 acc=0.9797 | 26.7s
+  Epoch  6/20 | train_loss=0.0817 acc=0.9803 | val_loss=0.0840 acc=0.9798 | 26.7s
+  Epoch  7/20 | train_loss=0.0814 acc=0.9804 | val_loss=0.0839 acc=0.9798 | 26.6s
+  Epoch  8/20 | train_loss=0.0807 acc=0.9805 | val_loss=0.0811 acc=0.9798 | 27.0s
+  Epoch  9/20 | train_loss=0.0803 acc=0.9805 | val_loss=0.0805 acc=0.9800 | 26.7s
+  Epoch 10/20 | train_loss=0.0806 acc=0.9805 | val_loss=0.0838 acc=0.9792 | 26.7s
+  Epoch 11/20 | train_loss=0.0800 acc=0.9806 | val_loss=0.0811 acc=0.9801 | 26.7s
+  Epoch 12/20 | train_loss=0.0802 acc=0.9806 | val_loss=0.0818 acc=0.9800 | 26.8s
+  Epoch 13/20 | train_loss=0.0800 acc=0.9806 | val_loss=0.0808 acc=0.9800 | 27.1s
+  Epoch 14/20 | train_loss=0.0794 acc=0.9806 | val_loss=0.0814 acc=0.9800 | 27.5s
+  Epoch 15/20 | train_loss=0.0794 acc=0.9807 | val_loss=0.0835 acc=0.9797 | 26.9s
+  Epoch 16/20 | train_loss=0.0794 acc=0.9806 | val_loss=0.0826 acc=0.9797 | 27.1s
+  Epoch 17/20 | train_loss=0.0793 acc=0.9807 | val_loss=0.0822 acc=0.9799 | 26.7s
+  Epoch 18/20 | train_loss=0.0789 acc=0.9807 | val_loss=0.0797 acc=0.9800 | 27.4s
+  Epoch 19/20 | train_loss=0.0786 acc=0.9807 | val_loss=0.0809 acc=0.9799 | 27.1s
+  Epoch 20/20 | train_loss=0.0786 acc=0.9807 | val_loss=0.0803 acc=0.9800 | 26.7s
+
+TEST AUC = 0.9859, best_val_acc=0.9801
+[[43291  1709]
+ [   38 44962]]
+
+======================================================================
+v2: CNN, session split (honest, 155 сессий вместо 3)
+======================================================================
+Train: 500000, Val: 125000, Test: 125000
+Train баланс: 0.500 (0.5 = идеал)
+  Epoch  1/20 | train_loss=0.1277 acc=0.9641 | val_loss=0.0942 acc=0.9776 | 32.8s
+  Epoch  2/20 | train_loss=0.0823 acc=0.9806 | val_loss=0.0899 acc=0.9778 | 33.2s
+  Epoch  3/20 | train_loss=0.0812 acc=0.9806 | val_loss=0.1179 acc=0.9774 | 33.7s
+  Epoch  4/20 | train_loss=0.0809 acc=0.9806 | val_loss=0.8469 acc=0.6263 | 33.2s
+  Epoch  5/20 | train_loss=0.0807 acc=0.9806 | val_loss=0.0912 acc=0.9777 | 33.3s
+  Epoch  6/20 | train_loss=0.0802 acc=0.9806 | val_loss=0.0995 acc=0.9736 | 32.5s
+  Epoch  7/20 | train_loss=0.0791 acc=0.9808 | val_loss=0.0992 acc=0.9775 | 33.6s
+  Epoch  8/20 | train_loss=0.0789 acc=0.9808 | val_loss=0.2996 acc=0.8750 | 33.4s
+  Epoch  9/20 | train_loss=0.0787 acc=0.9809 | val_loss=0.0912 acc=0.9773 | 32.3s
+  Epoch 10/20 | train_loss=0.0788 acc=0.9809 | val_loss=0.0916 acc=0.9778 | 33.3s
+  Epoch 11/20 | train_loss=0.0779 acc=0.9810 | val_loss=0.0909 acc=0.9774 | 32.2s
+  Epoch 12/20 | train_loss=0.0779 acc=0.9810 | val_loss=0.0911 acc=0.9773 | 33.7s
+  Epoch 13/20 | train_loss=0.0779 acc=0.9810 | val_loss=0.0954 acc=0.9757 | 32.3s
+  Epoch 14/20 | train_loss=0.0778 acc=0.9810 | val_loss=0.0916 acc=0.9768 | 33.6s
+  Epoch 15/20 | train_loss=0.0775 acc=0.9811 | val_loss=0.0908 acc=0.9768 | 32.2s
+  Epoch 16/20 | train_loss=0.0773 acc=0.9811 | val_loss=0.0916 acc=0.9777 | 33.2s
+  Epoch 17/20 | train_loss=0.0773 acc=0.9811 | val_loss=0.0895 acc=0.9772 | 32.1s
+  Epoch 18/20 | train_loss=0.0771 acc=0.9811 | val_loss=0.0906 acc=0.9768 | 33.2s
+  Epoch 19/20 | train_loss=0.0771 acc=0.9811 | val_loss=0.0910 acc=0.9775 | 32.2s
+  Epoch 20/20 | train_loss=0.0770 acc=0.9811 | val_loss=0.0896 acc=0.9773 | 32.8s
+
+Лучший val_acc: 0.9778
+TEST AUC = 0.9861
+[[60043  2457]
+ [    0 62500]]
+
+======================================================================
+v3: CNN + FFT/amp/phase признаки + аугментация фазовым сдвигом (session split)
+======================================================================
+Train: 300000, Val: 75000, Test: 75000
+[W1001 07:15:59.224527539 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 50352619520 bytes (free: 9506127872, total: 10264969216).
+[W1001 07:15:59.308955929 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 50352619520 bytes (free: 9847963648, total: 10264969216).
+  Epoch  1/25 | train_loss=0.1163 acc=0.9692 | val_loss=0.0969 acc=0.9774 | 36.1s
+  Epoch  2/25 | train_loss=0.0828 acc=0.9805 | val_loss=0.0898 acc=0.9774 | 39.0s
+  Epoch  3/25 | train_loss=0.0819 acc=0.9806 | val_loss=0.0943 acc=0.9770 | 36.3s
+  Epoch  4/25 | train_loss=0.0814 acc=0.9806 | val_loss=0.1058 acc=0.9774 | 35.0s
+  Epoch  5/25 | train_loss=0.0816 acc=0.9806 | val_loss=0.0920 acc=0.9767 | 35.1s
+  Epoch  6/25 | train_loss=0.0811 acc=0.9806 | val_loss=0.2859 acc=0.9433 | 35.2s
+  Epoch  7/25 | train_loss=0.0806 acc=0.9807 | val_loss=0.0916 acc=0.9766 | 35.1s
+  Epoch  8/25 | train_loss=0.0799 acc=0.9807 | val_loss=0.0904 acc=0.9771 | 35.2s
+  Epoch  9/25 | train_loss=0.0800 acc=0.9808 | val_loss=0.0936 acc=0.9768 | 35.1s
+  Epoch 10/25 | train_loss=0.0798 acc=0.9807 | val_loss=0.0906 acc=0.9773 | 35.3s
+  Epoch 11/25 | train_loss=0.0789 acc=0.9808 | val_loss=0.0914 acc=0.9766 | 35.6s
+  Epoch 12/25 | train_loss=0.0790 acc=0.9808 | val_loss=0.0904 acc=0.9769 | 35.3s
+  Epoch 13/25 | train_loss=0.0789 acc=0.9808 | val_loss=0.0915 acc=0.9766 | 35.1s
+  Epoch 14/25 | train_loss=0.0782 acc=0.9808 | val_loss=0.0909 acc=0.9768 | 35.3s
+  Epoch 15/25 | train_loss=0.0777 acc=0.9809 | val_loss=0.0910 acc=0.9767 | 35.2s
+  Epoch 16/25 | train_loss=0.0779 acc=0.9808 | val_loss=0.0921 acc=0.9764 | 35.0s
+  Epoch 17/25 | train_loss=0.0773 acc=0.9809 | val_loss=0.0937 acc=0.9739 | 35.3s
+  Epoch 18/25 | train_loss=0.0768 acc=0.9810 | val_loss=0.0935 acc=0.9760 | 35.1s
+  Epoch 19/25 | train_loss=0.0762 acc=0.9811 | val_loss=0.0956 acc=0.9721 | 35.2s
+  Epoch 20/25 | train_loss=0.0759 acc=0.9811 | val_loss=0.0945 acc=0.9746 | 35.3s
+  Epoch 21/25 | train_loss=0.0756 acc=0.9812 | val_loss=0.0971 acc=0.9705 | 35.3s
+  Epoch 22/25 | train_loss=0.0758 acc=0.9812 | val_loss=0.0970 acc=0.9710 | 35.2s
+  Epoch 23/25 | train_loss=0.0752 acc=0.9813 | val_loss=0.0973 acc=0.9713 | 35.2s
+  Epoch 24/25 | train_loss=0.0752 acc=0.9813 | val_loss=0.0976 acc=0.9720 | 35.3s
+  Epoch 25/25 | train_loss=0.0751 acc=0.9813 | val_loss=0.0975 acc=0.9702 | 35.4s
+
+Лучший val_acc: 0.9774
+TEST AUC = 0.9872
+[[36045  1455]
+ [    0 37500]]
+
+======================================================================
+v4: One-class autoencoder, train only on legit (session split)
+======================================================================
+Train (legit only): 300000
+Val — legit: 40000, attack: 40000
+Test — legit: 40000, attack: 40000
+[W1001 07:30:22.754186380 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 13094617088 bytes (free: 9512419328, total: 10264969216).
+[W1001 07:30:22.764978595 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 13094617088 bytes (free: 9747300352, total: 10264969216).
+[W1001 07:30:40.428199458 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 12685672448 bytes (free: 9583722496, total: 10264969216).
+[W1001 07:30:40.457075581 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 12685672448 bytes (free: 9690677248, total: 10264969216).
+  Epoch  1/30 | train_loss=0.01545 | err_legit=0.0014+-0.0043 | err_attack=0.0166+-0.0247 | sep=0.523 | 20.1s
+  Epoch  2/30 | train_loss=0.00101 | err_legit=0.0007+-0.0029 | err_attack=0.0102+-0.0155 | sep=0.515 | 18.8s
+  Epoch  3/30 | train_loss=0.00062 | err_legit=0.0005+-0.0022 | err_attack=0.0072+-0.0109 | sep=0.512 | 19.1s
+  Epoch  4/30 | train_loss=0.00045 | err_legit=0.0004+-0.0018 | err_attack=0.0055+-0.0083 | sep=0.507 | 18.5s
+  Epoch  5/30 | train_loss=0.00036 | err_legit=0.0003+-0.0016 | err_attack=0.0044+-0.0066 | sep=0.502 | 18.8s
+  Epoch  6/30 | train_loss=0.00030 | err_legit=0.0003+-0.0014 | err_attack=0.0037+-0.0056 | sep=0.494 | 18.5s
+  Epoch  7/30 | train_loss=0.00026 | err_legit=0.0002+-0.0013 | err_attack=0.0032+-0.0048 | sep=0.486 | 18.5s
+  Epoch  8/30 | train_loss=0.00023 | err_legit=0.0003+-0.0012 | err_attack=0.0029+-0.0042 | sep=0.478 | 18.4s
+  Epoch  9/30 | train_loss=0.00021 | err_legit=0.0002+-0.0011 | err_attack=0.0025+-0.0037 | sep=0.469 | 18.4s
+  Epoch 10/30 | train_loss=0.00019 | err_legit=0.0002+-0.0011 | err_attack=0.0023+-0.0034 | sep=0.460 | 18.5s
+  Epoch 11/30 | train_loss=0.00018 | err_legit=0.0002+-0.0010 | err_attack=0.0020+-0.0031 | sep=0.451 | 18.5s
+  Epoch 12/30 | train_loss=0.00016 | err_legit=0.0002+-0.0010 | err_attack=0.0019+-0.0028 | sep=0.441 | 18.5s
+  Epoch 13/30 | train_loss=0.00015 | err_legit=0.0001+-0.0010 | err_attack=0.0017+-0.0026 | sep=0.433 | 18.7s
+  Epoch 14/30 | train_loss=0.00015 | err_legit=0.0002+-0.0009 | err_attack=0.0016+-0.0025 | sep=0.423 | 18.4s
+  Epoch 15/30 | train_loss=0.00014 | err_legit=0.0001+-0.0009 | err_attack=0.0015+-0.0023 | sep=0.415 | 18.5s
+  Epoch 16/30 | train_loss=0.00014 | err_legit=0.0001+-0.0009 | err_attack=0.0014+-0.0022 | sep=0.406 | 18.8s
+  Epoch 17/30 | train_loss=0.00013 | err_legit=0.0002+-0.0009 | err_attack=0.0013+-0.0021 | sep=0.398 | 18.4s
+  Epoch 18/30 | train_loss=0.00012 | err_legit=0.0001+-0.0009 | err_attack=0.0012+-0.0020 | sep=0.390 | 19.1s
+  Epoch 19/30 | train_loss=0.00012 | err_legit=0.0001+-0.0008 | err_attack=0.0012+-0.0019 | sep=0.386 | 19.0s
+  Epoch 20/30 | train_loss=0.00012 | err_legit=0.0001+-0.0008 | err_attack=0.0011+-0.0018 | sep=0.379 | 18.4s
+  Epoch 21/30 | train_loss=0.00012 | err_legit=0.0001+-0.0008 | err_attack=0.0011+-0.0017 | sep=0.375 | 19.2s
+  Epoch 22/30 | train_loss=0.00011 | err_legit=0.0001+-0.0008 | err_attack=0.0011+-0.0017 | sep=0.369 | 20.1s
+  Epoch 23/30 | train_loss=0.00011 | err_legit=0.0001+-0.0008 | err_attack=0.0010+-0.0016 | sep=0.364 | 20.9s
+  Epoch 24/30 | train_loss=0.00011 | err_legit=0.0001+-0.0008 | err_attack=0.0010+-0.0016 | sep=0.360 | 18.5s
+  Epoch 25/30 | train_loss=0.00011 | err_legit=0.0001+-0.0008 | err_attack=0.0009+-0.0015 | sep=0.358 | 18.4s
+  Epoch 26/30 | train_loss=0.00010 | err_legit=0.0001+-0.0008 | err_attack=0.0009+-0.0015 | sep=0.354 | 18.5s
+  Epoch 27/30 | train_loss=0.00010 | err_legit=0.0001+-0.0008 | err_attack=0.0009+-0.0015 | sep=0.352 | 18.5s
+  Epoch 28/30 | train_loss=0.00010 | err_legit=0.0001+-0.0007 | err_attack=0.0008+-0.0014 | sep=0.348 | 18.4s
+  Epoch 29/30 | train_loss=0.00010 | err_legit=0.0001+-0.0007 | err_attack=0.0008+-0.0014 | sep=0.345 | 18.4s
+  Epoch 30/30 | train_loss=0.00009 | err_legit=0.0001+-0.0007 | err_attack=0.0008+-0.0014 | sep=0.339 | 18.6s
+
+Оптимальный порог: 0.00011 (val F1=0.929)
+
+TEST ROC AUC: 0.9703
+[[35723  4277]
+ [ 1060 38940]]
+
+======================================================================
+v5: CFO-based детектор (session split, та же логика что в PoC)
+======================================================================
+Медиана CFO легитимного трафика (train, 100000 пакетов): -176.03 кГц, std=21.35 кГц
+Оптимальный порог: ±4.64 кГц (val F1=0.705)
+
+TEST ROC AUC: 0.7963
+[[26435 13565]
+ [ 9668 30332]]
+
+======================================================================
+ИТОГОВАЯ СВОДКА (session split, 155 сессий)
+======================================================================
+  v1_cnn_random        AUC = 0.9859
+  v2_cnn_session       AUC = 0.9861
+  v3_cnn_fft_aug       AUC = 0.9872
+  v4_autoencoder       AUC = 0.9703
+  v5_cfo               AUC = 0.7963
+
+Результаты сохранены в results_big.json

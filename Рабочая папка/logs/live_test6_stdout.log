@@ -1,0 +1,31 @@
+[+] Устройство: cuda
+[+] hackrf_transfer -r - -f 2472000000 -s 20000000 -l 16 -g 0
+call hackrf_set_sample_rate(20000000 Hz/20.000 MHz)
+call hackrf_set_hw_sync_mode(0)
+call hackrf_set_freq(2472000000 Hz/2472.000 MHz)
+Stop with Ctrl-C
+ 0.3 MiB / 1.000 sec =  0.3 MiB/second, average power -35.2 dBfs
+[+] Разгон 15с -- держите канал чистым (без атак) прямо сейчас, система копит эталонные образцы...
+21.0 MiB / 1.000 sec = 21.0 MiB/second, average power -24.4 dBfs
+18.9 MiB / 1.000 sec = 18.9 MiB/second, average power -19.8 dBfs
+ 0.0 MiB / 1.000 sec =  0.0 MiB/second, average power -nan dBfs
+
+Couldn't transfer any bytes for one second.
+
+Exiting... hackrf_is_streaming() result: HACKRF_TRUE (1)
+Total time: 4.00008 s
+hackrf_stop_rx() done
+hackrf_close() done
+hackrf_exit() done
+exit
+[!] hackrf_transfer завершился неожиданно
+
+=== ИТОГО за 3с ===
+Всплесков (Stage 0): 23  (пропущено decode из-за перегрузки: 0)
+Декодировано кадров (Stage 1): 20
+  по типам: {'beacon': 9, 'ack': 5, 'probe_resp': 3, 'type2.0': 2, 'assoc_resp': 1}
+Deauth/disassoc для ДРУГОЙ сети (игнорируем): 0
+Кадров, заявляющих адрес НАШЕГО роутера: 12
+  из них deauth/disassoc (кандидаты на RF-проверку): 0
+  ПОДТВЕРЖДЁННЫЙ СПУФИНГ (Stage 3 не совпал): 0
+Baseline (эталонных образцов роутера): 7, финальный порог: ?
