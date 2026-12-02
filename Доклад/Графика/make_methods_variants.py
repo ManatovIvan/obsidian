@@ -99,12 +99,11 @@ def variant_a(label, scores):
             if lo <= m <= hi:
                 ax.axvline(m, color=color, linewidth=1.3, linestyle=(0, (4, 3)), alpha=0.95, zorder=5)
     handles, labels = axes[0].get_legend_handles_labels()
-    fig.legend(handles, labels, loc="upper center", bbox_to_anchor=(0.5, 1.06),
-               ncol=2, frameon=False, fontsize=12.5,
-               title="штриховая линия — медиана класса", title_fontsize=9.5)
-    fig.text(0.5, 0.012, "хвосты за пределами 1–99-го процентилей не показаны (74 кадра из 3625); "
-                         "оценки первого из 10 обучений, запись dev. board",
-             ha="center", fontsize=8.8, color="#777777")
+    fig.legend(handles, labels, loc="upper center", bbox_to_anchor=(0.5, 1.012),
+               ncol=2, frameon=False, fontsize=12.5)
+    # расшифровка штриховой линии — под строкой с цветами, в свободной полосе
+    fig.text(0.5, 0.925, "штриховая линия — медиана класса", ha="center", va="center",
+             fontsize=9.5, color="#555555")
     fig.savefig(HERE / "variant_A_methods.png", dpi=200, facecolor="white", bbox_inches="tight")
     plt.close(fig)
 
