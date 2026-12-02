@@ -61,28 +61,50 @@ def load():
 
 
 def variant_a(label, scores):
-    fig, axes = plt.subplots(1, 3, figsize=(13.2, 4.4))
-    fig.subplots_adjust(left=0.065, right=0.985, top=0.90, bottom=0.20, wspace=0.30)
+    """Три панели: как оценка каждого метода разделяет кадры роутера и ESP32.
+
+    Шкалы у методов разные, поэтому у каждой панели своя подпись оси X с единицами
+    и направлением («больше — дальше от роутера»). По Y — доля кадров класса,
+    она общая для всех панелей. Хвосты обрезаны по p1..p99, обрезка подписана.
+    """
+    specs = {
+        "R_A": ("Признаки кадра",
+                "оценка PARADIS, усл. ед.  →  дальше от роутера"),
+        "R_B": ("Нейросеть-детектор",
+                "расстояние до центра Deep SVDD, отн. ед.  →  дальше от роутера"),
+        "R_C": ("Автоэнкодер",
+                "ошибка восстановления кадра, MSE  →  больше ошибка"),
+    }
+    fig, axes = plt.subplots(1, 3, figsize=(13.6, 4.9))
+    fig.subplots_adjust(left=0.06, right=0.99, top=0.80, bottom=0.19, wspace=0.28)
     for ax, key in zip(axes, ("R_A", "R_B", "R_C")):
         s = scores[key]
-        lo, hi = np.percentile(np.concatenate([s[label == 0], s[label == 1]]), [1, 99])
-        bins = np.linspace(lo, hi, 30)
-        w0 = np.full((label == 0).sum(), 1.0 / (label == 0).sum())
-        w1 = np.full((label == 1).sum(), 1.0 / (label == 1).sum())
-        ax.hist(s[label == 0], bins=bins, weights=w0, color=ROUTER, alpha=0.75,
-                label="кадры роутера", edgecolor="none")
-        ax.hist(s[label == 1], bins=bins, weights=w1, color=ATTACK, alpha=0.55,
-                label="кадры ESP32", edgecolor="none")
-        title, sub = NAMES[key]
-        ax.set_title(f"{title}\n{sub}", fontsize=14, color=BLACK, pad=8)
-        ax.set_xlabel("оценка: насколько кадр не похож на роутер", fontsize=11, color="#333333")
-        ax.set_ylabel("доля кадров класса", fontsize=11, color="#333333")
-        ax.tick_params(axis="both", labelsize=9, colors="#555555")
-        for sp in ("top", "right"):
-            ax.spines[sp].set_visible(False)
+        lo, hi = np.percentile(s, [1, 99])
+        inside0 = s[(label == 0) & (s >= lo) & (s <= hi)]
+        inside1 = s[(label == 1) & (s >= lo) & (s <= hi)]
+        bins = np.linspace(lo, hi, 26)
+        ax.hist(inside0, bins=bins, weights=np.full(len(inside0), 1.0 / (label == 0).sum()),
+                color=ROUTER, alpha=0.78, label="кадры роутера", edgecolor="none")
+        ax.hist(inside1, bins=bins, weights=np.full(len(inside1), 1.0 / (label == 1).sum()),
+                color=ATTACK, alpha=0.55, label="кадры ESP32", edgecolor="none")
+        title, xlabel = specs[key]
+        ax.set_title(title, fontsize=15, color=BLACK, pad=8, weight="bold")
+        ax.set_xlabel(xlabel, fontsize=10.5, color="#333333", labelpad=7)
+        ax.set_ylabel("доля кадров класса", fontsize=10.5, color="#333333", labelpad=6)
+        ax.tick_params(axis="both", labelsize=8.5, colors="#555555")
+        for side in ("top", "right"):
+            ax.spines[side].set_visible(False)
+        for cls, color in ((0, ROUTER), (1, ATTACK)):
+            m = np.median(s[label == cls])
+            if lo <= m <= hi:
+                ax.axvline(m, color=color, linewidth=1.3, linestyle=(0, (4, 3)), alpha=0.95, zorder=5)
     handles, labels = axes[0].get_legend_handles_labels()
-    fig.legend(handles, labels, loc="upper center", bbox_to_anchor=(0.5, 1.005),
-               ncol=2, frameon=False, fontsize=12)
+    fig.legend(handles, labels, loc="upper center", bbox_to_anchor=(0.5, 1.06),
+               ncol=2, frameon=False, fontsize=12.5,
+               title="штриховая линия — медиана класса", title_fontsize=9.5)
+    fig.text(0.5, 0.012, "хвосты за пределами 1–99-го процентилей не показаны (74 кадра из 3625); "
+                         "оценки первого из 10 обучений, запись dev. board",
+             ha="center", fontsize=8.8, color="#777777")
     fig.savefig(HERE / "variant_A_methods.png", dpi=200, facecolor="white", bbox_inches="tight")
     plt.close(fig)
 
