@@ -61,29 +61,28 @@ def load():
 
 
 def variant_a(label, scores):
-    fig, axes = plt.subplots(1, 3, figsize=(13.2, 4.6))
-    fig.subplots_adjust(left=0.055, right=0.985, top=0.80, bottom=0.13, wspace=0.28)
+    fig, axes = plt.subplots(1, 3, figsize=(13.2, 4.4))
+    fig.subplots_adjust(left=0.065, right=0.985, top=0.90, bottom=0.20, wspace=0.30)
     for ax, key in zip(axes, ("R_A", "R_B", "R_C")):
         s = scores[key]
         lo, hi = np.percentile(np.concatenate([s[label == 0], s[label == 1]]), [1, 99])
         bins = np.linspace(lo, hi, 30)
-        ax.hist(s[label == 0], bins=bins, density=True, color=ROUTER, alpha=0.75,
+        w0 = np.full((label == 0).sum(), 1.0 / (label == 0).sum())
+        w1 = np.full((label == 1).sum(), 1.0 / (label == 1).sum())
+        ax.hist(s[label == 0], bins=bins, weights=w0, color=ROUTER, alpha=0.75,
                 label="кадры роутера", edgecolor="none")
-        ax.hist(s[label == 1], bins=bins, density=True, color=ATTACK, alpha=0.55,
+        ax.hist(s[label == 1], bins=bins, weights=w1, color=ATTACK, alpha=0.55,
                 label="кадры ESP32", edgecolor="none")
         title, sub = NAMES[key]
         ax.set_title(f"{title}\n{sub}", fontsize=14, color=BLACK, pad=8)
-        ax.set_xlabel("оценка «насколько кадр не похож на роутер»", fontsize=10, color="#444444")
-        ax.set_yticks([])
-        for sp in ("top", "right", "left"):
+        ax.set_xlabel("оценка: насколько кадр не похож на роутер", fontsize=11, color="#333333")
+        ax.set_ylabel("доля кадров класса", fontsize=11, color="#333333")
+        ax.tick_params(axis="both", labelsize=9, colors="#555555")
+        for sp in ("top", "right"):
             ax.spines[sp].set_visible(False)
     handles, labels = axes[0].get_legend_handles_labels()
-    fig.legend(handles, labels, loc="upper center", bbox_to_anchor=(0.5, 0.995),
+    fig.legend(handles, labels, loc="upper center", bbox_to_anchor=(0.5, 1.005),
                ncol=2, frameon=False, fontsize=12)
-    fig.suptitle("Три способа сказать «этот кадр не от роутера» — реальные 3625 кадров записи dev. board",
-                 fontsize=15, x=0.5, y=1.075, color=BLACK)
-    fig.text(0.5, 1.005, "оценки первого из 10 обучений; AUC — в таблице статьи",
-             ha="center", va="bottom", fontsize=10.5, color="#666666")
     fig.savefig(HERE / "variant_A_methods.png", dpi=200, facecolor="white", bbox_inches="tight")
     plt.close(fig)
 
