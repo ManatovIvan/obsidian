@@ -35,8 +35,8 @@ BLACK = RGBColor(0x11, 0x11, 0x11)
 ACCENT = RGBColor(0x00, 0x70, 0xC0)      # синий шаблона и весенних слайдов
 GREY = RGBColor(0x5A, 0x5A, 0x5A)
 METHOD_LIGHT = {            # те же цвета, что в make_talk_figures.py
-    "PARADIS": "dbe5ee",
-    "Deep SVDD": "d3e3f3",
+    "Признаки кадра": "dbe5ee",
+    "Нейросеть-детектор": "d3e3f3",
     "Автоэнкодер": "fae3c8",
 }
 
@@ -135,8 +135,8 @@ SLIDES = [
         "table": [
             ["Метод", "исходный", "сдвиг частоты снят", "уровень выровнен",
              "оба контроля"],
-            ["PARADIS", "0,999", "0,597", "0,999", "0,577"],
-            ["Deep SVDD", "1,000", "0,940", "1,000", "0,902"],
+            ["Признаки кадра", "0,999", "0,597", "0,999", "0,577"],
+            ["Нейросеть-детектор", "1,000", "0,940", "1,000", "0,902"],
             ["Автоэнкодер", "0,820", "0,822", "0,728", "0,719"],
         ],
         "image": "fig_slide7.png",
@@ -170,8 +170,10 @@ def speech_sections():
     for m in re.finditer(r"^## Слайд (\d+)\.[^\n]*\n(.*?)(?=^## Слайд |\Z)", text, re.S | re.M):
         body = re.sub(r"\[\[[^\]]+\]\]", "", m.group(2))
         body = re.sub(r"\^u[\w\-]+", "", body)
-        body = re.sub(r"[ \t]+", " ", body)
-        body = re.sub(r"\n{3,}", "\n\n", body).strip()
+        # склеить строки внутри абзаца, пустую строку оставить разделителем
+        paras = [re.sub(r"\s*\n\s*", " ", p).strip()
+                 for p in re.split(r"\n\s*\n", body) if p.strip()]
+        body = "\n\n".join(paras)
         out[int(m.group(1))] = body
     return out
 
