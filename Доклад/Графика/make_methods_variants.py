@@ -89,9 +89,9 @@ def variant_a(label, scores):
                 color=ATTACK, alpha=0.55, label="кадры ESP32", edgecolor="none")
         title, xlabel = specs[key]
         ax.set_title(title, fontsize=15, color=BLACK, pad=8, weight="bold")
-        ax.set_xlabel(xlabel, fontsize=10.5, color="#333333", labelpad=7)
-        ax.set_ylabel("доля кадров класса", fontsize=10.5, color="#333333", labelpad=6)
-        ax.tick_params(axis="both", labelsize=8.5, colors="#555555")
+        ax.set_xlabel(xlabel, fontsize=10.5, color=BLACK, labelpad=7)
+        ax.set_ylabel("доля кадров класса", fontsize=10.5, color=BLACK, labelpad=6)
+        ax.tick_params(axis="both", labelsize=8.5, colors=BLACK)
         for side in ("top", "right"):
             ax.spines[side].set_visible(False)
         for cls, color in ((0, ROUTER), (1, ATTACK)):
@@ -103,7 +103,7 @@ def variant_a(label, scores):
                ncol=2, frameon=False, fontsize=12.5)
     # расшифровка штриховой линии — под строкой с цветами, в свободной полосе
     fig.text(0.5, 0.925, "штриховая линия — медиана класса", ha="center", va="center",
-             fontsize=9.5, color="#555555")
+             fontsize=9.5, color=BLACK)
     fig.savefig(HERE / "variant_A_methods.png", dpi=200, facecolor="white", bbox_inches="tight")
     plt.close(fig)
 

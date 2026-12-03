@@ -22,7 +22,7 @@ import matplotlib.font_manager as fm
 import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch
-from PIL import Image
+from PIL import Image, ImageOps
 
 HERE = Path(__file__).resolve().parent
 STOCK = HERE / "stock"
@@ -36,7 +36,7 @@ for _f in ("Carlito-Regular.ttf", "Carlito-Bold.ttf", "Carlito-Italic.ttf"):
 plt.rcParams.update({"font.family": "Carlito", "font.size": 13})
 
 BLACK = "#111111"
-GREY = "#5a5a5a"
+GREY = "#111111"   # текст и линии — чёрные
 BLUE = "#1f6fb4"
 # цвета методов: одинаковые в таблице, столбцах и ROC-кривых
 METHOD_COLORS = {
@@ -80,10 +80,10 @@ def arrow(ax, p1, p2, style="-|>", lw=1.9):
                                  shrinkA=0, shrinkB=0, zorder=2))
 
 
-def save(fig, name):
+def save(fig, name, pad=0.02):
     OUT.mkdir(parents=True, exist_ok=True)
     path = OUT / name
-    fig.savefig(path, dpi=DPI, facecolor="white", bbox_inches="tight", pad_inches=0.10)
+    fig.savefig(path, dpi=DPI, facecolor="white", bbox_inches="tight", pad_inches=pad)
     plt.close(fig)
     data = path.read_bytes()
     print(f"{name}: {path.stat().st_size} байт, SHA-256 {hashlib.sha256(data).hexdigest()}")
@@ -272,13 +272,12 @@ def fig_roc():
     fig, ax = plt.subplots(figsize=(5.4, 4.6))
     fig.subplots_adjust(left=0.15, right=0.97, top=0.95, bottom=0.15)
     ax.plot([0, 1], [0, 1], color="#999999", linewidth=1.0, linestyle=(0, (4, 3)),
-            label="угадывание (0,5)")
+            label="угадывание")
     for name, key, ls, color in series:
         sc = data[key].astype(float)
         fpr, tpr = curve(y, sc)
         a = auc(y, sc)
-        ax.plot(fpr, tpr, linestyle=ls, color=color, linewidth=2.0,
-                label=f"{name} ({a:.3f})".replace(".", ","))
+        ax.plot(fpr, tpr, linestyle=ls, color=color, linewidth=2.0, label=name)
     ax.set_xlim(-0.01, 1.01)
     ax.set_ylim(-0.01, 1.01)
     ax.set_xlabel("доля ложных тревог", fontsize=12)
@@ -292,8 +291,17 @@ def fig_roc():
     save(fig, "fig_roc.png")
 
 
+def prepare_photo():
+    """Фотография стенда: поворот в горизонталь и обрезка по содержимому."""
+    src = ImageOps.exif_transpose(Image.open(STOCK / "photo_stend.jpg")).convert("RGB")
+    im = src.rotate(90, expand=True)          # роутер слева снизу, как в весенней версии
+    im.thumbnail((1600, 1600), Image.LANCZOS)
+    im.save(OUT / "photo_stend.jpg", quality=92)
+
+
 def main():
     prepare_panels()
+    prepare_photo()
     for fn in (fig_slide2, fig_slide3, fig_slide4, fig_slide5, fig_slide7,
               fig_roc, fig_slide8):
         fn()

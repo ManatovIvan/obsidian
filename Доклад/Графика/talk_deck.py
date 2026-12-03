@@ -77,8 +77,8 @@ SLIDES = [
             "В каждом кадре Wi-Fi указан MAC-адрес передатчика; атакующий "
             "вписывает в свои кадры адрес роутера",
             "MAC-адрес задаётся программно, а не аппаратно",
-            "Системы обнаружения вторжений доверяют MAC-адресу — поэтому "
-            "подмену не видят",
+            "Обычные системы обнаружения вторжений доверяют MAC-адресу — "
+            "поэтому подмену не видят",
         ],
         "image": "fig_slide3.png",
         "caption": "Подмена MAC-адреса: система обнаружения вторжений проверяет "
@@ -133,28 +133,27 @@ SLIDES = [
         "title": "Что получилось",
         "table_title": "AUC, запись dev. board",
         "table": [
-            ["Метод", "исходный", "CFO снят", "SNR выровнен", "оба контроля"],
+            ["Метод", "исходный", "сдвиг частоты снят", "уровень выровнен",
+             "оба контроля"],
             ["PARADIS", "0,999", "0,597", "0,999", "0,577"],
             ["Deep SVDD", "1,000", "0,940", "1,000", "0,902"],
             ["Автоэнкодер", "0,820", "0,822", "0,728", "0,719"],
         ],
         "image": "fig_slide7.png",
+        "caption": "AUC, запись отладочной платы, среднее по 10 обучениям",
         "roc": "fig_roc.png",
-        "roc_caption": "ROC-кривые записи dev. board с обоими контролями: "
-                       "чем ближе кривая к левому верхнему углу, тем лучше",
+        "roc_caption": "ROC-кривые того же варианта: одно из 10 обучений",
         "speech": ["u3-5"],
     },
     {
         "num": 8,
         "title": "Заключение",
         "text": [
-            "Радиочастотный отпечаток между роутером и ESP32 существует и различим "
-            "нейросетью. Детектор обучился только на кадрах легитимного роутера, "
-            "и это был главный вопрос работы. Результат согласуется с литературой: "
-            "у Brik устройства лучше всего различаются по ошибке частоты "
-            "передатчика, и у нас PARADIS теряет больше всех после снятия CFO.",
-            "Следующий шаг — записи со сменой положений: сейчас вклад самой платы "
-            "не отделить от вклада её положения.",
+            "Детектор, обученный только на кадрах роутера, отличил кадры двух плат "
+            "ESP32. Различие сохранилось после снятия сдвига частоты и выравнивания "
+            "уровня — оно не сводится к этим двум признакам.",
+            "Дальше — записи со сменой положений: так можно отделить вклад платы "
+            "от вклада места.",
         ],
         "image": "fig_slide8.png",
         "caption": "Реальные записи: амплитуды кадров, распределение мощности "
@@ -301,7 +300,7 @@ def set_title(slide, text, size=30):
 def add_table(slide, rows, top, size=15, total_w=None, left=None):
     n_rows, n_cols = len(rows), len(rows[0])
     total_w = total_w or Cm(29.4)
-    height = Cm(0.9) * n_rows
+    height = Cm(1.0) * n_rows
     if left is None:
         left = (SLIDE_W - total_w) / 2
     shape = slide.shapes.add_table(n_rows, n_cols, Emu(int(left)),
@@ -312,7 +311,7 @@ def add_table(slide, rows, top, size=15, total_w=None, left=None):
     for i, w in enumerate(widths):
         table.columns[i].width = Emu(int(w))
     for r, row in enumerate(rows):
-        table.rows[r].height = Cm(0.9)
+        table.rows[r].height = Cm(1.0)
         for c, value in enumerate(row):
             cell = table.cell(r, c)
             cell.text = value
@@ -332,14 +331,11 @@ def add_table(slide, rows, top, size=15, total_w=None, left=None):
             cell = table.cell(r, c)
             cell.fill.solid()
             cell.fill.fore_color.rgb = RGBColor.from_string(fill)
-    # строка заголовка — синий шаблона с белым текстом
+    # строка заголовка — светлая, текст чёрный, как и весь остальной текст
     for c in range(n_cols):
         cell = table.cell(0, c)
         cell.fill.solid()
-        cell.fill.fore_color.rgb = ACCENT
-        for para in cell.text_frame.paragraphs:
-            for run in para.runs:
-                run.font.color.rgb = RGBColor(0xFF, 0xFF, 0xFF)
+        cell.fill.fore_color.rgb = RGBColor(0xC9, 0xDC, 0xEF)
     return height
 
 
@@ -382,23 +378,28 @@ def main():
         has_img = bool(img_path and img_path.exists())
 
         if "table" in data:
-            # таблица слева, ROC-кривые справа: числа и кривые видны вместе
-            if data.get("table_title"):
-                add_text(slide, MARGIN, top, Cm(18.4), Cm(0.75),
-                         [data["table_title"]], 13, color=GREY)
-                tbl_top = top + Cm(0.75)
-            else:
-                tbl_top = top
-            tbl_w = Cm(18.4)
-            add_table(slide, data["table"], tbl_top, size=13,
-                      total_w=tbl_w, left=MARGIN)
-            left = MARGIN + tbl_w + Cm(0.45)
-            pic_w = SLIDE_W - left - MARGIN
-            max_h = SLIDE_H - top - Cm(1.5)
-            pic, w, h = add_picture_fit(slide, FIGDIR / data["roc"], top, pic_w,
-                                        max_h, left=left)
-            add_caption(slide, left + pic_w / 2, top + h + Cm(0.06), pic_w,
-                        data["roc_caption"])
+            # таблица справа вверху, рядом с заголовком; ниже — гистограмма AUC и ROC
+            tbl_w = Cm(18.6)
+            tbl_left = SLIDE_W - MARGIN - tbl_w
+            add_table(slide, data["table"], Cm(3.05), size=13,
+                      total_w=tbl_w, left=tbl_left)
+            img_top = Cm(7.2)
+            max_h = SLIDE_H - img_top - Cm(1.15)
+            gap = Cm(0.7)
+            with Image.open(img_path) as im:
+                r1 = im.size[0] / im.size[1]
+            with Image.open(FIGDIR / data["roc"]) as im:
+                r2 = im.size[0] / im.size[1]
+            h = min(max_h, int((TEXT_W - gap) / (r1 + r2)))
+            w1, w2 = int(h * r1), int(h * r2)
+            left = MARGIN
+            add_picture_fit(slide, img_path, img_top, w1, h, left=left)
+            add_picture_fit(slide, FIGDIR / data["roc"], img_top, w2, h,
+                            left=left + w1 + gap)
+            add_caption(slide, left + w1 / 2, img_top + h + Cm(0.05), w1,
+                        data["caption"])
+            add_caption(slide, left + w1 + gap + w2 / 2, img_top + h + Cm(0.05),
+                        w2, data["roc_caption"])
 
         elif "text" in data:
             # заключение: текст слева, рисунок справа
@@ -427,23 +428,28 @@ def main():
                                 data["caption"])
 
         elif data.get("photo"):
-            # пункты слева, схема и фотография справа (слайд 5)
-            text_w = Cm(10.2)
-            add_text(slide, MARGIN, top, text_w, Cm(12.5), data["bullets"], 16,
-                     spacing=12)
-            left = MARGIN + text_w + Cm(0.45)
-            area_w = SLIDE_W - left - MARGIN
-            gap = Cm(0.45)
-            col_w = int((area_w - gap) / 2)
-            max_h = SLIDE_H - top - Cm(1.55)
-            pic, w1, h1 = add_picture_fit(slide, img_path, top, col_w, max_h,
-                                          left=left)
-            pic2, w2, h2 = add_picture_fit(slide, FIGDIR / data["photo"], top,
-                                           col_w, max_h, left=left + col_w + gap)
-            add_caption(slide, left + col_w / 2, top + h1 + Cm(0.06), col_w,
+            # текст над картинками, схема и горизонтальная фотография — рядом
+            add_text(slide, MARGIN, top, TEXT_W, Cm(2.7), data["bullets"], 14,
+                     spacing=5)
+            img_top = top + Cm(2.8)
+            max_h = SLIDE_H - img_top - Cm(1.25)
+            gap = Cm(0.8)
+            # сначала схема, потом фото; обе одинаковой высоты, по центру
+            with Image.open(img_path) as im:
+                r1 = im.size[0] / im.size[1]
+            with Image.open(FIGDIR / data["photo"]) as im:
+                r2 = im.size[0] / im.size[1]
+            h = min(max_h, int((TEXT_W - gap) / (r1 + r2)))
+            w1, w2 = int(h * r1), int(h * r2)
+            total = w1 + w2 + gap
+            left = int((SLIDE_W - total) / 2)
+            add_picture_fit(slide, img_path, img_top, w1, h, left=left)
+            add_picture_fit(slide, FIGDIR / data["photo"], img_top, w2, h,
+                            left=left + w1 + gap)
+            add_caption(slide, left + w1 / 2, img_top + h + Cm(0.05), w1,
                         data["caption"])
-            add_caption(slide, left + col_w + gap + col_w / 2, top + h2 + Cm(0.06),
-                        col_w, data["photo_caption"])
+            add_caption(slide, left + w1 + gap + w2 / 2, img_top + h + Cm(0.05),
+                        w2, data["photo_caption"])
 
         elif has_img:
             # пункты слева, рисунок справа
