@@ -34,6 +34,11 @@ FONT = "Calibri"
 BLACK = RGBColor(0x11, 0x11, 0x11)
 ACCENT = RGBColor(0x00, 0x70, 0xC0)      # синий шаблона и весенних слайдов
 GREY = RGBColor(0x5A, 0x5A, 0x5A)
+METHOD_LIGHT = {            # те же цвета, что в make_talk_figures.py
+    "PARADIS": "dbe5ee",
+    "Deep SVDD": "d3e3f3",
+    "Автоэнкодер": "fae3c8",
+}
 
 SLIDE_W = Cm(33.867)
 SLIDE_H = Cm(19.05)
@@ -54,14 +59,15 @@ SLIDES = [
         "title": "Почему в офисе нет Wi-Fi",
         "bullets": [
             "Служба информационной безопасности запрещает Wi-Fi: боятся атаки, "
-            "хотя злоумышленнику даже не нужен доступ в офис",
-            "Атака деаутентификации: злоумышленник от имени роутера приказывает "
-            "клиентам отключиться; стандарт не проверяет, кто прислал этот приказ",
+            "для которой злоумышленнику даже не нужен доступ в офис",
+            "Атака деаутентификации: злоумышленник от имени роутера даёт клиентам "
+            "команду отключиться; стандарт не требует проверять отправителя "
+            "такого кадра",
             "Достаточно ESP32 — платы размером с кредитную карту, менее 500 руб.",
         ],
         "image": "fig_slide2.png",
-        "caption": "Атака деаутентификации: поддельный кадр от имени роутера "
-                   "разрывает соединение клиента",
+        "caption": "Атака деаутентификации: поддельный кадр разрывает "
+                   "соединение клиента",
         "speech": ["u2-1"],
     },
     {
@@ -103,8 +109,10 @@ SLIDES = [
             "проверка",
         ],
         "image": "fig_slide5.png",
-        "caption": "Стенд: роутер и ESP32 в эфире, приёмник HackRF One, "
+        "caption": "Схема: роутер и ESP32 в эфире, приёмник HackRF One, "
                    "запись на компьютер",
+        "photo": "photo_stend.jpg",
+        "photo_caption": "Фотография стенда: роутер ZyXEL и приёмник HackRF One",
         "speech": ["u3-2"],
     },
     {
@@ -123,16 +131,17 @@ SLIDES = [
     {
         "num": 7,
         "title": "Что получилось",
+        "table_title": "AUC, запись dev. board",
         "table": [
-            ["Метод", "dev. board: исходный", "CFO снят", "SNR выровнен",
-             "оба контроля"],
+            ["Метод", "исходный", "CFO снят", "SNR выровнен", "оба контроля"],
             ["PARADIS", "0,999", "0,597", "0,999", "0,577"],
             ["Deep SVDD", "1,000", "0,940", "1,000", "0,902"],
             ["Автоэнкодер", "0,820", "0,822", "0,728", "0,719"],
         ],
         "image": "fig_slide7.png",
-        "caption": "AUC в записи dev. board с обоими контролями: "
-                   "чем выше, тем лучше разделение",
+        "roc": "fig_roc.png",
+        "roc_caption": "ROC-кривые записи dev. board с обоими контролями: "
+                       "чем ближе кривая к левому верхнему углу, тем лучше",
         "speech": ["u3-5"],
     },
     {
@@ -140,12 +149,11 @@ SLIDES = [
         "title": "Заключение",
         "text": [
             "Радиочастотный отпечаток между роутером и ESP32 существует и различим "
-            "нейросетью. Детектор обучился только на кадрах легитимного роутера — "
-            "сигналы атакующих для обучения не понадобились. Система собрана "
-            "на бюджетном оборудовании и работает пассивно, не требуя изменений "
-            "в роутере и клиентских устройствах.",
-            "Следующий шаг — записи со сменой положений: сейчас у каждой платы "
-            "одна запись в одном положении, поэтому вклад самой платы пока "
+            "нейросетью. Детектор обучился только на кадрах легитимного роутера, "
+            "и это был главный вопрос работы. Результат согласуется с литературой: "
+            "у Brik устройства лучше всего различаются по ошибке частоты "
+            "передатчика, и у нас PARADIS теряет больше всех после снятия CFO.",
+            "Следующий шаг — записи со сменой положений: сейчас вклад самой платы "
             "не отделить от вклада её положения.",
         ],
         "image": "fig_slide8.png",
@@ -252,7 +260,7 @@ def add_caption(slide, center_x, top, max_w, text):
     left = center_x - width / 2
     left = max(MARGIN, min(left, SLIDE_W - MARGIN - width))
     add_text(slide, left, top, width, Cm(1.0), [text], 13,
-             align=PP_ALIGN.CENTER, color=GREY)
+             align=PP_ALIGN.CENTER, color=BLACK)
 
 
 def add_picture_fit(slide, path, top, max_w, max_h, left=None):
@@ -290,14 +298,17 @@ def set_title(slide, text, size=30):
     return title.top + title.height
 
 
-def add_table(slide, rows, top, size=15):
+def add_table(slide, rows, top, size=15, total_w=None, left=None):
     n_rows, n_cols = len(rows), len(rows[0])
-    total_w = Cm(29.4)
+    total_w = total_w or Cm(29.4)
     height = Cm(0.9) * n_rows
-    shape = slide.shapes.add_table(n_rows, n_cols, Emu(int((SLIDE_W - total_w) / 2)),
-                                   Emu(int(top)), total_w, height)
+    if left is None:
+        left = (SLIDE_W - total_w) / 2
+    shape = slide.shapes.add_table(n_rows, n_cols, Emu(int(left)),
+                                   Emu(int(top)), Emu(int(total_w)), Emu(int(height)))
     table = shape.table
-    widths = [Cm(4.6)] + [int((total_w - Cm(4.6)) / (n_cols - 1))] * (n_cols - 1)
+    first = int(total_w * 0.28)
+    widths = [first] + [int((total_w - first) / (n_cols - 1))] * (n_cols - 1)
     for i, w in enumerate(widths):
         table.columns[i].width = Emu(int(w))
     for r, row in enumerate(rows):
@@ -312,6 +323,23 @@ def add_table(slide, rows, top, size=15):
                 para.alignment = PP_ALIGN.LEFT if c == 0 else PP_ALIGN.CENTER
                 for run in para.runs:
                     style_run(run, size, bold=(r == 0))
+    # строки методов — своим цветом, как столбцы диаграммы и кривые на ROC
+    for r, row in enumerate(rows[1:], start=1):
+        fill = METHOD_LIGHT.get(row[0])
+        if not fill:
+            continue
+        for c in range(n_cols):
+            cell = table.cell(r, c)
+            cell.fill.solid()
+            cell.fill.fore_color.rgb = RGBColor.from_string(fill)
+    # строка заголовка — синий шаблона с белым текстом
+    for c in range(n_cols):
+        cell = table.cell(0, c)
+        cell.fill.solid()
+        cell.fill.fore_color.rgb = ACCENT
+        for para in cell.text_frame.paragraphs:
+            for run in para.runs:
+                run.font.color.rgb = RGBColor(0xFF, 0xFF, 0xFF)
     return height
 
 
@@ -334,9 +362,10 @@ def main():
     for data in SLIDES:
         if data["num"] == 1:
             slide = prs.slides.add_slide(title_layout)
+            # у шаблона на титуле два поля-заглушки («Тема презентации», «Автор»);
+            # оба заменяются собственными рамками, иначе остаётся «Click to add text»
             for ph in list(slide.placeholders):
-                if ph.placeholder_format.idx == 0:
-                    ph._element.getparent().remove(ph._element)
+                ph._element.getparent().remove(ph._element)
             size = fit_font(data["title"], 22.2, start=38, minimum=26, max_lines=3)
             add_text(slide, Cm(8.1), Cm(4.7), Cm(22.4), Cm(4.8), [data["title"]],
                      size, bold=True, color=ACCENT, line_spacing=0.95)
@@ -353,14 +382,23 @@ def main():
         has_img = bool(img_path and img_path.exists())
 
         if "table" in data:
-            tbl_h = add_table(slide, data["table"], top)
-            if has_img:
-                img_top = top + tbl_h + Cm(0.4)
-                max_h = SLIDE_H - img_top - caption_h - Cm(0.7)
-                pic, w, h = add_picture_fit(slide, img_path, img_top, Cm(22.0), max_h)
-                if data.get("caption"):
-                    add_caption(slide, SLIDE_W / 2, img_top + h + Cm(0.08), w,
-                                data["caption"])
+            # таблица слева, ROC-кривые справа: числа и кривые видны вместе
+            if data.get("table_title"):
+                add_text(slide, MARGIN, top, Cm(18.4), Cm(0.75),
+                         [data["table_title"]], 13, color=GREY)
+                tbl_top = top + Cm(0.75)
+            else:
+                tbl_top = top
+            tbl_w = Cm(18.4)
+            add_table(slide, data["table"], tbl_top, size=13,
+                      total_w=tbl_w, left=MARGIN)
+            left = MARGIN + tbl_w + Cm(0.45)
+            pic_w = SLIDE_W - left - MARGIN
+            max_h = SLIDE_H - top - Cm(1.5)
+            pic, w, h = add_picture_fit(slide, FIGDIR / data["roc"], top, pic_w,
+                                        max_h, left=left)
+            add_caption(slide, left + pic_w / 2, top + h + Cm(0.06), pic_w,
+                        data["roc_caption"])
 
         elif "text" in data:
             # заключение: текст слева, рисунок справа
@@ -388,6 +426,25 @@ def main():
                     add_caption(slide, SLIDE_W / 2, img_top + h + Cm(0.08), w,
                                 data["caption"])
 
+        elif data.get("photo"):
+            # пункты слева, схема и фотография справа (слайд 5)
+            text_w = Cm(10.2)
+            add_text(slide, MARGIN, top, text_w, Cm(12.5), data["bullets"], 16,
+                     spacing=12)
+            left = MARGIN + text_w + Cm(0.45)
+            area_w = SLIDE_W - left - MARGIN
+            gap = Cm(0.45)
+            col_w = int((area_w - gap) / 2)
+            max_h = SLIDE_H - top - Cm(1.55)
+            pic, w1, h1 = add_picture_fit(slide, img_path, top, col_w, max_h,
+                                          left=left)
+            pic2, w2, h2 = add_picture_fit(slide, FIGDIR / data["photo"], top,
+                                           col_w, max_h, left=left + col_w + gap)
+            add_caption(slide, left + col_w / 2, top + h1 + Cm(0.06), col_w,
+                        data["caption"])
+            add_caption(slide, left + col_w + gap + col_w / 2, top + h2 + Cm(0.06),
+                        col_w, data["photo_caption"])
+
         elif has_img:
             # пункты слева, рисунок справа
             text_w = Cm(11.8)
@@ -399,9 +456,8 @@ def main():
             max_h = SLIDE_H - top - caption_h - Cm(0.6)
             pic, w, h = add_picture_fit(slide, img_path, top, pic_w, max_h, left=left)
             if data.get("caption"):
-                add_text(slide, left, top + h + Cm(0.08), pic_w, Cm(0.9),
-                         [data["caption"]], 12,
-                         align=PP_ALIGN.CENTER, color=GREY)
+                add_caption(slide, left + pic_w / 2, top + h + Cm(0.08),
+                            pic_w, data["caption"])
 
         slide.notes_slide.notes_text_frame.text = speech.get(data["num"], "")
 

@@ -38,6 +38,17 @@ plt.rcParams.update({"font.family": "Carlito", "font.size": 13})
 BLACK = "#111111"
 GREY = "#5a5a5a"
 BLUE = "#1f6fb4"
+# цвета методов: одинаковые в таблице, столбцах и ROC-кривых
+METHOD_COLORS = {
+    "PARADIS": "#6f93b5",
+    "Deep SVDD": "#1f6fb4",
+    "Автоэнкодер": "#e08a1e",
+}
+METHOD_LIGHT = {
+    "PARADIS": "#dbe5ee",
+    "Deep SVDD": "#d3e3f3",
+    "Автоэнкодер": "#fae3c8",
+}
 
 
 def canvas(w_in, h_in):
@@ -99,8 +110,8 @@ def fig_slide2():
 
     # поддельный кадр: от ESP32 к клиенту, ниже ноутбука
     arrow(ax, (ex0, 21), (lx1 + 1.5, 21))
-    ax.text(57, 14.5, "поддельный кадр «отключись»", fontsize=13.5, ha="center", va="center")
-    ax.text(57, 8.5, "от имени роутера", fontsize=12, color=GREY, ha="center", va="center")
+    ax.text(57, 14.5, "поддельный кадр деаутентификации", fontsize=13.5,
+            ha="center", va="center")
     save(fig, "fig_slide2.png")
 
 
@@ -123,9 +134,7 @@ def fig_slide3():
     # IDS справа
     ax.add_patch(FancyBboxPatch((68, 33), 27, 34, boxstyle="round,pad=0.5",
                                 facecolor="white", edgecolor=BLACK, linewidth=1.7, zorder=3))
-    ax.text(81.5, 56.5, "IDS", ha="center", va="center", fontsize=22, color=BLACK, zorder=4)
-    ax.text(81.5, 45, "проверяет MAC", ha="center", va="center", fontsize=13,
-            color=GREY, zorder=4)
+    ax.text(81.5, 50, "IDS", ha="center", va="center", fontsize=24, color=BLACK, zorder=4)
 
     arrow(ax, (rx1, 66), (68, 60))
     arrow(ax, (ex1, 31), (68, 39))
@@ -191,7 +200,8 @@ def fig_slide7():
     fig.subplots_adjust(left=0.085, right=0.985, top=0.90, bottom=0.19)
     names = ["признаки\nкадра", "нейросеть-\nдетектор", "авто-\nэнкодер"]
     vals = [0.577, 0.902, 0.719]
-    colors = ["#a9bfd2", BLUE, "#a9bfd2"]
+    colors = [METHOD_COLORS["PARADIS"], METHOD_COLORS["Deep SVDD"],
+              METHOD_COLORS["Автоэнкодер"]]
     bars = ax.bar(names, vals, width=0.58, color=colors, edgecolor=BLACK, linewidth=0.8)
     for b, v in zip(bars, vals):
         ax.text(b.get_x() + b.get_width() / 2, v + 0.02,
@@ -224,9 +234,68 @@ def fig_slide8():
     save(fig, "fig_slide8.png")
 
 
+def fig_roc():
+    """ROC-кривые записи dev. board с обоими контролями по реальным оценкам.
+
+    Оценки — Рабочая папка/verification/out/roc_v4_T2_s1c1.npz, первое из 10 обучений
+    (тот же файл, по которому построен рисунок 1 статьи). AUC подписан на графике.
+    """
+    data = np.load(VAULT / "verification/out/roc_v4_T2_s1c1.npz", allow_pickle=True)
+    y = data["label"].astype(int)
+    series = [("Признаки кадра", "R_A", "-", METHOD_COLORS["PARADIS"]),
+              ("Нейросеть-детектор", "R_B", "-", METHOD_COLORS["Deep SVDD"]),
+              ("Автоэнкодер", "R_C", "-", METHOD_COLORS["Автоэнкодер"])]
+
+    def curve(y, s):
+        order = np.argsort(-s, kind="mergesort")
+        y = y[order]
+        tp = np.cumsum(y)
+        fp = np.cumsum(1 - y)
+        tpr = np.concatenate([[0], tp / tp[-1]])
+        fpr = np.concatenate([[0], fp / fp[-1]])
+        return fpr, tpr
+
+    def auc(y, s):
+        order = np.argsort(s, kind="mergesort")
+        s, y = s[order], y[order]
+        ranks = np.empty(len(s), float)
+        i = 0
+        while i < len(s):
+            j = i
+            while j + 1 < len(s) and s[j + 1] == s[i]:
+                j += 1
+            ranks[i:j + 1] = (i + j) / 2 + 1
+            i = j + 1
+        n1, n0 = y.sum(), (1 - y).sum()
+        return (ranks[y == 1].sum() - n1 * (n1 + 1) / 2) / (n1 * n0)
+
+    fig, ax = plt.subplots(figsize=(5.4, 4.6))
+    fig.subplots_adjust(left=0.15, right=0.97, top=0.95, bottom=0.15)
+    ax.plot([0, 1], [0, 1], color="#999999", linewidth=1.0, linestyle=(0, (4, 3)),
+            label="угадывание (0,5)")
+    for name, key, ls, color in series:
+        sc = data[key].astype(float)
+        fpr, tpr = curve(y, sc)
+        a = auc(y, sc)
+        ax.plot(fpr, tpr, linestyle=ls, color=color, linewidth=2.0,
+                label=f"{name} ({a:.3f})".replace(".", ","))
+    ax.set_xlim(-0.01, 1.01)
+    ax.set_ylim(-0.01, 1.01)
+    ax.set_xlabel("доля ложных тревог", fontsize=12)
+    ax.set_ylabel("доля обнаружений", fontsize=12)
+    ax.tick_params(labelsize=11)
+    for side in ("top", "right"):
+        ax.spines[side].set_visible(False)
+    ax.grid(linestyle=":", linewidth=0.6, color="#cccccc")
+    ax.set_axisbelow(True)
+    ax.legend(fontsize=10.5, loc="lower right", frameon=False)
+    save(fig, "fig_roc.png")
+
+
 def main():
     prepare_panels()
-    for fn in (fig_slide2, fig_slide3, fig_slide4, fig_slide5, fig_slide7, fig_slide8):
+    for fn in (fig_slide2, fig_slide3, fig_slide4, fig_slide5, fig_slide7,
+              fig_roc, fig_slide8):
         fn()
 
 
