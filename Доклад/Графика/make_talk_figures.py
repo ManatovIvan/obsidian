@@ -40,12 +40,12 @@ GREY = "#111111"   # текст и линии — чёрные
 BLUE = "#1f6fb4"
 # цвета методов: одинаковые в таблице, столбцах и ROC-кривых
 METHOD_COLORS = {
-    "PARADIS": "#6f93b5",
+    "PARADIS": "#2f8f4e",       # зелёный: не путается с синим детектора
     "Deep SVDD": "#1f6fb4",
     "Автоэнкодер": "#e08a1e",
 }
 METHOD_LIGHT = {
-    "PARADIS": "#dbe5ee",
+    "PARADIS": "#d9ecdd",
     "Deep SVDD": "#d3e3f3",
     "Автоэнкодер": "#fae3c8",
 }

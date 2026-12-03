@@ -35,7 +35,7 @@ BLACK = RGBColor(0x11, 0x11, 0x11)
 ACCENT = RGBColor(0x00, 0x70, 0xC0)      # синий шаблона и весенних слайдов
 GREY = RGBColor(0x5A, 0x5A, 0x5A)
 METHOD_LIGHT = {            # те же цвета, что в make_talk_figures.py
-    "Признаки кадра": "dbe5ee",
+    "Признаки кадра": "d9ecdd",
     "Нейросеть-детектор": "d3e3f3",
     "Автоэнкодер": "fae3c8",
 }
