@@ -1223,5 +1223,30 @@
   "annotation": "KRKDDFNP",
   "attachment": "WBGSQ3VG",
   "comment": ""
+ },
+ "3XP2B9AK|1|when the devices under test are not power cycled": {
+  "annotation": "G7ESFC4Z",
+  "attachment": "3G6I7BB5",
+  "comment": ""
+ },
+ "3XP2B9AK|1|through pre-processing of the I-Q samples": {
+  "annotation": "8HRR5DSU",
+  "attachment": "3G6I7BB5",
+  "comment": ""
+ },
+ "URGQDEWP|1|the combination of fingerprints from multiple receivers boosts re-identification performance": {
+  "annotation": "VHZBWIJZ",
+  "attachment": "UAIN5H3V",
+  "comment": ""
+ },
+ "KZJ6DB5Q|1|the presence of micro-CSI can primarily be attributed to imperfections in the RF circuitry": {
+  "annotation": "3BSEQRUV",
+  "attachment": "4BWIJ658",
+  "comment": ""
+ },
+ "KZJ6DB5Q|1|for open-set authentication": {
+  "annotation": "7DDIWXC5",
+  "attachment": "4BWIJ658",
+  "comment": ""
  }
 }

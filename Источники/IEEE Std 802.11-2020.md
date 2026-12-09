@@ -2,6 +2,8 @@
 
 Источник Zotero: [JHCW99MH](zotero://select/library/items/JHCW99MH). Цитаты — выделения в PDF. Сгенерировано — не править вручную.
 
+Ссылаются на источник целиком: [[Введение (черновик)#Введение|Введение (черновик) › Введение]]
+
 «1) the station (STA) is not transmitting a frame, and 2) the station (STA) is not receiving a frame» — с. 159 [↗ PDF](zotero://open-pdf/library/items/VI9FAQRH?page=159&annotation=ZTF6HT9V)
 Используется в коде: [[Код dataset_build.py#^c-9a363b|dataset_build.py:81]]; в заметках: [[Предрегистрация#2. Обязательные проверки до моделей|Предрегистрация › 2. Обязательные проверки до моделей]] ^ieee-159-ztf6ht9v
 
