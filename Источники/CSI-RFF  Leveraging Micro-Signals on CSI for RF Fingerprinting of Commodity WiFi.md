@@ -9,13 +9,13 @@
 в заметках: [[Введение (черновик)#Введение|Введение (черновик) › Введение]] ^kzj6db5q-1-htvfhe5m
 
 «for open-set authentication» — с. 1 [↗ PDF](zotero://open-pdf/library/items/4BWIJ658?page=1&annotation=7DDIWXC5)
-Пока не используется ^kzj6db5q-1-7ddiwxc5
+в заметках: [[Введение (черновик)#Введение|Введение (черновик) › Введение]] ^kzj6db5q-1-7ddiwxc5
 
 «the extracted micro-CSI displays unique characteristics specific to each WiFi device and remains invariant over time» — с. 1 [↗ PDF](zotero://open-pdf/library/items/4BWIJ658?page=1&annotation=IFT6BJHF)
 Пока не используется ^kzj6db5q-1-ift6bjhf
 
 «the presence of micro-CSI can primarily be attributed to imperfections in the RF circuitry» — с. 1 [↗ PDF](zotero://open-pdf/library/items/4BWIJ658?page=1&annotation=3BSEQRUV)
-Пока не используется ^kzj6db5q-1-3bseqruv
+в заметках: [[Введение (черновик)#Введение|Введение (черновик) › Введение]] ^kzj6db5q-1-3bseqruv
 
 «wireless chipsets do not report physical-layer samples to higher layers for authentication purposes» — с. 1 [↗ PDF](zotero://open-pdf/library/items/4BWIJ658?page=1&annotation=78JJSH78)
 в заметках: [[Введение (черновик)#Введение|Введение (черновик) › Введение]] ^kzj6db5q-1-78jjsh78

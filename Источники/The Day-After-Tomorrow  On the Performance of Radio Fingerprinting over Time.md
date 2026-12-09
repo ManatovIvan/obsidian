@@ -15,7 +15,7 @@
 в заметках: [[Введение (черновик)#Введение|Введение (черновик) › Введение]] ^3xp2b9ak-1-4rmet2et
 
 «through pre-processing of the I-Q samples» — с. 1 [↗ PDF](zotero://open-pdf/library/items/3G6I7BB5?page=1&annotation=8HRR5DSU)
-Пока не используется ^3xp2b9ak-1-8hrr5dsu
+в заметках: [[Введение (черновик)#Введение|Введение (черновик) › Введение]] ^3xp2b9ak-1-8hrr5dsu
 
 «when the devices under test are not power cycled» — с. 1 [↗ PDF](zotero://open-pdf/library/items/3G6I7BB5?page=1&annotation=G7ESFC4Z)
-Пока не используется ^3xp2b9ak-1-g7esfc4z
+в заметках: [[Введение (черновик)#Введение|Введение (черновик) › Введение]] ^3xp2b9ak-1-g7esfc4z

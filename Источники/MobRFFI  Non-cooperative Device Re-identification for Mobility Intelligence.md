@@ -6,4 +6,4 @@
 в заметках: [[Введение (черновик)#Введение|Введение (черновик) › Введение]] ^urgqdewp-1-p4n69jsk
 
 «the combination of fingerprints from multiple receivers boosts re-identification performance» — с. 1 [↗ PDF](zotero://open-pdf/library/items/UAIN5H3V?page=1&annotation=VHZBWIJZ)
-Пока не используется ^urgqdewp-1-vhzbwijz
+в заметках: [[Введение (черновик)#Введение|Введение (черновик) › Введение]] ^urgqdewp-1-vhzbwijz

@@ -29,6 +29,10 @@ COMB = re.compile(
 )
 KEY_IN_NOTE = re.compile(r"(?:items/|\[)([A-Z0-9]{8})")
 
+# в конечной компиляции список источников — только научные публикации и стандарты;
+# показания автора, планы и служебные документы остаются связями в Obsidian
+ALLOWED = {"journalArticle", "conferencePaper", "preprint", "book", "standard", "report"}
+
 
 def initials(first: str) -> str:
     return "".join(p[0] + "." for p in first.replace("-", " ").split() if p)
@@ -173,16 +177,24 @@ def main(src: Path, out: Path, vault: Path) -> None:
         return numbers[label]
 
     def sub(text: str) -> str:
+        def cite(label: str, key: str | None) -> str:
+            if not key or key not in items or items[key].get("itemType") not in ALLOWED:
+                return ""
+            return f"[{number_for(label, key)}]"
+
         def repl(m):
             if m.group(1):          # wiki-ссылка
                 note = m.group(1).strip()
-                return f"[{number_for(note, key_for_note(note, vault, items))}]"
+                return cite(note, key_for_note(note, vault, items))
             key = m.group(4).rsplit("/", 1)[-1]   # прямая ссылка Zotero
             d = items.get(key, {})
             label = d.get("shortTitle") or d.get("title") or m.group(3)
-            return f"[{number_for(label, key)}]"
+            return cite(label, key)
 
-        return COMB.sub(repl, text)
+        text = COMB.sub(repl, text)
+        text = re.sub(r"\s+([,.;:])", r"\1", text)
+        text = re.sub(r"\.{2,}", ".", text)
+        return re.sub(r"[ \t]{2,}", " ", text)
 
     doc = Document()
     sec = doc.sections[0]
@@ -233,6 +245,15 @@ def main(src: Path, out: Path, vault: Path) -> None:
         p = doc.add_paragraph()
         p.alignment = AL.JUSTIFY
         text = sub(text)
+        # в docx один номер на источник в абзаце: точные постраничные ссылки остаются в Obsidian
+        for n in set(re.findall(r"\[(\d+)\]", text)):
+            token = f"[{n}]"
+            pos = [m.start() for m in re.finditer(re.escape(token), text)]
+            for at in reversed(pos[1:]):
+                text = text[:at] + text[at + len(token):]
+        text = re.sub(r"\s+([,.;:])", r"\1", text)
+        text = re.sub(r"\.{2,}", ".", text)
+        text = re.sub(r"[ \t]{2,}", " ", text)
         for part in re.split(r"(\*\*[^*]+\*\*)", text):
             if not part:
                 continue
@@ -261,12 +282,6 @@ def main(src: Path, out: Path, vault: Path) -> None:
         h.paragraph_format.space_after = Pt(12)
         r = h.add_run("СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ")
         r.bold = True
-        note = doc.add_paragraph()
-        note.alignment = AL.JUSTIFY
-        nr = note.add_run("Нумерация рабочая, по порядку первого упоминания; при сборке "
-                          "рукописи список пересобирается по ГОСТ Р 7.0.100–2018.")
-        nr.italic = True
-        nr.font.size = Pt(12)
         for i, (label, key) in enumerate(order, 1):
             p = doc.add_paragraph()
             p.alignment = AL.JUSTIFY
