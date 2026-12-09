@@ -1,10 +1,8 @@
 # Код talk_figures.py
 
-Оригинал и история изменений — [запись в Zotero](zotero://select/library/items/94R89FNM).
-
 Сгенерировано obsidian_export.py — не править вручную.
 
-Модуль в целом: [[Показание C2BMD93T|↗ Показание C2BMD93T]] · [[Показание E457KSPC|↗ Показание E457KSPC]] · [↗ II Международная научно-практическая кон](zotero://select/library/items/PRQFS4J2) · [↗ Показание автора: правка презентации по…](zotero://select/library/items/ZUIV6QMQ) · [↗ Показание автора: правка презентации по…](zotero://select/library/items/F2ZIRCP8)
+Модуль в целом: [[Показание C2BMD93T|↗ Показание C2BMD93T]] · [[Показание E457KSPC|↗ Показание E457KSPC]] · [↗ II Международная научно-практическая кон](zotero://select/library/items/PRQFS4J2) · [[Показание ZUIV6QMQ|↗ Показание ZUIV6QMQ]] · [[Показание F2ZIRCP8|↗ Показание F2ZIRCP8]]
 
 ```python
 """Рисунки доклада ЦУОС 2026.
@@ -36,19 +34,14 @@ PHOTO_SRC = Path("/Users/igr/.minimax/v2/assets/2026/11/11/16-25-45-688-asset_20
 
 ```python
 AUC_T2 = {"PARADIS": 0.5768, "Deep SVDD": 0.9017, "Автоэнкодер": 0.7193}
-```
-↳ [[Вывод W9ZVQNQF|↗ Вывод W9ZVQNQF]] · [[An introduction to ROC analysis#^343efdiu-8-em2j99s8|Fawcett 2006, с. 8]]
-^c-e9d81f
-
-```python
 # Числа из того же вывода: в записи CYD все методы разделили полностью.
 ```
+↳ [[Вывод W9ZVQNQF|↗ Вывод W9ZVQNQF]] · [[An introduction to ROC analysis#^343efdiu-8-em2j99s8|↗ Fawcett 2006, с. 8]] ^c-e9d81f
 
 ```python
 AUC_T1 = 1.0000
 ```
-↳ [[Вывод W9ZVQNQF|↗ Вывод W9ZVQNQF]] · [[An introduction to ROC analysis#^343efdiu-8-em2j99s8|Fawcett 2006, с. 8]]
-^c-c97749
+↳ [[Вывод W9ZVQNQF|↗ Вывод W9ZVQNQF]] · [[An introduction to ROC analysis#^343efdiu-8-em2j99s8|↗ Fawcett 2006, с. 8]] ^c-c97749
 
 ```python
 
@@ -94,8 +87,7 @@ def _save(fig, name):
 ```python
 def fig_stend():
 ```
-↳ [↗ Показание автора: производитель роутера…](zotero://select/library/items/ZI5AI2GT) · [↗ Показание автора: команда записи сессий…](zotero://select/library/items/AFRD8SPW) · [↗ Показание автора: роутер и приёмник неп…](zotero://select/library/items/P5JES2UM) · [↗ Показание автора: атакующие в E1 и E3 —…](zotero://select/library/items/ZQSDDIQV) · [↗ Фотография стенда: роутер ZyXEL и приём…](zotero://select/library/items/7KF833DD)
-^c-232935
+↳ [[Показание ZI5AI2GT|↗ Показание ZI5AI2GT]] · [[Показание AFRD8SPW|↗ Показание AFRD8SPW]] · [[Показание P5JES2UM|↗ Показание P5JES2UM]] · [[Показание ZQSDDIQV|↗ Показание ZQSDDIQV]] · [↗ Фотография стенда  роутер ZyXEL и приёмн](zotero://select/library/items/7KF833DD) · ↩ упоминается: [[План презентации#План презентации (ЦУОС 2026)|План презентации › План презентации (ЦУОС 2026)]] ^c-232935
 
 ```python
     """Схема стенда: три передатчика, приёмник SDR, компьютер с детектором."""
@@ -118,8 +110,7 @@ def fig_stend():
 ```python
 def fig_methods():
 ```
-↳ [[Deep One-Class Classification#^p5cb3pif-4-fi3batzx|Ruff 2018, с. 4]] · [[Physical Layer-Based Device Fingerprinting for Wireless Security  From Theory to Practice#^4wi4s249-6-2zdp597x|Zhang 2025, с. 6]]
-^c-03a3bc
+↳ [[Wireless device identification with radiometric signatures#^uxhxnmqg-6-r2xbx5zp|↗ Brik 2008, с. 6]] · [[Deep One-Class Classification#^p5cb3pif-4-fi3batzx|↗ Ruff 2018, с. 4]] · [[Physical Layer-Based Device Fingerprinting for Wireless Security  From Theory to Practice#^4wi4s249-6-2zdp597x|↗ Zhang 2025, с. 6]] · ↩ упоминается: [[План презентации#План презентации (ЦУОС 2026)|План презентации › План презентации (ЦУОС 2026)]] ^c-03a3bc
 
 ```python
     """Принцип трёх одноклассовых методов: кадр → представление → оценка аномальности."""
@@ -155,8 +146,7 @@ def fig_methods():
 ```python
 def fig_results():
 ```
-↳ [[Вывод W9ZVQNQF|↗ Вывод W9ZVQNQF]] · [[An introduction to ROC analysis#^343efdiu-8-em2j99s8|Fawcett 2006, с. 8]]
-^c-ecdcc0
+↳ [[Вывод W9ZVQNQF|↗ Вывод W9ZVQNQF]] · [[An introduction to ROC analysis#^343efdiu-8-em2j99s8|↗ Fawcett 2006, с. 8]] · ↩ упоминается: [[План презентации#План презентации (ЦУОС 2026)|План презентации › План презентации (ЦУОС 2026)]] ^c-ecdcc0
 
 ```python
     """AUC по трём методам: запись CYD (T1) и запись dev. board с обоими контролями (T2)."""
@@ -200,8 +190,7 @@ def fig_results():
 ```python
 def crop_photo():
 ```
-↳ [↗ Фотография стенда: роутер ZyXEL и приём…](zotero://select/library/items/7KF833DD)
-^c-9840dd
+↳ [↗ Фотография стенда  роутер ZyXEL и приёмн](zotero://select/library/items/7KF833DD) ^c-9840dd
 
 ```python
     """Кадр фотографии стенда: картон с роутером и приёмником, без ковра."""

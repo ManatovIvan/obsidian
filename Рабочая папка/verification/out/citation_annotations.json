@@ -1058,5 +1058,170 @@
   "annotation": "JPD37SAJ",
   "attachment": "7SDFQTKR",
   "comment": ""
+ },
+ "7UIK35WJ|1|vulnerabilities in the 802.11 MAC protocol allow an attacker to selectively or completely disrupt service to the network using relatively few packets and low power consumption": {
+  "annotation": "2UWBDTDW",
+  "attachment": "NKRK89VP",
+  "comment": ""
+ },
+ "7UIK35WJ|3|this message itself is not authenticated using any keying material. Consequently the attacker may spoof this message": {
+  "annotation": "H3SK5QHJ",
+  "attachment": "NKRK89VP",
+  "comment": ""
+ },
+ "JHCW99MH|2130|A STA may deauthenticate a peer STA at any time, for any reason.": {
+  "annotation": "HJFMASWX",
+  "attachment": "VI9FAQRH",
+  "comment": ""
+ },
+ "3XP2B9AK|1|The performance of Radio Frequency (RF) Fingerprinting (RFF) techniques is negatively impacted when the training data is not temporally close to the testing data.": {
+  "annotation": "R2CC498X",
+  "attachment": "3G6I7BB5",
+  "comment": ""
+ },
+ "3XP2B9AK|1|the DAT effect is not solely caused by the variability of the wireless channel. Instead, we prove that it is also due to the power cycling of the radios": {
+  "annotation": "VJWQ4XHQ",
+  "attachment": "3G6I7BB5",
+  "comment": ""
+ },
+ "3XP2B9AK|1|the accuracy increases from about 0.5 to about 1 in a controlled scenario": {
+  "annotation": "4RMET2ET",
+  "attachment": "3G6I7BB5",
+  "comment": ""
+ },
+ "3XP2B9AK|1|a significant improvement in accuracy, from approximately 0.45 to 0.85": {
+  "annotation": "XINNA4T5",
+  "attachment": "3G6I7BB5",
+  "comment": ""
+ },
+ "DXB5HDZE|1|fingerprint mutations appear every time a new FPGA image is reloaded": {
+  "annotation": "298VARAB",
+  "attachment": "DCKAZUPD",
+  "comment": ""
+ },
+ "DXB5HDZE|1|the common assumption of considering the RF fingerprint as unique and always persistent is incorrect": {
+  "annotation": "CMJA4FIE",
+  "attachment": "DCKAZUPD",
+  "comment": ""
+ },
+ "DXB5HDZE|1|the RF fingerprint is a time-independent probabilistic phenomenon, which requires the collection of multiple samples to achieve the necessary reliability": {
+  "annotation": "95WDUR8P",
+  "attachment": "DCKAZUPD",
+  "comment": ""
+ },
+ "KZJ6DB5Q|1|wireless chipsets do not report physical-layer samples to higher layers for authentication purposes": {
+  "annotation": "78JJSH78",
+  "attachment": "4BWIJ658",
+  "comment": ""
+ },
+ "KZJ6DB5Q|1|the extracted micro-CSI displays unique characteristics specific to each WiFi device and remains invariant over time": {
+  "annotation": "IFT6BJHF",
+  "attachment": "4BWIJ658",
+  "comment": ""
+ },
+ "KZJ6DB5Q|1|an average attack detection rate close to 99% with a false alarm rate of 0%": {
+  "annotation": "HTVFHE5M",
+  "attachment": "4BWIJ658",
+  "comment": ""
+ },
+ "DXD8MP9K|4|modifications to the firmware of specific Wi-Fi devices are necessary to collect CSI": {
+  "annotation": "VSS49V3N",
+  "attachment": "SXK362DX",
+  "comment": ""
+ },
+ "K35ZNGPR|7|Введение должно содержать оценку современного состояния решаемой научно-технической проблемы": {
+  "annotation": "CG2NRA84",
+  "attachment": "GS78EW8F",
+  "comment": ""
+ },
+ "F9EDDB9D|24|Введение должно начинаться с обоснования актуальности выбранной темы (примерно 2–3 абзаца текста)": {
+  "annotation": "8Q48529X",
+  "attachment": "MZMFIE93",
+  "comment": ""
+ },
+ "F9EDDB9D|25|Количество задач должно быть 5–6": {
+  "annotation": "RNFEEFGA",
+  "attachment": "MZMFIE93",
+  "comment": ""
+ },
+ "F9EDDB9D|25|Объем введения составляет не менее 3 страниц машинописного текста": {
+  "annotation": "KWIJJJGX",
+  "attachment": "MZMFIE93",
+  "comment": ""
+ },
+ "KEIBS4CT|3|злоумышленник подделывает MAC-адрес и захватывает сеанс": {
+  "annotation": "XFX3GCVX",
+  "attachment": "GFFI7K6S",
+  "comment": ""
+ },
+ "JWITEQ2H|4|Аутентификация абонента по его MAC-адресу не предусмотрена стандартом IEEE 802.11, однако поддерживается многими производителями оборудования для беспроводных ЛВС": {
+  "annotation": "EXXFMSBK",
+  "attachment": "V8GNPRZF",
+  "comment": ""
+ },
+ "URGQDEWP|1|from 81% to 100% on a single-day scenario and from 41% to 100% on a multi-day scenario": {
+  "annotation": "P4N69JSK",
+  "attachment": "7WM9QDD6",
+  "comment": ""
+ },
+ "IJ2WMJDJ|15|Частотные диапазоны работы 2,4 ГГц; 5 ГГц.": {
+  "annotation": "8HGR67WB",
+  "attachment": "M2R8UZ9H",
+  "comment": ""
+ },
+ "IJ2WMJDJ|13|не занесенных в “белый лист” разрешенных устройств": {
+  "annotation": "2T9NCUIV",
+  "attachment": "M2R8UZ9H",
+  "comment": ""
+ },
+ "IJ2WMJDJ|14|осуществляет циклическое подавление до 5 заданных Wi-Fi точек доступа": {
+  "annotation": "4B673RJR",
+  "attachment": "M2R8UZ9H",
+  "comment": ""
+ },
+ "IJ2WMJDJ|15|Максимальное количество устройств Wi-Fi, одновременное подавляемое одним модулем анализа и подавления Wi-Fi не более 5": {
+  "annotation": "2W9AI795",
+  "attachment": "M2R8UZ9H",
+  "comment": ""
+ },
+ "F9EDDB9D|21|Рекомендуемый объем магистерской диссертации — не менее 80, но не более 120 страниц печатного текста без приложений": {
+  "annotation": "U9TWVX4U",
+  "attachment": "MZMFIE93",
+  "comment": ""
+ },
+ "F9EDDB9D|30|В работе должно быть использовано не менее 50–60 библиографических источников": {
+  "annotation": "VVM8UGKB",
+  "attachment": "MZMFIE93",
+  "comment": ""
+ },
+ "KZJ6DB5Q|1|Over the course of our comprehensive CSI data collection period extending beyond one year, we found that the extracted micro-CSI displays unique characteristics specific to each WiFi device and remains invariant over time": {
+  "annotation": "U6CRPC36",
+  "attachment": "4BWIJ658",
+  "comment": ""
+ },
+ "FWWQ54DU|1|2–4 декабря 2026 г.": {
+  "annotation": "N6M2PTVK",
+  "attachment": "WBGSQ3VG",
+  "comment": ""
+ },
+ "FWWQ54DU|17|07 / НАУЧНАЯ СЕКЦИЯ": {
+  "annotation": "4ANT48P6",
+  "attachment": "WBGSQ3VG",
+  "comment": ""
+ },
+ "FWWQ54DU|18|15:30 СЕТЕВАЯ БЕЗОПАСНОСТЬ: ОБНАРУЖЕНИЕ ПОДМЕНЫ ТОЧКИ ДОСТУПА WI-FI": {
+  "annotation": "KPRQVGXQ",
+  "attachment": "WBGSQ3VG",
+  "comment": ""
+ },
+ "FWWQ54DU|18|Манатов Иван Александрович, Куц Дмитрий Владимирович": {
+  "annotation": "6V3I8SGR",
+  "attachment": "WBGSQ3VG",
+  "comment": ""
+ },
+ "FWWQ54DU|17|03.12.2026": {
+  "annotation": "KRKDDFNP",
+  "attachment": "WBGSQ3VG",
+  "comment": ""
  }
 }

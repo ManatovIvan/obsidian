@@ -3,10 +3,10 @@
 Источник Zotero: [UXHXNMQG](zotero://select/library/items/UXHXNMQG). Цитаты — выделения в PDF. Сгенерировано — не править вручную.
 
 «Since the source MAC address in a frame is easy to forge, administrators need other mechanisms to identity the source of frames within their networks» — с. 1 [↗ PDF](zotero://open-pdf/library/items/379NZ664?page=1&annotation=EA2UXCNJ)
-в заметках: [[Текст статьи#^u1-5|Текст статьи ^u1-5]] ^uxhxnmqg-1-ea2uxcnj
+в заметках: [[Введение (черновик)#Введение|Введение (черновик) › Введение]] · [[Текст статьи#^u1-5|Текст статьи ^u1-5]] ^uxhxnmqg-1-ea2uxcnj
 
 «PARADIS should be used a secondary security perimeter that detects breaches in the primary security perimeter, established using the usual cryptographic mechanisms» — с. 2 [↗ PDF](zotero://open-pdf/library/items/379NZ664?page=2&annotation=BERUK4A9)
-в заметках: [[Текст статьи#^u1-5|Текст статьи ^u1-5]] · [[Текст статьи#^u4-4|Текст статьи ^u4-4]] ^uxhxnmqg-2-beruk4a9
+в заметках: [[Введение (черновик)#Введение|Введение (черновик) › Введение]] · [[Текст статьи#^u1-5|Текст статьи ^u1-5]] · [[Текст статьи#^u4-4|Текст статьи ^u4-4]] ^uxhxnmqg-2-beruk4a9
 
 «Magnitude error: the difference in magnitudes of the ideal and measured phasor» — с. 5 [↗ PDF](zotero://open-pdf/library/items/379NZ664?page=5&annotation=JX4775IS)
 Используется в коде: [[Код paradis.py#^c-ca5c6f|paradis.py:37]]; в заметках: [[Предрегистрация v4#R-A. Признаки PARADIS и расстояние до сигнатуры роутера (Brik et al.)|Предрегистрация v4 › R-A. Признаки PARADIS и расстояние до с…]] · [[Текст статьи#^u2-3|Текст статьи ^u2-3]] ^uxhxnmqg-5-jx4775is
@@ -30,7 +30,7 @@
 Используется в коде: [[Код paradis.py#^c-2acea8|paradis.py:36]]; в заметках: [[Предрегистрация v4#R-A. Признаки PARADIS и расстояние до сигнатуры роутера (Brik et al.)|Предрегистрация v4 › R-A. Признаки PARADIS и расстояние до с…]] · [[Текст статьи#^u2-3|Текст статьи ^u2-3]] ^uxhxnmqg-6-xh72gvr2
 
 «Ordered from most to least effective: (i) frequency error» — с. 6 [↗ PDF](zotero://open-pdf/library/items/379NZ664?page=6&annotation=R2XBX5ZP)
-в заметках: [[Предрегистрация#2. Обязательные проверки до моделей|Предрегистрация › 2. Обязательные проверки до моделей]] ^uxhxnmqg-6-r2xbx5zp
+Используется в коде: [[Код talk_figures.py#^c-03a3bc|talk_figures.py:83]]; в заметках: [[План презентации]] · [[Предрегистрация#2. Обязательные проверки до моделей|Предрегистрация › 2. Обязательные проверки до моделей]] ^uxhxnmqg-6-r2xbx5zp
 
 «Ordered from most to least effective: (i) frequency error, (ii) SYNC correlation, (iii) I/Q offset, (iv) magnitude error, and (v), phase error» — с. 6 [↗ PDF](zotero://open-pdf/library/items/379NZ664?page=6&annotation=EMPDFXS2)
 Используется в коде: [[Код paradis.py#^c-077628|paradis.py:13]], [[Код paradis.py#^c-2e5577|paradis.py:41]]; в заметках: [[Предрегистрация v4#R-A. Признаки PARADIS и расстояние до сигнатуры роутера (Brik et al.)|Предрегистрация v4 › R-A. Признаки PARADIS и расстояние до с…]] · [[Текст статьи#^u1-3|Текст статьи ^u1-3]] · [[Текст статьи#^u4-1|Текст статьи ^u4-1]] ^uxhxnmqg-6-empdfxs2
@@ -54,7 +54,7 @@
 Используется в коде: [[Код paradis.py#^c-a725fc|paradis.py:44]], [[Код paradis.py#^c-bbea3d|paradis.py:51]]; в заметках: [[Предрегистрация v4#R-A. Признаки PARADIS и расстояние до сигнатуры роутера (Brik et al.)|Предрегистрация v4 › R-A. Признаки PARADIS и расстояние до с…]] · [[Текст статьи#^u2-3|Текст статьи ^u2-3]] ^uxhxnmqg-6-sfhwde7c
 
 «To guard against impostors injecting frames with forged MAC address» — с. 7 [↗ PDF](zotero://open-pdf/library/items/379NZ664?page=7&annotation=RPD8EC28)
-в заметках: [[Предрегистрация v4#0. Проблема и гипотеза|Предрегистрация v4 › 0. Проблема и гипотеза]] · [[Текст статьи#^u1-1|Текст статьи ^u1-1]] ^uxhxnmqg-7-rpd8ec28
+в заметках: [[Введение (черновик)#Введение|Введение (черновик) › Введение]] · [[Предрегистрация v4#0. Проблема и гипотеза|Предрегистрация v4 › 0. Проблема и гипотеза]] · [[Текст статьи#^u1-1|Текст статьи ^u1-1]] ^uxhxnmqg-7-rpd8ec28
 
 «the MAC address in the frame did not match the established identity» — с. 7 [↗ PDF](zotero://open-pdf/library/items/379NZ664?page=7&annotation=S29NVJPA)
-в заметках: [[Предрегистрация v4#0. Проблема и гипотеза|Предрегистрация v4 › 0. Проблема и гипотеза]] · [[Текст статьи#^u1-1|Текст статьи ^u1-1]] ^uxhxnmqg-7-s29nvjpa
+в заметках: [[План презентации]] · [[Предрегистрация v4#0. Проблема и гипотеза|Предрегистрация v4 › 0. Проблема и гипотеза]] · [[Текст статьи#^u1-1|Текст статьи ^u1-1]] ^uxhxnmqg-7-s29nvjpa

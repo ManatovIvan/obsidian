@@ -42,7 +42,7 @@ def roc_points(scores, labels):
 ```python
     o = np.argsort(-scores, kind="stable")
 ```
-↳ [[An introduction to ROC analysis#^343efdiu-6-25wk3pbd|↗ Fawcett 2006, с. 6]] ^c-a339ed
+↳ [[An introduction to ROC analysis#^343efdiu-6-25wk3pbd|↗ Fawcett 2006, с. 6]] · ↩ упоминается: [[План презентации]] ^c-a339ed
 
 ```python
     s, y = scores[o], labels[o].astype(bool)

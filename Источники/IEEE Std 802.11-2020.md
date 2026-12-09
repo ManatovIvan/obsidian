@@ -116,6 +116,9 @@
 «counting in increments of microseconds» — с. 2050 [↗ PDF](zotero://open-pdf/library/items/VI9FAQRH?page=2050&annotation=HK6ZVA2U)
 Используется в коде: [[Код dataset_build.py#^c-60eab4|dataset_build.py:42]] ^ieee-2050-hk6zva2u
 
+«A STA may deauthenticate a peer STA at any time, for any reason.» — с. 2130 [↗ PDF](zotero://open-pdf/library/items/VI9FAQRH?page=2130&annotation=HJFMASWX)
+в заметках: [[Введение (черновик)#Введение|Введение (черновик) › Введение]] ^ieee-2130-hjfmaswx
+
 «128 bits 16 bits 8 bits 8 bits 16 bits 16 bits» — с. 2753 [↗ PDF](zotero://open-pdf/library/items/VI9FAQRH?page=2753&annotation=HSEIQBKD)
 Используется в коде: [[Код dsss_rx.py#^c-c2ca5d|dsss_rx.py:49]] ^ieee-2753-hseiqbkd
 
@@ -186,7 +189,7 @@
 Используется в коде: [[Код dsss_rx.py#^c-399c24|dsss_rx.py:23]]; в заметках: [[Текст статьи#^u2-3|Текст статьи ^u2-3]] ^ieee-2765-nshcwn8j
 
 «The first chip shall be aligned at the start of a transmitted symbol.» — с. 2765 [↗ PDF](zotero://open-pdf/library/items/VI9FAQRH?page=2765&annotation=WP8JE8FB)
-Используется в коде: [[Код dsss_rx.py#^c-61ccf5|dsss_rx.py:26]] ^ieee-2765-wp8je8fb
+Используется в коде: [[Код dsss_rx.py#^c-61ccf5|dsss_rx.py:26]]; в заметках: [[claude 2026-10-12 — 2026-10-22 (91f5068f)#Как поставить Obsidian Git на Mac|claude 2026-10-12 — 2026-10-22 (91f5068f) › Как поставить Obsidian Git на Mac]] ^ieee-2765-wp8je8fb
 
 «The leftmost chip shall be output first in time.» — с. 2765 [↗ PDF](zotero://open-pdf/library/items/VI9FAQRH?page=2765&annotation=A63D3EJ6)
 Используется в коде: [[Код dsss_rx.py#^c-399c24|dsss_rx.py:23]] ^ieee-2765-a63d3ej6

@@ -1,10 +1,8 @@
 # Код talk_deck.py
 
-Оригинал и история изменений — [запись в Zotero](zotero://select/library/items/SZP9WIBJ).
-
 Сгенерировано obsidian_export.py — не править вручную.
 
-Модуль в целом: [[Показание C2BMD93T|↗ Показание C2BMD93T]] · [[Показание E457KSPC|↗ Показание E457KSPC]] · [↗ II Международная научно-практическая кон](zotero://select/library/items/PRQFS4J2) · [↗ Шаблон презентации ЦУОС 2026](zotero://select/library/items/5N6F4V4C)
+Модуль в целом: [[Показание C2BMD93T|↗ Показание C2BMD93T]] · [[Показание E457KSPC|↗ Показание E457KSPC]] · [↗ II Международная научно-практическая кон](zotero://select/library/items/PRQFS4J2) · [↗ Шаблон презентации ЦУОС 2026 (УрФУ, ИРИТ](zotero://select/library/items/5N6F4V4C)
 
 ```python
 """Сборка презентации доклада ЦУОС 2026 из шаблона конференции.
@@ -32,20 +30,17 @@ VAULT = Path("/Users/igr/obsidian")
 ```python
 PLAN = VAULT / "Доклад/План презентации.md"
 ```
-↳ [[Показание E457KSPC|↗ Показание E457KSPC]]
-^c-7ed707
+↳ [[Показание E457KSPC|↗ Показание E457KSPC]] ^c-7ed707
 
 ```python
 SPEECH = VAULT / "Доклад/Текст доклада.md"
 ```
-↳ [[Показание E457KSPC|↗ Показание E457KSPC]]
-^c-46df2c
+↳ [[Показание E457KSPC|↗ Показание E457KSPC]] ^c-46df2c
 
 ```python
 TEMPLATE = Path("/Users/igr/Downloads/Шаблон презентации.pptx")
 ```
-↳ [↗ Шаблон презентации ЦУОС 2026](zotero://select/library/items/5N6F4V4C) · [[Показание C2BMD93T|↗ Показание C2BMD93T]]
-^c-ac12df
+↳ [↗ Шаблон презентации ЦУОС 2026 (УрФУ, ИРИТ](zotero://select/library/items/5N6F4V4C) · [[Показание C2BMD93T|↗ Показание C2BMD93T]] · ↩ упоминается: [[План презентации#План презентации (ЦУОС 2026)|План презентации › План презентации (ЦУОС 2026)]] ^c-ac12df
 
 ```python
 FIGDIR = Path("/Users/igr/.minimax/work/out/talk")
@@ -55,8 +50,7 @@ ARTICLE_FIG = VAULT / "Статья/Рисунок 1.png"
 ```python
 OUT = Path("/Users/igr/.minimax/work/out/talk/Презентация ЦУОС 2026.pptx")
 ```
-↳ [[Показание E457KSPC|↗ Показание E457KSPC]]
-^c-d1850a
+↳ [[Показание E457KSPC|↗ Показание E457KSPC]] ^c-d1850a
 
 ```python
 

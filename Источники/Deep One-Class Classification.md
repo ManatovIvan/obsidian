@@ -6,7 +6,7 @@
 в заметках: [[Текст статьи#^u1-2|Текст статьи ^u1-2]] ^p5cb3pif-2-ewn4b75m
 
 «attempts to map most of the data network representations into a hypersphere characterized by center c and radius R of minimum volume» — с. 2 [↗ PDF](zotero://open-pdf/library/items/AV2IMUSR?page=2&annotation=PRNX8CZA)
-в заметках: [[Текст статьи#^u1-2|Текст статьи ^u1-2]] ^p5cb3pif-2-prnx8cza
+в заметках: [[Введение (черновик)#Введение|Введение (черновик) › Введение]] · [[Текст статьи#^u1-2|Текст статьи ^u1-2]] ^p5cb3pif-2-prnx8cza
 
 «One-Class Deep SVDD simply employs a quadratic loss for penalizing the distance of every network representation» — с. 4 [↗ PDF](zotero://open-pdf/library/items/AV2IMUSR?page=4&annotation=WFCC8525)
 Используется в коде: [[Код svdd.py#^c-91f5c2|svdd.py:129]]; в заметках: [[Предрегистрация v4#R-B. Одноклассовая CNN — Deep SVDD (Ruff et al.)|Предрегистрация v4 › R-B. Одноклассовая CNN — Deep SVDD (Ruf…]] · [[Текст статьи#^u1-2|Текст статьи ^u1-2]] · [[Текст статьи#^u2-3|Текст статьи ^u2-3]] ^p5cb3pif-4-wfcc8525
@@ -15,7 +15,7 @@
 Используется в коде: [[Код svdd.py#^c-91f5c2|svdd.py:129]]; в заметках: [[Предрегистрация v4#R-B. Одноклассовая CNN — Deep SVDD (Ruff et al.)|Предрегистрация v4 › R-B. Одноклассовая CNN — Deep SVDD (Ruf…]] ^p5cb3pif-4-cvcmfqqm
 
 «we can naturally define an anomaly score s for both variants of Deep SVDD by the distance of the point to the center of the hypersphere» — с. 4 [↗ PDF](zotero://open-pdf/library/items/AV2IMUSR?page=4&annotation=FI3BATZX)
-Используется в коде: [[Код svdd.py#^c-55acbb|svdd.py:134]]; в заметках: [[Предрегистрация v4#R-B. Одноклассовая CNN — Deep SVDD (Ruff et al.)|Предрегистрация v4 › R-B. Одноклассовая CNN — Deep SVDD (Ruf…]] ^p5cb3pif-4-fi3batzx
+Используется в коде: [[Код svdd.py#^c-55acbb|svdd.py:134]], [[Код talk_figures.py#^c-03a3bc|talk_figures.py:83]]; в заметках: [[Введение (черновик)#Введение|Введение (черновик) › Введение]] · [[План презентации]] · [[Предрегистрация v4#R-B. Одноклассовая CNN — Deep SVDD (Ruff et al.)|Предрегистрация v4 › R-B. Одноклассовая CNN — Deep SVDD (Ruf…]] ^p5cb3pif-4-fi3batzx
 
 «autoencoders with bias terms are vulnerable to converge to a constant mapping onto the mean» — с. 5 [↗ PDF](zotero://open-pdf/library/items/AV2IMUSR?page=5&annotation=AF5B6EEB)
 в заметках: [[Предрегистрация v4#5. Проверка обученности (до вывода о гипотезе)|Предрегистрация v4 › 5. Проверка обученности (до вывода о ги…]] ^p5cb3pif-5-af5b6eeb
